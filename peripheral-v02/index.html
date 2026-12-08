@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Peripheral v0.2 — Dual Focus Prototype</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <aside id="debug-panel" class="debug-panel" aria-label="Prototype controls">
+        <header>
+          <strong>peripheral-v02</strong>
+          <span class="tag">P0 prototype</span>
+        </header>
+        <label>
+          Gaze source
+          <select id="gaze-source">
+            <option value="pointer">Pointer follow</option>
+            <option value="replay">Auto replay path</option>
+          </select>
+        </label>
+        <label>
+          Quality tier
+          <select id="quality-tier">
+            <option value="high">High</option>
+            <option value="standard" selected>Standard</option>
+            <option value="low">Low</option>
+          </select>
+        </label>
+        <label class="row">
+          <input id="freeze-world" type="checkbox" />
+          Freeze pedestrians
+        </label>
+        <label class="row">
+          <input id="show-debug" type="checkbox" checked />
+          Show gaze / phone overlay
+        </label>
+        <label>
+          Phone blur
+          <input id="phone-blur" type="range" min="0" max="24" step="0.5" value="14" />
+        </label>
+        <label>
+          Depth blur
+          <input id="depth-blur" type="range" min="0" max="20" step="0.5" value="11" />
+        </label>
+        <label>
+          Peripheral blur
+          <input id="peripheral-blur" type="range" min="0" max="14" step="0.5" value="7" />
+        </label>
+        <label>
+          Clear radius R0
+          <input id="r0" type="range" min="0.05" max="0.35" step="0.01" value="0.15" />
+        </label>
+        <label>
+          Soft radius R1
+          <input id="r1" type="range" min="0.2" max="0.8" step="0.01" value="0.48" />
+        </label>
+        <label>
+          Phone zoom
+          <input id="phone-zoom" type="range" min="0.8" max="1.6" step="0.05" value="1" />
+        </label>
+        <pre id="metrics" class="metrics"></pre>
+        <p class="note">
+          Move the cursor to steer gaze. Looking at the phone locks near focus; looking at the street unlocks a moving far clear spot. Cartoon dogs only appear outside gaze and while the phone stays locked.
+        </p>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
