@@ -22,10 +22,19 @@ export interface Pedestrian {
   pathDir: 1 | -1;
   color: number;
   height: number;
+  /** Screen lane, 0–1 left to right. Survives world placement. */
+  screenU: number;
+  /** Screen lane, 0–1 top to bottom (feet). */
+  screenV: number;
+  /** Height as a fraction of the frame. */
+  frameHeight: number;
 }
 
-export function createPedestrian(partial: Omit<Pedestrian, 'velocity' | 'gaitPhase' | 'appearance' | 'lastSwitchMs' | 'animationTime'> & {
+export function createPedestrian(partial: Omit<Pedestrian, 'velocity' | 'gaitPhase' | 'appearance' | 'lastSwitchMs' | 'animationTime' | 'screenU' | 'screenV' | 'frameHeight'> & {
   animationTime?: number;
+  screenU?: number;
+  screenV?: number;
+  frameHeight?: number;
 }): Pedestrian {
   return {
     ...partial,
@@ -34,5 +43,8 @@ export function createPedestrian(partial: Omit<Pedestrian, 'velocity' | 'gaitPha
     gaitPhase: 0,
     appearance: 'human',
     lastSwitchMs: 0,
+    screenU: partial.screenU ?? partial.position.x,
+    screenV: partial.screenV ?? partial.position.y,
+    frameHeight: partial.frameHeight ?? partial.position.z,
   };
 }

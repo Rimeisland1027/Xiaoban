@@ -8,7 +8,7 @@ export interface NearSceneBundle {
   phoneRoot: THREE.Group;
   screenMesh: THREE.Mesh;
   screenMaterial: THREE.ShaderMaterial;
-  handMaterial: THREE.MeshStandardMaterial;
+  handMaterial: THREE.MeshBasicMaterial;
   dispose: () => void;
 }
 
@@ -27,31 +27,48 @@ uniform vec4 uCrop; // x,y,w,h in UV bottom-left space
 varying vec2 vUv;
 
 void main() {
-  // Phone UI UV top-left -> world RT UV bottom-left crop.
-  vec2 local = vec2(vUv.x, 1.0 - vUv.y);
-  vec2 uv = uCrop.xy + local * uCrop.zw;
+  // Plane UV (0,0) is the bottom of the handset; world RT (0,0) is also bottom-left.
+  vec2 uv = uCrop.xy + vUv * uCrop.zw;
   vec3 color = texture2D(tWorld, clamp(uv, 0.0, 1.0)).rgb;
-  // Subtle camera chrome, non-interactive.
-  float frame = smoothstep(0.01, 0.03, min(min(local.x, 1.0 - local.x), min(local.y, 1.0 - local.y)));
+  float edge = min(min(vUv.x, 1.0 - vUv.x), min(vUv.y, 1.0 - vUv.y));
+  float frame = smoothstep(0.0, 0.02, edge);
   color = mix(vec3(0.05), color, frame);
   gl_FragColor = vec4(color, 1.0);
 }
 `;
+
+function makeHandTexture(): THREE.CanvasTexture {
+  const canvas = document.createElement('canvas');
+  canvas.width = 80;
+  canvas.height = 110;
+  const ctx = canvas.getContext('2d');
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  if (!ctx) return tex;
+  ctx.clearRect(0, 0, 80, 110);
+  ctx.fillStyle = '#f0c2a4';
+  ctx.beginPath();
+  ctx.roundRect(16, 36, 48, 64, 18);
+  ctx.fill();
+  for (let i = 0; i < 4; i += 1) {
+    ctx.beginPath();
+    ctx.roundRect(14 + i * 14, 8, 12, 40, 6);
+    ctx.fill();
+  }
+  tex.needsUpdate = true;
+  return tex;
+}
 
 export function buildNearScene(config: PrototypeConfig): NearSceneBundle {
   const nearScene = new THREE.Scene();
   const phoneRoot = new THREE.Group();
   nearScene.add(phoneRoot);
 
-  const light = new THREE.DirectionalLight(0xffffff, 1.1);
-  light.position.set(0.4, 0.8, 1.2);
-  nearScene.add(light, new THREE.AmbientLight(0xffffff, 0.45));
-
-  const bodyMat = new THREE.MeshStandardMaterial({ color: 0x1b1d21, metalness: 0.55, roughness: 0.35 });
-  const handMaterial = new THREE.MeshStandardMaterial({ color: 0xd2a58a, roughness: 0.7, metalness: 0.05 });
+  const bodyMat = new THREE.MeshBasicMaterial({ color: 0x14161a });
+  const handMaterial = new THREE.MeshBasicMaterial({ color: 0xf0c2a4 });
 
   const body = new THREE.Mesh(
-    new THREE.BoxGeometry(config.phoneWidth + 0.01, config.phoneHeight + 0.012, 0.01),
+    new THREE.BoxGeometry(config.phoneWidth + 0.012, config.phoneHeight + 0.014, 0.008),
     bodyMat,
   );
   phoneRoot.add(body);
@@ -66,19 +83,27 @@ export function buildNearScene(config: PrototypeConfig): NearSceneBundle {
     transparent: false,
   });
   const screenMesh = new THREE.Mesh(
-    new THREE.PlaneGeometry(config.phoneWidth * 0.9, config.phoneHeight * 0.9),
+    new THREE.PlaneGeometry(config.phoneWidth * 0.94, config.phoneHeight * 0.96),
     screenMaterial,
   );
   screenMesh.position.z = 0.006;
   phoneRoot.add(screenMesh);
 
-  const leftHand = new THREE.Mesh(new THREE.CapsuleGeometry(0.035, 0.12, 4, 8), handMaterial);
-  leftHand.position.set(-0.07, -0.08, 0.03);
-  leftHand.rotation.z = 0.5;
-  const rightHand = leftHand.clone();
-  rightHand.position.set(0.075, -0.09, 0.035);
-  rightHand.rotation.z = -0.55;
-  phoneRoot.add(leftHand, rightHand);
+  const handMap = makeHandTexture();
+  const handMat = new THREE.MeshBasicMaterial({
+    map: handMap,
+    transparent: true,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+  });
+  const grips: THREE.Mesh[] = [];
+  for (const side of [-1, 1]) {
+    const hand = new THREE.Mesh(new THREE.PlaneGeometry(0.05, 0.062), handMat);
+    hand.position.set(side * config.phoneWidth * 0.46, -config.phoneHeight * 0.42, 0.012);
+    hand.scale.x = side;
+    phoneRoot.add(hand);
+    grips.push(hand);
+  }
 
   // Local pose is applied relative to the eye camera each frame via syncPhoneToCamera.
   phoneRoot.position.set(0, 0, 0);
@@ -96,7 +121,9 @@ export function buildNearScene(config: PrototypeConfig): NearSceneBundle {
       bodyMat.dispose();
       screenMaterial.dispose();
       handMaterial.dispose();
-      leftHand.geometry.dispose();
+      handMat.dispose();
+      handMap.dispose();
+      grips.forEach((mesh) => mesh.geometry.dispose());
     },
   };
 }
@@ -108,13 +135,12 @@ export function syncPhoneToCamera(
   config: PrototypeConfig,
 ): void {
   camera.updateMatrixWorld(true);
-  const offset = new THREE.Vector3(0.02, -0.04, -config.phoneDistance);
+  const offset = new THREE.Vector3(0.0, -0.015, -config.phoneDistance);
   offset.applyQuaternion(camera.quaternion);
   phoneRoot.position.copy(camera.position).add(offset);
   phoneRoot.quaternion.copy(camera.quaternion);
-  phoneRoot.rotateX(-0.1);
-  phoneRoot.rotateY(0.04);
-  phoneRoot.rotateZ(0.02);
+  phoneRoot.rotateX(-0.04);
+  phoneRoot.rotateZ(0.01);
   phoneRoot.updateMatrixWorld(true);
 }
 
@@ -146,27 +172,17 @@ export function projectPhoneQuad(
   };
 }
 
-/** Window-style crop from the same eye camera frame, matching phone aspect. */
+/** Window crop: the phone shows the same frame region sitting behind the handset. */
 export function computePhoneCrop(
   phoneQuad: PhoneScreenQuad,
   zoom: number,
 ): THREE.Vector4 {
-  const aspect = Math.max((phoneQuad.right - phoneQuad.left) / Math.max(phoneQuad.bottom - phoneQuad.top, 1e-6), 1e-6);
   const cx = (phoneQuad.left + phoneQuad.right) * 0.5;
-  let cy = (phoneQuad.top + phoneQuad.bottom) * 0.5;
-
-  // Window crop: sample the same eye frame behind the phone, matching phone aspect.
-  // Bias the crop slightly upward so the street plate fills more of the handset.
-  let ch = Math.min(0.62, Math.max(0.36, (phoneQuad.bottom - phoneQuad.top) * 1.05));
-  let cw = ch * aspect;
-  cw /= zoom;
-  ch /= zoom;
-  cy = Math.max(0.18, cy - 0.08);
-
-  // Keep crop inside [0,1].
+  const cy = (phoneQuad.top + phoneQuad.bottom) * 0.5;
+  const cw = THREE.MathUtils.clamp((phoneQuad.right - phoneQuad.left) / Math.max(zoom, 0.2), 0.05, 1);
+  const ch = THREE.MathUtils.clamp((phoneQuad.bottom - phoneQuad.top) / Math.max(zoom, 0.2), 0.05, 1);
   const x = THREE.MathUtils.clamp(cx - cw * 0.5, 0, 1 - cw);
   const yTop = THREE.MathUtils.clamp(cy - ch * 0.5, 0, 1 - ch);
-  // Convert top-left crop to bottom-left UV for sampling.
   const y = 1 - (yTop + ch);
   return new THREE.Vector4(x, y, cw, ch);
 }

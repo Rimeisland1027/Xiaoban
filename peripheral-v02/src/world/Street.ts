@@ -4,6 +4,7 @@ import type { Pedestrian } from './Pedestrian';
 export interface StreetResources {
   worldScene: THREE.Scene;
   streetRoot: THREE.Group;
+  backdrop: THREE.Mesh;
   humanRoot: THREE.Group;
   cartoonRoot: THREE.Group;
   humanMeshes: Map<string, THREE.Object3D>;
@@ -11,74 +12,27 @@ export interface StreetResources {
   dispose: () => void;
 }
 
+export const PLATE_DISTANCE = 16;
+export const ACTOR_DISTANCE = 15.15;
+
 export async function buildStreet(loader: THREE.TextureLoader): Promise<StreetResources> {
   const worldScene = new THREE.Scene();
-  worldScene.background = new THREE.Color(0x9eb6c8);
-  worldScene.fog = new THREE.Fog(0x9eb6c8, 28, 70);
+  worldScene.background = new THREE.Color(0xb7c6d2);
 
   const streetRoot = new THREE.Group();
   const humanRoot = new THREE.Group();
   const cartoonRoot = new THREE.Group();
   worldScene.add(streetRoot, humanRoot, cartoonRoot);
 
-  const hemi = new THREE.HemisphereLight(0xdde7ef, 0x4a4038, 1.15);
-  const sun = new THREE.DirectionalLight(0xfff2dd, 1.35);
-  sun.position.set(-8, 18, 4);
-  worldScene.add(hemi, sun);
-
   const streetTex = await loader.loadAsync('/assets/textures/street.webp');
   streetTex.colorSpace = THREE.SRGBColorSpace;
+  streetTex.magFilter = THREE.LinearFilter;
+  streetTex.minFilter = THREE.LinearFilter;
   const backdrop = new THREE.Mesh(
-    new THREE.PlaneGeometry(42, 23.6),
+    new THREE.PlaneGeometry(1, 1),
     new THREE.MeshBasicMaterial({ map: streetTex, side: THREE.DoubleSide }),
   );
-  // PlaneGeometry faces +Z by default; rotate so the photo faces the window camera.
-  // Center the plate near eye height so facades fill the far view.
-  backdrop.position.set(0, 5.6, 20);
-  backdrop.rotation.y = Math.PI;
   streetRoot.add(backdrop);
-
-  const road = new THREE.Mesh(
-    new THREE.PlaneGeometry(40, 18),
-    new THREE.MeshBasicMaterial({ color: 0x5c6066 }),
-  );
-  road.rotation.x = -Math.PI / 2;
-  road.position.set(0, 0, 8);
-  streetRoot.add(road);
-
-  const nearWalk = new THREE.Mesh(
-    new THREE.PlaneGeometry(40, 1.6),
-    new THREE.MeshBasicMaterial({ color: 0xc0c4c8 }),
-  );
-  nearWalk.rotation.x = -Math.PI / 2;
-  nearWalk.position.set(0, 0.02, 4.6);
-  streetRoot.add(nearWalk);
-
-  const railing = new THREE.Mesh(
-    new THREE.BoxGeometry(6, 0.7, 0.06),
-    new THREE.MeshBasicMaterial({ color: 0x2c3136 }),
-  );
-  railing.position.set(0, 0.4, 2.2);
-  streetRoot.add(railing);
-
-  for (const x of [-10, -5, 0, 5, 10]) {
-    const lamp = new THREE.Mesh(
-      new THREE.CylinderGeometry(0.08, 0.1, 4.2, 8),
-      new THREE.MeshBasicMaterial({ color: 0x7a8086 }),
-    );
-    lamp.position.set(x, 2.1, 5.2);
-    streetRoot.add(lamp);
-  }
-
-  const dogTeal = await loader.loadAsync('/assets/textures/dog-teal.webp');
-  const dogYellow = await loader.loadAsync('/assets/textures/dog-yellow.webp');
-  for (const tex of [dogTeal, dogYellow]) {
-    tex.colorSpace = THREE.SRGBColorSpace;
-    tex.magFilter = THREE.NearestFilter;
-    tex.minFilter = THREE.NearestFilter;
-    tex.wrapS = THREE.ClampToEdgeWrapping;
-    tex.wrapT = THREE.ClampToEdgeWrapping;
-  }
 
   const humanMeshes = new Map<string, THREE.Object3D>();
   const cartoonMeshes = new Map<string, THREE.Object3D>();
@@ -86,14 +40,13 @@ export async function buildStreet(loader: THREE.TextureLoader): Promise<StreetRe
   return {
     worldScene,
     streetRoot,
+    backdrop,
     humanRoot,
     cartoonRoot,
     humanMeshes,
     cartoonMeshes,
     dispose: () => {
       streetTex.dispose();
-      dogTeal.dispose();
-      dogYellow.dispose();
       worldScene.traverse((obj) => {
         const mesh = obj as THREE.Mesh;
         if (mesh.geometry) mesh.geometry.dispose();
@@ -103,6 +56,64 @@ export async function buildStreet(loader: THREE.TextureLoader): Promise<StreetRe
       });
     },
   };
+}
+
+/** Fill the eye view with the street photograph. Plane +Z faces back toward the camera. */
+export function fitStreetPlate(backdrop: THREE.Mesh, camera: THREE.PerspectiveCamera): void {
+  const height = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2) * PLATE_DISTANCE;
+  const width = height * camera.aspect;
+  backdrop.scale.set(width, height, 1);
+  const forward = new THREE.Vector3(0, 0, -1).applyQuaternion(camera.quaternion);
+  backdrop.position.copy(camera.position).addScaledVector(forward, PLATE_DISTANCE);
+  backdrop.quaternion.copy(camera.quaternion);
+  backdrop.updateMatrixWorld(true);
+}
+
+/**
+ * Path positions are screen lanes (x = u, y = v, z = frame-height fraction).
+ * Convert them to world feet just in front of the photo, once per frame.
+ */
+export function placeActors(pedestrians: Pedestrian[], camera: THREE.PerspectiveCamera): void {
+  const frustumH = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2) * ACTOR_DISTANCE;
+  camera.updateMatrixWorld(true);
+  for (const ped of pedestrians) {
+    const u = ped.screenU;
+    const v = ped.screenV;
+    const frameH = ped.frameHeight;
+    const ndc = new THREE.Vector3(u * 2 - 1, (1 - v) * 2 - 1, 0.5);
+    ndc.unproject(camera);
+    const dir = ndc.sub(camera.position).normalize();
+    const world = camera.position.clone().addScaledVector(dir, ACTOR_DISTANCE);
+    ped.position = { x: world.x, y: world.y, z: world.z };
+    ped.height = Math.max(0.15, frameH) * frustumH;
+  }
+}
+
+/** Turn a black-backed sprite sheet into a texture with real alpha. */
+export function knockOutBlack(source: THREE.Texture): THREE.Texture {
+  const image = source.image as CanvasImageSource & { width: number; height: number };
+  const canvas = document.createElement('canvas');
+  canvas.width = image.width;
+  canvas.height = image.height;
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  if (!ctx) return source;
+  ctx.drawImage(image, 0, 0);
+  const img = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  const px = img.data;
+  for (let i = 0; i < px.length; i += 4) {
+    const maxChannel = Math.max(px[i]!, px[i + 1]!, px[i + 2]!);
+    const alpha = maxChannel < 14 ? 0 : maxChannel < 42 ? Math.round(((maxChannel - 14) / 28) * 255) : 255;
+    px[i + 3] = Math.min(px[i + 3]!, alpha);
+  }
+  ctx.putImageData(img, 0, 0);
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.ClampToEdgeWrapping;
+  tex.wrapT = THREE.ClampToEdgeWrapping;
+  tex.magFilter = THREE.NearestFilter;
+  tex.minFilter = THREE.NearestFilter;
+  tex.needsUpdate = true;
+  return tex;
 }
 
 export function ensurePedestrianMeshes(
@@ -135,12 +146,8 @@ export function syncPedestrianMeshes(
     const cartoon = resources.cartoonMeshes.get(ped.id);
     if (!human || !cartoon) continue;
 
-    placePedestrian(human, ped);
-    placePedestrian(cartoon, ped);
-    if (camera && !(cartoon instanceof THREE.Sprite)) {
-      // Non-sprite cartoons (frogs) face the eye camera.
-      cartoon.quaternion.copy(camera.quaternion);
-    }
+    placePedestrian(human, ped, camera);
+    placePedestrian(cartoon, ped, camera);
     advanceSprite(cartoon, ped);
 
     if (mode === 'normal') {
@@ -156,29 +163,41 @@ export function syncPedestrianMeshes(
   }
 }
 
-function makeHumanMesh(ped: Pedestrian): THREE.Group {
-  const g = new THREE.Group();
-  const body = new THREE.Mesh(
-    new THREE.CapsuleGeometry(0.22, ped.height * 0.55, 4, 8),
-    new THREE.MeshBasicMaterial({ color: ped.color }),
+function makeHumanMesh(ped: Pedestrian): THREE.Sprite {
+  const map = makePersonTexture(ped.color, ped.action === 'phoneWalk');
+  const sprite = new THREE.Sprite(
+    new THREE.SpriteMaterial({ map, transparent: true, depthWrite: false, sizeAttenuation: true }),
   );
-  body.position.y = ped.height * 0.45;
-  const head = new THREE.Mesh(
-    new THREE.SphereGeometry(0.16, 10, 10),
-    new THREE.MeshBasicMaterial({ color: 0xf0c29a }),
-  );
-  head.position.y = ped.height * 0.92;
-  g.add(body, head);
+  sprite.center.set(0.5, 0);
+  return sprite;
+}
 
-  if (ped.action === 'phoneWalk') {
-    const phone = new THREE.Mesh(
-      new THREE.BoxGeometry(0.08, 0.14, 0.02),
-      new THREE.MeshBasicMaterial({ color: 0x222222 }),
-    );
-    phone.position.set(0.2, ped.height * 0.55, 0.18);
-    g.add(phone);
+function makePersonTexture(color: number, withPhone: boolean): THREE.CanvasTexture {
+  const canvas = document.createElement('canvas');
+  canvas.width = 64;
+  canvas.height = 128;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return new THREE.CanvasTexture(canvas);
+  ctx.clearRect(0, 0, 64, 128);
+  ctx.fillStyle = '#243044';
+  ctx.fillRect(18, 78, 10, 40);
+  ctx.fillRect(36, 78, 10, 40);
+  ctx.fillStyle = `#${color.toString(16).padStart(6, '0')}`;
+  ctx.beginPath();
+  ctx.roundRect(12, 40, 40, 46, 10);
+  ctx.fill();
+  ctx.fillStyle = '#f2c7a5';
+  ctx.beginPath();
+  ctx.arc(32, 26, 14, 0, Math.PI * 2);
+  ctx.fill();
+  if (withPhone) {
+    ctx.fillStyle = '#111111';
+    ctx.fillRect(44, 52, 8, 14);
   }
-  return g;
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  return tex;
 }
 
 function makeCartoonMesh(
@@ -186,17 +205,20 @@ function makeCartoonMesh(
   textures: { dogTeal: THREE.Texture; dogYellow: THREE.Texture },
 ): THREE.Object3D {
   if (ped.variant === 'frog') {
-    const frog = new THREE.Mesh(
-      new THREE.SphereGeometry(0.45, 12, 12),
-      new THREE.MeshBasicMaterial({ color: 0x6fbf73 }),
-    );
-    frog.position.y = 0.45;
-    const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.1, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffffff }));
-    const eyeR = eyeL.clone();
-    eyeL.position.set(-0.18, 0.7, 0.28);
-    eyeR.position.set(0.18, 0.7, 0.28);
     const group = new THREE.Group();
-    group.add(frog, eyeL, eyeR);
+    const body = new THREE.Mesh(
+      new THREE.CircleGeometry(0.42, 20),
+      new THREE.MeshBasicMaterial({ color: 0x6fbf73, side: THREE.DoubleSide }),
+    );
+    body.position.y = 0.42;
+    const eyeL = new THREE.Mesh(
+      new THREE.CircleGeometry(0.08, 12),
+      new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }),
+    );
+    const eyeR = eyeL.clone();
+    eyeL.position.set(-0.16, 0.55, 0.01);
+    eyeR.position.set(0.16, 0.55, 0.01);
+    group.add(body, eyeL, eyeR);
     return group;
   }
 
@@ -211,32 +233,27 @@ function makeCartoonMesh(
   const mat = new THREE.SpriteMaterial({
     map,
     transparent: true,
-    alphaTest: 0.12,
+    alphaTest: 0.08,
     depthWrite: false,
     sizeAttenuation: true,
   });
-  // Key out solid black sprite-sheet background while keeping dark outlines.
-  mat.onBeforeCompile = (shader) => {
-    shader.fragmentShader = shader.fragmentShader.replace(
-      '#include <map_fragment>',
-      `#include <map_fragment>
-       if (diffuseColor.r < 0.04 && diffuseColor.g < 0.04 && diffuseColor.b < 0.04) discard;`,
-    );
-  };
 
   const sprite = new THREE.Sprite(mat);
-  sprite.scale.set(1.8, 1.8, 1);
   sprite.center.set(0.5, 0);
   sprite.userData.spriteMap = map;
-  sprite.userData.isBillboard = true;
   return sprite;
 }
 
-function placePedestrian(obj: THREE.Object3D, ped: Pedestrian): void {
+function placePedestrian(obj: THREE.Object3D, ped: Pedestrian, camera?: THREE.Camera): void {
+  const h = Math.max(ped.height, 0.2);
   obj.position.set(ped.position.x, ped.position.y, ped.position.z);
-  if (!(obj instanceof THREE.Sprite)) {
-    obj.rotation.y = ped.heading;
+  if (obj instanceof THREE.Sprite) {
+    const wide = obj.userData.spriteMap ? 1.15 : 0.5;
+    obj.scale.set(h * wide, h, 1);
+    return;
   }
+  obj.scale.set(h, h, h);
+  if (camera) obj.quaternion.copy(camera.quaternion);
 }
 
 function advanceSprite(obj: THREE.Object3D, ped: Pedestrian): void {

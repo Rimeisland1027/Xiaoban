@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import type { PrototypeConfig } from '../config';
 
 export function createEyeCamera(config: PrototypeConfig, aspect: number): THREE.PerspectiveCamera {
-  const camera = new THREE.PerspectiveCamera(56, aspect, 0.05, 120);
+  const camera = new THREE.PerspectiveCamera(50, aspect, 0.05, 80);
   placeEyeCamera(camera, config);
   return camera;
 }

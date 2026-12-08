@@ -11,7 +11,10 @@ import { Controls } from './ui/Controls';
 import {
   buildStreet,
   ensurePedestrianMeshes,
-  syncPedestrianMeshes
+  fitStreetPlate,
+  knockOutBlack,
+  placeActors,
+  syncPedestrianMeshes,
 } from './world/Street';
 import { Simulation } from './world/Simulation';
 
@@ -34,13 +37,8 @@ async function boot(): Promise<void> {
 
   const loader = new THREE.TextureLoader();
   const street = await buildStreet(loader);
-  const dogTeal = await loader.loadAsync('/assets/textures/dog-teal.webp');
-  const dogYellow = await loader.loadAsync('/assets/textures/dog-yellow.webp');
-  for (const tex of [dogTeal, dogYellow]) {
-    tex.colorSpace = THREE.SRGBColorSpace;
-    tex.magFilter = THREE.NearestFilter;
-    tex.minFilter = THREE.NearestFilter;
-  }
+  const dogTeal = knockOutBlack(await loader.loadAsync('/assets/textures/dog-teal.webp'));
+  const dogYellow = knockOutBlack(await loader.loadAsync('/assets/textures/dog-yellow.webp'));
 
   const simulation = new Simulation(config);
   ensurePedestrianMeshes(street, simulation.pedestrians, { dogTeal, dogYellow });
@@ -52,7 +50,25 @@ async function boot(): Promise<void> {
 
   const pointerGaze = new PointerGaze(canvas);
   const replayGaze = new ReplayGaze();
-  let activeGaze: GazeProvider = pointerGaze;
+  const gazeQuery = new URLSearchParams(location.search).get('gaze');
+  const forcedGaze = gazeQuery?.split(',').map(Number);
+  const staticGaze: GazeProvider | null =
+    forcedGaze && forcedGaze.length === 2 && forcedGaze.every((n) => Number.isFinite(n))
+      ? {
+          id: 'replay',
+          async start() {},
+          async stop() {},
+          read: () => ({
+            x: Math.min(1, Math.max(0, forcedGaze[0]!)),
+            y: Math.min(1, Math.max(0, forcedGaze[1]!)),
+            timestampMs: performance.now(),
+            confidence: 1,
+            valid: true,
+            source: 'replay',
+          }),
+        }
+      : null;
+  let activeGaze: GazeProvider = staticGaze ?? pointerGaze;
   await activeGaze.start();
 
   const resize = (): void => {
@@ -83,7 +99,7 @@ async function boot(): Promise<void> {
     simulation.frozen = values.freezeWorld;
     resize();
 
-    const next: GazeProvider = values.gazeSource === 'replay' ? replayGaze : pointerGaze;
+    const next: GazeProvider = staticGaze ?? (values.gazeSource === 'replay' ? replayGaze : pointerGaze);
     if (next !== activeGaze) {
       await activeGaze.stop();
       activeGaze = next;
@@ -113,11 +129,13 @@ async function boot(): Promise<void> {
     const { filtered } = gazeFilter.push(raw);
 
     simulation.update(dt);
+    fitStreetPlate(street.backdrop, pipeline.eyeCamera);
+    placeActors(simulation.pedestrians, pipeline.eyeCamera);
     const phoneQuad = pipeline.getPhoneQuad();
     const focus = focusController.update(now, filtered, phoneQuad, dt);
 
     const projections = simulation.pedestrians.map((ped) => {
-      const head = new THREE.Vector3(ped.position.x, ped.height * 0.75, ped.position.z);
+      const head = new THREE.Vector3(ped.position.x, ped.position.y + ped.height * 0.72, ped.position.z);
       const projected = pipeline.projectWorldPoint(head);
       return {
         id: ped.id,

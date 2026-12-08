@@ -6,33 +6,25 @@ export interface PathDef {
   loop: boolean;
 }
 
+/**
+ * Screen-space lanes on the street photo.
+ * x: 0 left → 1 right, y: 0 top → 1 bottom (feet), z: height as a fraction of the frame.
+ */
 export const STREET_PATHS: PathDef[] = [
   {
-    id: 'sidewalk-near',
+    id: 'shop-sidewalk',
     loop: true,
     points: [
-      { x: -14, y: 0, z: 6.5 },
-      { x: 14, y: 0, z: 6.7 },
+      { x: -0.04, y: 0.545, z: 0.085 },
+      { x: 1.04, y: 0.545, z: 0.085 },
     ],
   },
   {
-    id: 'sidewalk-far',
+    id: 'curb',
     loop: true,
     points: [
-      { x: 13, y: 0, z: 14.5 },
-      { x: -13, y: 0, z: 14.2 },
-    ],
-  },
-  {
-    id: 'cross-mid',
-    loop: true,
-    points: [
-      { x: -10, y: 0, z: 10.0 },
-      { x: -2, y: 0, z: 10.6 },
-      { x: 6, y: 0, z: 10.2 },
-      { x: 12, y: 0, z: 11.0 },
-      { x: 6, y: 0, z: 11.4 },
-      { x: -2, y: 0, z: 11.0 },
+      { x: 1.04, y: 0.62, z: 0.1 },
+      { x: -0.04, y: 0.62, z: 0.1 },
     ],
   },
 ];

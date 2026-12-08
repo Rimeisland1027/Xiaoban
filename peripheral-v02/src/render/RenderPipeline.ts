@@ -50,7 +50,7 @@ export class RenderPipeline {
     private config: PrototypeConfig,
   ) {
     const aspect = 16 / 9;
-    this.eyeCamera = new THREE.PerspectiveCamera(56, aspect, 0.05, 120);
+    this.eyeCamera = new THREE.PerspectiveCamera(50, aspect, 0.05, 80);
     placeEyeCamera(this.eyeCamera, config);
 
     this.near = buildNearScene(config);

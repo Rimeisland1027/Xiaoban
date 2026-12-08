@@ -2,7 +2,7 @@ import type { PrototypeConfig } from '../config';
 import { createPedestrian, type Pedestrian } from './Pedestrian';
 import { pathLength, samplePath, STREET_PATHS } from './Paths';
 
-const HUMAN_COLORS = [0xb08968, 0x8d6e63, 0x6d4c41, 0xc2a383, 0x9e9e9e, 0x795548];
+const COAT_COLORS = [0x243044, 0xb23b3b, 0xd9d3c8, 0x3e6b4f, 0x1c1c1c, 0x8d5a3c, 0x355f86];
 
 export class Simulation {
   pedestrians: Pedestrian[] = [];
@@ -23,10 +23,12 @@ export class Simulation {
     const next: Pedestrian[] = [];
     for (let i = 0; i < this.config.pedestrianCount; i += 1) {
       const path = STREET_PATHS[i % STREET_PATHS.length]!;
-      const variant = i % 5 === 0 ? 'dog' : i % 7 === 0 ? 'frog' : 'human';
+      const eligible = i < this.config.anomalyEligibleCount;
+      const variant = !eligible ? 'human' : i % 2 === 0 ? 'dog' : 'frog';
       const action = variant === 'dog' ? 'schoolWalk' : i % 3 === 0 ? 'phoneWalk' : 'walk';
-      const speed = 0.85 + (i % 5) * 0.12;
-      const pathT = (i * 0.137) % 1;
+      const speed = 0.03 + (i % 5) * 0.006;
+      const edgeSlots = [0.06, 0.9, 0.16];
+      const pathT = eligible ? edgeSlots[i] ?? 0.1 : (0.2 + i * 0.07) % 1;
       const sample = samplePath(path, pathT);
       next.push(
         createPedestrian({
@@ -36,12 +38,12 @@ export class Simulation {
           heading: sample.heading,
           action,
           variant,
-          eligibleForAnomaly: i < this.config.anomalyEligibleCount,
+          eligibleForAnomaly: eligible,
           speed,
           pathT,
           pathDir: i % 2 === 0 ? 1 : -1,
-          color: HUMAN_COLORS[i % HUMAN_COLORS.length]!,
-          height: variant === 'dog' ? 0.85 : 1.55 + (i % 4) * 0.05,
+          color: COAT_COLORS[i % COAT_COLORS.length]!,
+          height: sample.position.z,
         }),
       );
     }
@@ -57,14 +59,16 @@ export class Simulation {
       const path = STREET_PATHS.find((p) => p.id === ped.pathId) ?? STREET_PATHS[0]!;
       const len = pathLength(path);
       ped.pathT = ((ped.pathT + (ped.speed * dt * ped.pathDir) / len) % 1 + 1) % 1;
-      const before = { ...ped.position };
+      const beforeU = ped.screenU;
       const sample = samplePath(path, ped.pathT);
-      ped.position = sample.position;
+      ped.screenU = sample.position.x;
+      ped.screenV = sample.position.y;
+      ped.frameHeight = sample.position.z;
       ped.heading = sample.heading;
       ped.velocity = {
-        x: (ped.position.x - before.x) / Math.max(dt, 1e-4),
+        x: (ped.screenU - beforeU) / Math.max(dt, 1e-4),
         y: 0,
-        z: (ped.position.z - before.z) / Math.max(dt, 1e-4),
+        z: 0,
       };
       ped.animationTime += dt;
       ped.gaitPhase = (ped.animationTime * ped.speed * 1.7) % 1;

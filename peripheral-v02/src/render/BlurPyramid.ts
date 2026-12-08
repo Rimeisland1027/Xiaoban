@@ -44,10 +44,10 @@ export class BlurPyramid {
     if (this.levels.length === 0) return [];
 
     // Level 0 is a lightly blurred copy of source for interpolation.
-    this.blurTo(renderer, source, this.levels[0]!, this.temp[0]!, 1);
+    this.blurTo(renderer, source, this.levels[0]!, this.temp[0]!, 2);
     for (let i = 1; i < this.levels.length; i += 1) {
       const prev = this.levels[i - 1]!.texture;
-      this.blurTo(renderer, prev, this.levels[i]!, this.temp[i]!, 1 + i);
+      this.blurTo(renderer, prev, this.levels[i]!, this.temp[i]!, 2 + i * 1.6);
     }
     return this.levels.map((l) => l.texture);
   }
