@@ -2,7 +2,7 @@
 
 ## 做了什么
 
-按标准仓库结构和英文路径重做私有库 `Rimeisland1027/Xiaoban`。工作区保持原样（`handoff/`、`firmware/xiaozhi_tutor/server/` 等旧路径不变），仓库是干净的镜像，两者用 `docs/architecture/repository-map.md` 对照。
+按标准仓库结构和英文路径重做私有库 `Rimeisland1027/Xiaoban`。工作区保持原样（`docs/devlog/`、`firmware/xiaozhi_tutor/server/` 等旧路径不变），仓库是干净的镜像，两者用 `docs/architecture/repository-map.md` 对照。
 
 - 提交 `2dcbe05`：重组结构、英文路径、新增仓库文档。
 - 提交随后一条：补充 CI 位置与测试路径说明。
@@ -42,9 +42,11 @@ docs/          design/、knowledge/、questions/yuwen-g3s/、hardware/、archite
 - `server/test_invite_audio.py`、`server/test_reading_hints.py`：缓存不存在时 `skipTest`。
 - 其余业务代码未改。
 
-## 没做成的一件事
+## CI（已补上）
 
-`.github/workflows/tests.yml` 推不上去：当前 `gh` 的 OAuth token 只有 `gist、read:org、repo`，没有 `workflow` scope，GitHub 拒绝创建 workflow 文件。现在 CI 定义放在 `deploy/ci-tests.yml`，要在网页上或换一个有 `workflow` scope 的 token 复制到 `.github/workflows/tests.yml` 即可；`gh auth refresh -s workflow` 需要人工在浏览器确认。
+用户执行 `gh auth refresh -s workflow` 后，token 有了 `workflow` 权限。`.github/workflows/tests.yml` 已推送（`271a1bb`），首次运行 35 秒通过；随后把 `actions/checkout`、`actions/setup-python` 升到 v5 / v6（`3d52a70`），再次运行 30 秒通过。
+
+工作流在 `ubuntu-latest` 上用 Python 3.12 跑 `python -B -m unittest discover -s server -v`，环境变量与本地一致（题库、拼音表、临时库和卡片目录都指向仓库内路径）。
 
 ## 回退
 
