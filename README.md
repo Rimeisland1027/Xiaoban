@@ -1,72 +1,115 @@
-# 小伴伴学机器人
+# Xiaoban — a patient voice tutor for primary-school kids
 
-面向小学生的口头伴学机器人。设备是 ESP32-S3 + 360×360 圆屏，家长在网页上选课，孩子唤醒设备后说「开始复习」，小伴按题型收音、判分、追问，答完把结果写进知识星图，并据此安排下一次复习。
+Xiaoban is a round-screen ESP32-S3 companion robot for primary-school children. A parent picks a lesson on the web page; the child wakes the robot and says “start review”. Xiaoban asks the questions, listens according to the type of question, grades the spoken answer, asks at most one follow-up when something is missing, and writes the result into a personal knowledge graph that drives the next review.
 
-本仓库是**私有仓库**，保存项目源码、题库、文档和开发交接。教材 PDF、固件镜像、模型权重、学生答题库不在这里。
+This is a **private repository** for project source, question banks, documentation and development logs. Textbook PDFs, firmware images, model weights and student records are not stored here.
 
-## 组成
+## How it works
 
-| 部分 | 位置 | 说明 |
-| --- | --- | --- |
-| 设备固件（板级） | `firmware/xiaozhi_tutor/boards/` | 圆屏场景、阅读分区与翻页、字卡、加粗、触摸、Wi-Fi 配网 |
-| 语音服务改动 | `firmware/xiaozhi_tutor/server/`、`server/*.patch` | 伴学对话流程、分题型收音、知识桥接、古诗带背 |
-| 判题与题库服务（8092） | `server/` | 出题、判分、字卡渲染、单题调试、复习进度 |
-| 知识星图与复习排课（8096） | `server/knowledge_*.py` | 知识点、掌握度、FSRS 复习计划、个人星图 |
-| 网关与网页（8088） | `web/xiaoban/`、`server/local_gateway.py` | 家长选课、单题练习、知识星图、知识树 |
-| 题库 | `knowledge_base/` | 三上 844 道、六下 541 道，共 1385 道 |
-| 工具 | `tools/` | 题库构建、题目音频、VAD 回放、唤醒模型检查 |
-| 开发交接 | `handoff/` | 每日日志、专题交接、回退说明（只保留 Markdown） |
-
-## 自研与底座
-
-本项目的设备侧建立在两个 MIT 开源项目之上：
-
-- [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)：ESP32 固件框架、音频链路、WebSocket 协议、LVGL 显示。
-- [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server)：VAD / ASR / TTS、会话管理、大模型对话。
-
-**伴学这一层是本项目自研**：题库与判分规则、分题型收音策略（首次开口 / 句中停顿 / 最长回答分开计时，语义完整性本地判断）、伴学对话流程、知识星图与复习排课、圆屏阅读与字卡、家长端网页。
-
-改动清单、代码行数和对外表述见 [`docs/技术边界.md`](docs/技术边界.md)；上游版权声明见 [`NOTICE`](NOTICE)。
-
-## 本机运行
-
-小伴在本机以六个常驻服务运行（端口只是当前约定）：
-
-| 端口 | 服务 |
-| --- | --- |
-| 8000 / 8003 | 语音服务（WebSocket / OTA） |
-| 8088 | 网关与网页 |
-| 8092 | 判题与题库服务 |
-| 8095 | 本地 TTS |
-| 8096 | 知识星图与复习排课 |
-
-判题服务的环境变量示例见 [`server/env-8092.example.sh`](server/env-8092.example.sh)。语音服务来自上游项目的运行目录，本仓库只保存它的改动补丁（`server/xiaozhi-*.patch`、`server/smart-turn.patch`）。运行目录、绝对路径和启动脚本与具体机器绑定，不随仓库分发。
-
-## 验证
-
-```bash
-# 服务端回归（需要带 pypinyin 的 Python 环境）
-python -B -m unittest discover -s server -v
-
-# 只跑伴学交接相关
-python -B -m unittest discover -s server -p test_tutor_handoff.py -v
-
-# 数学判分冒烟
-python -B tools/math_smoke.py
+```
+┌────────────────────┐        WebSocket / OTA        ┌──────────────────────────┐
+│ ESP32-S3 round LCD │ ◀───────────────────────────▶ │ voice service (upstream  │
+│ firmware           │   audio, JSON control frames  │ xiaozhi-esp32-server +   │
+│ (upstream          │                               │ our tutor modules)       │
+│ xiaozhi-esp32 +    │                               │  · per-question policy   │
+│ our board UI)      │                               │  · semantic completeness │
+└────────────────────┘                               └────────────┬─────────────┘
+                                                                  │ HTTP
+                                                     ┌────────────▼─────────────┐
+                                                     │ 8092 grading service     │
+                                                     │  · question bank         │
+                                                     │  · grading rules         │
+                                                     │  · cards, single-question│
+                                                     │    debug, review state   │
+                                                     └────────────┬─────────────┘
+                                                                  │
+                          ┌───────────────────────────────────────┼──────────────────┐
+                          │                                       │                  │
+                ┌─────────▼─────────┐                  ┌──────────▼────────┐  ┌──────▼──────┐
+                │ 8096 knowledge    │                  │ 8088 gateway +    │  │ 8095 TTS    │
+                │ graph / FSRS      │                  │ parent pages      │  │ (CosyVoice) │
+                └───────────────────┘                  └───────────────────┘  └─────────────┘
 ```
 
-## 数据与隐私
+## Repository layout
 
-- 题库参照人教版教材编写，**仅用于本项目教学与演示**；教材原文和 PDF 不随仓库分发。
-- 学生答题记录保存在本机数据库，**不进仓库**。
-- ASR / VAD / TTS 模型权重**不进仓库**。
-- 配置里的调试口令、设备 ID、服务器凭据使用占位符或环境变量，真实值只留在本机。
+| Path | Contents |
+| --- | --- |
+| `server/` | Grading and question service (8092), knowledge graph and review scheduling (8096), gateway (8088), regression tests |
+| `voice/` | Tutor modules copied into the upstream voice server: review flow, knowledge bridge, semantic completeness, sleep handling |
+| `patches/` | Diffs against the upstream voice server and firmware |
+| `firmware/xiaozhi_tutor/` | Board-level sources for the upstream xiaozhi-esp32 project (round screen, reader paging, cards, touch, Wi-Fi setup) |
+| `firmware/wake_word/` | Wake-word detector sources and partition map |
+| `web/xiaoban/` | Parent pages: lesson selection, single-question practice, knowledge graph, knowledge tree |
+| `knowledge_base/` | Question banks: 844 grade-3 questions and 541 grade-6 questions (1,385 in total), plus the legacy generators that produced the unit-1 banks |
+| `tools/` | Audio generation, VAD/ASR replay, wake-model inspection |
+| `deploy/` | systemd units and nginx snippets |
+| `legacy/` | Superseded prototypes and old service entry points, kept for reference only |
+| `docs/` | Design notes, question authoring rules, knowledge points and the development log |
+| `docs/devlog/` | One entry per day plus per-topic hand-offs (content in Chinese) |
 
-## 状态与交接
+## Quick start
 
-- 当前能用的功能、待验收项和回退位置，以 Notion「01 · 当前状态与交接」为准；每天的过程写在「02 · 开发日志」。
-- 仓库内 `handoff/` 是同一天的本地留档，含专题交接、证据说明和回退步骤；内部地址仅作开发记录，仓库保持私有。
+The grading service is plain Python and is the easiest part to run.
 
-## 许可
+```bash
+python -m pip install -r requirements.txt
 
-本仓库代码以 Apache-2.0 发布（见 [`LICENSE`](LICENSE)），其中基于上游 MIT 项目的部分仍遵循其原许可，见 [`NOTICE`](NOTICE)。
+export XIAOBAN_KB="$PWD/knowledge_base/yuwen_g3s_unit1.json"
+export XIAOBAN_ENGLISH_KB="$PWD/knowledge_base/yingyu_pep_g3s_unit1.json"
+export XIAOBAN_MATH_KB="$PWD/knowledge_base/shuxue_rj_g3s_unit1.json"
+export XIAOBAN_YUWEN_FULL_KB="$PWD/knowledge_base/yuwen_g3s_full.json"
+export XIAOBAN_PINYIN="$PWD/server/pinyin_map.json"
+export XIAOBAN_DB="$PWD/tmp/xiaoban.db"
+export XIAOBAN_CARDS="$PWD/tmp/cards"
+
+python -B server/xiaoban_service.py
+```
+
+The full variable list is in [`server/env-8092.example.sh`](server/env-8092.example.sh). The web pages are served by the gateway (`server/local_gateway.py`).
+
+### Tests
+
+```bash
+python -B -m unittest discover -s server -v
+```
+
+Two tests that read generated audio caches (`invite_audio/`, `reading_hints/`)
+skip when those caches are absent; the caches are not committed. The same
+environment variables are used by the CI workflow in `.github/workflows/`.
+
+Tools that replay real Silero VAD or SenseVoice audio need the extra packages in `requirements-tools.txt`.
+
+### Voice service and firmware
+
+Both are built on top of upstream projects and are not vendored here:
+
+- **Voice service**: deploy [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server), then apply `patches/` and copy `voice/*.py` into its `core/handle/` and `core/providers/` as described in [`docs/architecture/boundaries.md`](docs/architecture/boundaries.md).
+- **Firmware**: use [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) with ESP-IDF 5.4.1, copy `firmware/xiaozhi_tutor/` into `main/boards/`, and apply the board-level changes listed in the same document.
+
+## Design notes
+
+- [`docs/architecture/boundaries.md`](docs/architecture/boundaries.md) — which layers come from upstream and which are ours.
+- [`docs/design/question-design-spec.md`](docs/design/question-design-spec.md) — question rules: one cognitive action per item, screen text vs spoken text, evidence types (content in Chinese).
+- [`docs/design/voice-spec.md`](docs/design/voice-spec.md) — voice generation rules.
+- [`docs/knowledge/`](docs/knowledge/) — knowledge-point breakdown per subject.
+- [`docs/questions/yuwen-g3s/`](docs/questions/yuwen-g3s/) — question-by-question review of the grade-3 Chinese bank.
+
+The core listening logic lives in `server/listen_policy.py` (per-question policy) and `voice/completeness.py` (local semantic completeness rules).
+
+## Data and privacy
+
+- The question banks are written against the PEP textbooks and are used for teaching and demonstration only. Textbook text and PDFs are not redistributed here.
+- Student answers and mastery records live in a local database and are never committed.
+- ASR/VAD/TTS model weights are not committed.
+- Debug tokens, device IDs and server credentials are placeholders or environment variables; real values stay on the operator machine.
+
+## Documentation and history
+
+- `docs/devlog/` keeps the day-by-day development record and per-topic hand-offs. Content is Chinese; paths are English.
+- `AGENTS.md` describes the working rules for contributors and AI agents.
+- Current project status (what works, what still needs a device test) is maintained in Notion; the repo mirrors the same decisions in `docs/devlog/`.
+
+## License
+
+Apache-2.0 for this repository (see [`LICENSE`](LICENSE)). Parts derived from upstream MIT projects remain under their original licenses — see [`NOTICE`](NOTICE).

@@ -12,9 +12,10 @@ import time
 from types import SimpleNamespace
 import unittest
 from unittest.mock import AsyncMock, Mock, patch
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 ROOT = Path(__file__).resolve().parents[1]
-BRIDGE = ROOT / "firmware/xiaozhi_tutor/server/knowledgeVoice.py"
+BRIDGE = voice_module("knowledgeVoice.py")
 CONTEXT = "xiaoban-kg-v1"
 
 

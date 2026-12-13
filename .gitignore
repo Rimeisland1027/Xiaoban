@@ -1,31 +1,31 @@
-# 二进制与构建产物
+# Binaries and build output
 *.bin
 *.elf
 *.map
 build/
 dist/
 
-# 数据库与模型
+# Databases and models
 *.db
 *.sqlite
 *.sqlite3
 *.pt
 *.onnx
 
-# 音频与图像缓存
+# Audio and image caches
 *.wav
 *.mp3
 *.pcm
 *.opus
 
-# 第三方资料
+# Third-party documents
 *.pdf
 *.doc
 *.docx
 *.pptx
 *.xlsx
 
-# 运行与缓存
+# Runtime and caches
 __pycache__/
 *.pyc
 .venv/
@@ -36,7 +36,7 @@ work/
 logs/
 *.log
 
-# 本机配置与凭据
+# Local configuration and credentials
 .env
 *.local
 server/env-8092.sh
@@ -46,7 +46,7 @@ llm.json
 *.pem
 *.key
 
-# 编辑器与工具
+# Editors and tools
 .claude/
 .infinite-canvas/
 .idea/

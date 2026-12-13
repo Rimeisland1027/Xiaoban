@@ -1,0 +1,5 @@
+# Extra dependencies for the offline replay / audio tools in tools/.
+# The voice service itself runs on the upstream project's own environment.
+onnxruntime>=1.17
+funasr>=1.1
+soundfile>=0.12

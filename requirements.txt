@@ -1,0 +1,9 @@
+# Runtime dependencies for the grading / knowledge / gateway services.
+numpy>=1.26
+pypinyin>=0.50
+Pillow>=10
+websockets>=13
+
+# FSRS scheduler. A vendored copy also exists in server/fsrs_vendor/ as a
+# fallback for offline machines; keep this pin in sync with it.
+fsrs==6.3.0

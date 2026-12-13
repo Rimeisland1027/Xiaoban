@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import xiaoban_service as service
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,10 +67,10 @@ class FullBankContractTests(unittest.TestCase):
 
     def test_voice_copy_is_child_facing_and_bounded(self):
         authored = json.loads(
-            (ROOT / "drafts/yuwen_g3s/question_bank.json").read_text(encoding="utf-8")
+            source_file("yuwen_g3s/question_bank.json").read_text(encoding="utf-8")
         )
         overrides = json.loads(
-            (ROOT / "drafts/yuwen_g3s/voice_copy_overrides.json").read_text(
+            source_file("yuwen_g3s/voice_copy_overrides.json").read_text(
                 encoding="utf-8"
             )
         )

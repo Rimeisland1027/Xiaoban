@@ -15,6 +15,7 @@ import knowledge_mastery as mastery
 import knowledge_review as review
 import knowledge_store as store
 import test_knowledge_identity as base
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 class MasteryTests(unittest.TestCase):
@@ -155,7 +156,7 @@ class FormalTests(unittest.TestCase):
     def test_voice_reconnect_display_and_lost_response(self):
         first = self.prepare()
         root = Path(__file__).resolve().parents[1]
-        path = root / "firmware/xiaozhi_tutor/server/knowledgeVoice.py"
+        path = voice_module("knowledgeVoice.py")
         spec = importlib.util.spec_from_file_location("knowledge_voice_test", path)
         voice = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(voice)

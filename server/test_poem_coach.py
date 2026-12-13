@@ -3,6 +3,7 @@ from pathlib import Path
 from unittest.mock import patch
 import xiaoban_service as s
 import test_course_progress as prog
+from test_paths import first_existing, source_file, voice_dir, voice_module
 c=s.poem_coach
 class Coach(unittest.TestCase):
     @classmethod
@@ -103,7 +104,7 @@ class Coach(unittest.TestCase):
         self.assertEqual(out['verdict'],'partial')
 
     def test_probe(self):
-        spec=importlib.util.spec_from_file_location('probe',Path(__file__).resolve().parents[1]/'firmware/xiaozhi_tutor/server/completeness.py')
+        spec=importlib.util.spec_from_file_location('probe',voice_module("completeness.py"))
         probe=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(probe)
         p=s.question_payload(self.q)['listen_policy']

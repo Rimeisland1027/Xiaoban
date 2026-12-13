@@ -1,0 +1,8 @@
+# Normalize text files; keep scripts LF and binaries untouched.
+* text=auto eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bin binary

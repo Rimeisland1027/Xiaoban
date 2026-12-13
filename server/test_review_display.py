@@ -7,11 +7,12 @@ import sys
 from types import SimpleNamespace
 import unittest
 from unittest.mock import AsyncMock, MagicMock, patch
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 class ReviewDisplay(unittest.IsolatedAsyncioTestCase):
     async def test_clear_previous_user_before_prompt(self):
-        path = Path(__file__).resolve().parents[1] / "firmware/xiaozhi_tutor/server/tutorFlow.py"
+        path = voice_module("tutorFlow.py")
         spec = importlib.util.spec_from_file_location("review_display", path)
         flow = importlib.util.module_from_spec(spec)
         util = SimpleNamespace(audio_bytes_to_data_stream=lambda data, callback, **kw: callback(b"opus"))
@@ -41,7 +42,7 @@ class ReviewDisplay(unittest.IsolatedAsyncioTestCase):
         self.assertNotIn("坪坝",tutor.reading_retry_prompt(tutor.READING_ITEMS["L01-P1-M1-Q4"]))
 
     async def test_prompt_once_per_question(self):
-        path = Path(__file__).resolve().parents[1] / "firmware/xiaozhi_tutor/server/tutorFlow.py"
+        path = voice_module("tutorFlow.py")
         spec = importlib.util.spec_from_file_location("review_display", path)
         flow = importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules, {"core.handle.sendAudioHandle": MagicMock(),

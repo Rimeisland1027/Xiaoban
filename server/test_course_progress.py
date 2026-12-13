@@ -8,6 +8,7 @@ from unittest.mock import AsyncMock, patch
 import test_knowledge_identity as base
 import publish_g6x_curriculum as catalogue
 import xiaoban_service as tutor
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 class Progress(TestCase):
@@ -96,7 +97,7 @@ class Progress(TestCase):
             self.assertTrue(self.answer(q,'错')['done'])
 
     def test_voice_reconnect(self):
-        path=Path(__file__).resolve().parents[1]/'firmware/xiaozhi_tutor/server/knowledgeVoice.py'
+        path=voice_module("knowledgeVoice.py")
         spec=importlib.util.spec_from_file_location('course_voice',path)
         voice=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(voice)

@@ -9,6 +9,7 @@ from types import ModuleType, SimpleNamespace
 from unittest.mock import patch
 
 import xiaoban_service as service
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 class ReadingHints(unittest.TestCase):
@@ -19,13 +20,15 @@ class ReadingHints(unittest.TestCase):
         sender.sendAudioMessage=None
         dto=ModuleType("core.providers.tts.dto.dto")
         dto.SentenceType=object()
-        src=Path(__file__).resolve().parents[1]/"firmware/xiaozhi_tutor/server/tutorFlow.py"
+        src=voice_module("tutorFlow.py")
         spec=importlib.util.spec_from_file_location("reading_flow",src)
         cls.flow=importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules,{sender.__name__:sender,dto.__name__:dto}):
             spec.loader.exec_module(cls.flow)
 
     def test_reading_cache(self):
+        if not (voice_dir()/'reading_hints').is_dir():
+            self.skipTest('reading hint cache is not part of the repository')
         seen=set()
         for q in service._qindex.values():
             items=service.reading_items(q)
@@ -49,7 +52,8 @@ class ReadingHints(unittest.TestCase):
         voice=self.flow
         text=service.reading_answer_say((('剔出','剔','tī'),('奄奄待毙','毙','bì')))
         self.assertEqual(list(voice._hint_parts([text+' 这道题再练一次。','下一题。'])),[text,'这道题再练一次。','下一题。'])
-        self.assertTrue(asyncio.run(voice._synthesize(SimpleNamespace(),text,1)).startswith(b'RIFF'))
+        if (voice_dir()/'reading_hints').is_dir():
+            self.assertTrue(asyncio.run(voice._synthesize(SimpleNamespace(),text,1)).startswith(b'RIFF'))
         self.assertNotIn('[',voice._plain(text))
         self.assertIsNone(voice._hint_audio('正确的读音是：临时题目。'))
 

@@ -4,6 +4,7 @@ from types import SimpleNamespace
 from unittest.mock import AsyncMock,patch
 import test_course_progress as prog
 import knowledge_store as store
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 class Boundary(unittest.TestCase):
     def setUp(self):
@@ -11,7 +12,7 @@ class Boundary(unittest.TestCase):
         c.setUp()
         self.addCleanup(c.doCleanups)
         c.pick.return_value=(('YW6X-FULL-L03',1),None)
-        path=Path(__file__).resolve().parents[1]/'firmware/xiaozhi_tutor/server/knowledgeVoice.py'
+        path=voice_module("knowledgeVoice.py")
         spec=importlib.util.spec_from_file_location('boundary_voice',path)
         v=self.voice=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(v)

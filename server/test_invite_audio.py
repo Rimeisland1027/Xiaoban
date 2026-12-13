@@ -11,9 +11,10 @@ from types import SimpleNamespace
 from unittest.mock import AsyncMock, MagicMock, patch
 
 import xiaoban_service as tutor
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
-SOURCE=Path(__file__).resolve().parents[1]/'firmware/xiaozhi_tutor/server'
+SOURCE=voice_dir()
 
 
 def module(name):
@@ -26,6 +27,8 @@ def module(name):
 class CachedReview(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if not (SOURCE/'invite_audio').is_dir():
+            raise unittest.SkipTest('invite audio cache is not part of the repository')
         tutor.load_kb()
         cls.cache=module('reviewAudio')
 

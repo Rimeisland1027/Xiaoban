@@ -1,0 +1,30 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    env:
+      XIAOBAN_KB: ${{ github.workspace }}/knowledge_base/yuwen_g3s_unit1.json
+      XIAOBAN_ENGLISH_KB: ${{ github.workspace }}/knowledge_base/yingyu_pep_g3s_unit1.json
+      XIAOBAN_MATH_KB: ${{ github.workspace }}/knowledge_base/shuxue_rj_g3s_unit1.json
+      XIAOBAN_YUWEN_FULL_KB: ${{ github.workspace }}/knowledge_base/yuwen_g3s_full.json
+      XIAOBAN_PINYIN: ${{ github.workspace }}/server/pinyin_map.json
+      XIAOBAN_DB: ${{ github.workspace }}/tmp/ci.db
+      XIAOBAN_CARDS: ${{ github.workspace }}/tmp/cards
+      XIAOBAN_DEBUG_TOKEN: ci-token
+      XIAOBAN_DEBUG_DEVICE: ci-device
+      XIAOBAN_PUBLIC_BASE_URL: http://127.0.0.1:8088
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run tests
+        run: python -B -m unittest discover -s server -v

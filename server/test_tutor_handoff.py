@@ -17,6 +17,7 @@ from types import ModuleType, SimpleNamespace
 from unittest.mock import AsyncMock, MagicMock, patch
 
 import xiaoban_service as service
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,7 +66,7 @@ class DebugTests(unittest.TestCase):
             dto = ModuleType("core.providers.tts.dto.dto")
             dto.SentenceType = object()
             spec = importlib.util.spec_from_file_location(
-                "debug_flow", ROOT / "firmware/xiaozhi_tutor/server/tutorFlow.py")
+                "debug_flow", voice_module("tutorFlow.py"))
             flow = importlib.util.module_from_spec(spec)
             with patch.dict(sys.modules, {audio.__name__: audio, dto.__name__: dto}):
                 spec.loader.exec_module(flow)
@@ -423,7 +424,7 @@ class VoiceTests(unittest.IsolatedAsyncioTestCase):
         audio.sendAudioMessage = audio.send_tts_message = AsyncMock()
         dto = ModuleType("core.providers.tts.dto.dto")
         dto.SentenceType = object()
-        spec = importlib.util.spec_from_file_location("tested_flow", ROOT / "server/tutorFlow.py")
+        spec = importlib.util.spec_from_file_location("tested_flow", first_existing("legacy/tutorFlow-20261126.py", "server/tutorFlow.py"))
         flow = importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules, {audio.__name__: audio, dto.__name__: dto}):
             spec.loader.exec_module(flow)

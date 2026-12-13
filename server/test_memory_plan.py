@@ -8,6 +8,7 @@ from unittest.mock import AsyncMock, patch
 import test_knowledge_identity as base
 import publish_g6x_curriculum as catalogue
 import xiaoban_service as tutor
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 class MemoryTest(TestCase):
@@ -75,7 +76,7 @@ class MemoryTest(TestCase):
         self.seed('wrong')
         self.clock.return_value+=601000
         a=self.api
-        path=Path(__file__).resolve().parents[1]/'firmware/xiaozhi_tutor/server/knowledgeVoice.py'
+        path=voice_module("knowledgeVoice.py")
         spec=importlib.util.spec_from_file_location('daily_voice',path)
         voice=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(voice)
@@ -93,7 +94,7 @@ class MemoryTest(TestCase):
 
     def test_wake_offer(self):
         a = self.api
-        path = Path(__file__).resolve().parents[1]/'firmware/xiaozhi_tutor/server/knowledgeVoice.py'
+        path = voice_module("knowledgeVoice.py")
         spec = importlib.util.spec_from_file_location('invite_voice',path)
         voice = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(voice)

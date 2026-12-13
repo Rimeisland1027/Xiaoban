@@ -14,6 +14,7 @@ import knowledge_store as store
 import publish_g6x_curriculum as catalogue
 import test_knowledge_identity as base
 import xiaoban_service as tutor
+from test_paths import first_existing, source_file, voice_dir, voice_module
 
 
 class StarSync(unittest.TestCase):
@@ -27,7 +28,7 @@ class StarSync(unittest.TestCase):
                                          CARD_DIR=str(api.db.parent/"cards")))
         tutor.init_db()
         tutor.load_kb()
-        path = Path(__file__).resolve().parents[1]/"firmware/xiaozhi_tutor/server/tutorFlow.py"
+        path = voice_module("tutorFlow.py")
         spec = importlib.util.spec_from_file_location("star_flow", path)
         flow = self.flow = importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules, {"core.handle.sendAudioHandle": MagicMock(),
