@@ -23,6 +23,6 @@ authors.
 
 ## Devlog
 
-`devlog/INDEX.md` lists every daily log and topic folder. The operator working
-copy keeps the same content under its original `handoff/` directory; the
-mapping is in [`architecture/repository-map.md`](architecture/repository-map.md).
+`devlog/INDEX.md` lists every daily log and topic folder. The working copy uses
+the same `docs/devlog/` layout as the repository; older `handoff/` paths are
+mapped in [`devlog/MOVED-PATHS.md`](devlog/MOVED-PATHS.md).

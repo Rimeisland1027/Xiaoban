@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """
 把单元题库导入现有 tutor.db（knowledge_points 表），供小伴复习引擎直接使用。
-- 默认目标：../tutor/tutor.db（可用环境变量 XIAOBAN_TUTOR_DB 指定，与 tutor_engine 一致）
+- 默认目标：../legacy/tutor-engine/tutor.db（可用环境变量 XIAOBAN_TUTOR_DB 指定，与 tutor_engine 一致）
 - 导入前自动备份；可重复运行（先清除同前缀旧条目再插入，幂等）
 - 每题映射为一条 knowledge_points：subject/level=tutor_level(1识记/2理解/3应用)
 用法：
-    python import_to_tutor.py                 # 默认导入语文第一单元到 ../tutor/tutor.db
+    python import_to_tutor.py                 # 默认导入语文第一单元到 ../legacy/tutor-engine/tutor.db
     python import_to_tutor.py --json yingyu_pep_g3s_unit1.json --subject 英语 --prefix 三上英语U1·
     XIAOBAN_TUTOR_DB=/path/to/test.db python import_to_tutor.py   # 导入到指定库
 """
@@ -19,7 +19,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_DB = os.path.join(os.path.dirname(HERE), "tutor", "tutor.db")
+DEFAULT_DB = os.path.join(os.path.dirname(HERE), "legacy", "tutor-engine", "tutor.db")
 
 
 def main():

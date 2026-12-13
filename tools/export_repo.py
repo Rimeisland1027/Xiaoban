@@ -19,6 +19,7 @@ INCLUDE = [
     "server", "voice", "patches", "deploy", "legacy", "firmware", "web",
     "knowledge_base", "tools", "docs",
 ]
+FILES_EXTRA = [".github"]
 FILES = [
     "AGENTS.md", "README.md", "README.zh-CN.md", "CHANGELOG.md",
     "CONTRIBUTING.md", "NOTICE", "LICENSE", ".gitignore", ".gitattributes",
@@ -69,7 +70,7 @@ def main():
         if src.is_file():
             shutil.copy2(src, dest / name)
             copied += 1
-    for top in INCLUDE:
+    for top in INCLUDE + FILES_EXTRA:
         src_root = ROOT / top
         if not src_root.exists():
             continue

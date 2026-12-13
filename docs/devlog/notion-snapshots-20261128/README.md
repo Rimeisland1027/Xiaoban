@@ -2,7 +2,7 @@
 
 [Notion 原页](https://app.notion.com/p/4222eafc9ddc8161a338d5cfc0e151ff) · 导出于 2026-11-28（Asia/Tokyo）
 
-本快照包含知识库首页和全部 11 个条目。页面内的本项目链接已指向本地文件。历史文档中的服务器、镜像和状态以对应日期为准。执行迁移时先读最新开发日志和[迁移指南](../DeepSeek-%E5%B0%8F%E4%BC%B4%E6%9C%AC%E6%9C%BA%E8%BF%81%E7%A7%BB%E6%8C%87%E5%8D%97.md)。
+本快照包含知识库首页和全部 11 个条目。页面内的本项目链接已指向本地文件。历史文档中的服务器、镜像和状态以对应日期为准。执行迁移时先读最新开发日志和[迁移指南](../deepseek-local-migration-guide.md)。
 
 ## 开工先读（每个 agent / 每次接手）
 
@@ -22,12 +22,12 @@
 
 最近更新：2026-11-26 —— 语音断句、同音判分、选择题纯文字、固件字卡修复。
 
-- [00 · 开工必读（每个 agent 先读）](00-%E5%BC%80%E5%B7%A5%E5%BF%85%E8%AF%BB.md)
+- [00 · 开工必读（每个 agent 先读）](00-getting-started.md)
 
-- [01 · 当前状态与交接](01-%E5%BD%93%E5%89%8D%E7%8A%B6%E6%80%81%E4%B8%8E%E4%BA%A4%E6%8E%A5.md)
+- [01 · 当前状态与交接](01-current-status.md)
 
-- [02 · 开发日志](02-%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/README.md)
+- [02 · 开发日志](02-devlog/README.md)
 
-- [03 · 操作手册](03-%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C/README.md)
+- [03 · 操作手册](03-operations/README.md)
 
-- [04 · 交付与证据](04-%E4%BA%A4%E4%BB%98%E4%B8%8E%E8%AF%81%E6%8D%AE.md)
+- [04 · 交付与证据](04-delivery-and-evidence.md)

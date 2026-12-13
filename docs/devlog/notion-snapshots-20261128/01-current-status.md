@@ -19,9 +19,9 @@ Notion 最后编辑时间（UTC） `2026-11-27T14:09:50.241Z`
 - **8092**：已部署同音容错判分、选择题 `display_text`、跳题调试入口 `POST /api/set_start`。
 - **11 月 27 日人工验证**：用户已人工验证语文第一课，反馈没有大问题。
 - **待验证**：选择题纯文字长题干和长选项的换行、三个唤醒词命中率与 30 分钟误唤醒率。
-- **11 月 27 日休眠功能**：整句休眠口令和空闲 15 秒固定结束语已部署小智语音服务，WebSocket 测试验证主动断开与超时播报后断开。真机待验收，线上回滚备份在 `/root/2026-11-27-voice-sleep/`。见 [小伴开发日志｜2026-11-27](02-%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/2026-11-27.md)。
+- **11 月 27 日休眠功能**：整句休眠口令和空闲 15 秒固定结束语已部署小智语音服务，WebSocket 测试验证主动断开与超时播报后断开。真机待验收，线上回滚备份在 `/root/2026-11-27-voice-sleep/`。见 [小伴开发日志｜2026-11-27](02-devlog/2026-11-27.md)。
 - **回滚**：固件原槽备份 `E:\挑战杯-语音升级备份-2026-11-26\ota_0-更新前完整读回.bin`；服务端按上述备份目录恢复后重启。
-- **11 月 27 日复习题调试页**：225 道题可在网页按 `qid` 或题干搜索并一键下发，跳过正式选课确认。浏览器、模拟语音链路、本地回归及固件编译均通过。网站和两项后端已部署，COM8 已刷调试固件。公网网页直达、认读字卡、长选择题播报及回到聆听均经真机串口验证。见 [小伴开发日志｜2026-11-27](02-%E5%BC%80%E5%8F%91%E6%97%A5%E5%BF%97/2026-11-27.md)。
+- **11 月 27 日复习题调试页**：225 道题可在网页按 `qid` 或题干搜索并一键下发，跳过正式选课确认。浏览器、模拟语音链路、本地回归及固件编译均通过。网站和两项后端已部署，COM8 已刷调试固件。公网网页直达、认读字卡、长选择题播报及回到聆听均经真机串口验证。见 [小伴开发日志｜2026-11-27](02-devlog/2026-11-27.md)。
 
 ## 接手三步
 
@@ -36,9 +36,9 @@ Notion 最后编辑时间（UTC） `2026-11-27T14:09:50.241Z`
 | 家长选课 | `web/xiaoban/index.html`、`server/xiaoban_service.py` | `/api/select` 保存后用 `/api/selection` 核对课时 |
 | 确认与出题 | `legacy/tutorFlow-20261126.py`、`server/xiaoban_service.py` | 说“开始复习”进入；确认与判分由题库服务执行 |
 | 题库 | `knowledge_base/*.json` | 语文 6 条目/10 课时/125 题；按课时全量复习 |
-| 字卡 | `server/pinyin_map.json`、`tutor_feed.cc`、`legacy/xiaoban_display.cc` | 认读题出 1bit 卡；选择题走纯文字 |
+| 字卡 | `server/pinyin_map.json`、`tutor_feed.cc`、`firmware/xiaozhi_tutor/boards/xiaoban_display.cc` | 认读题出 1bit 卡；选择题走纯文字 |
 | 唤醒 | `firmware/xiaozhi_wake_xiaoban/`、`tools/srmodels_dump.py` | MultiNet “小伴”，保留“你好小智” |
-| 触摸 | `cst816_touch.cc`、`legacy/xiaoban_display.cc` | I²C 0x15，SDA GPIO1 / SCL GPIO2 |
+| 触摸 | `cst816_touch.cc`、`firmware/xiaozhi_tutor/boards/xiaoban_display.cc` | I²C 0x15，SDA GPIO1 / SCL GPIO2 |
 
 ## 历史基线
 
