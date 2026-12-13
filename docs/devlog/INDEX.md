@@ -67,7 +67,7 @@ Each folder contains the hand-off `README.md` and, where applicable, a
 `2026-12-12-reading-hint` · `2026-12-12-review-display` ·
 `2026-12-12-smart-turn` · `2026-12-12-star` · `2026-12-13-commands` ·
 `2026-12-13-invite-cache` · `2026-12-13-poem` · `2026-12-13-poem-lines` ·
-`2026-12-13-reading` · `2026-12-13-review-boundary` ·
+`2026-12-13-reading` · `2026-12-13-review-boundary` · `2026-12-13-github-standard` ·
 `notion-snapshots-20261128`
 
 ## Notes
