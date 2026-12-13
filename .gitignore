@@ -53,3 +53,12 @@ llm.json
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local-only runtime, caches and third-party documents
+data/
+workspace/
+docs/textbooks/
+docs/competition/
+voice/invite_audio/
+voice/reading_hints/
+voice/poem_audio/
