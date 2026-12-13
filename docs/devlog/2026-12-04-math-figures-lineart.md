@@ -4,7 +4,7 @@
 
 按《数学口答题配图清单》完成全部 15 道配图题，每道题单独生成一张 PNG，文件使用完整题号命名。输出目录：
 
-`drafts/shuxue_g3s/配图/`
+`knowledge_base/source/shuxue_g3s/figures/`
 
 生成脚本：
 

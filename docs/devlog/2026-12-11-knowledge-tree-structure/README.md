@@ -78,5 +78,5 @@
 - 真实服务核对：图谱接口返回 226 个已学知识点，`outline` 含 3 个学科、127 条关系。
   Chrome 打开 `http://127.0.0.1:8088/xiaoban/knowledge-tree.html`，画出 127 条关系弧线，页面脚本无报错。
   截图见 `screens/real-*.png`。
-- 桌面 `启动小伴.cmd` 加了一行知识树网址，原文件在 `before/启动小伴.cmd`。`E:/xiaoban-dev/启动小伴.cmd` 是另一份，没动。
+- 桌面 `start-xiaoban.cmd` 加了一行知识树网址，原文件在 `before/start-xiaoban.cmd`。`E:/xiaoban-dev/start-xiaoban.cmd` 是另一份，没动。
 - 仍未做：公网部署、`publish` 写库、真机。

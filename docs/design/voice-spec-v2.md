@@ -155,7 +155,7 @@
 - 本地生成通过 ≠ 服务加载成功 ≠ 真机播放通过，三者分开记录。
 - 发布前备份旧 WAV、manifest、服务文件与参考音配置。
 - 回滚：恢复旧 manifest 与音频目录，必要时恢复旧权重（见第 2 节备份路径），再重启相关服务。
-- 当前状态：混合参考已注册为 xiaoban_bilingual_v1，8095 服务已切换为 v2.1（统一 zh 零样本，无 speed）；全部 619 题正式缓存已重建，回退索引见 docs/devlog/2026-12-05-bilingual-v2-samples/发布与回退索引.md。
+- 当前状态：混合参考已注册为 xiaoban_bilingual_v1，8095 服务已切换为 v2.1（统一 zh 零样本，无 speed）；全部 619 题正式缓存已重建，回退索引见 docs/devlog/2026-12-05-bilingual-v2-samples/release-rollback-index.md。
 
 ## 11. 变更记录
 

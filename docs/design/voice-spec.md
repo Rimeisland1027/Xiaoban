@@ -92,7 +92,7 @@
 - 缓存索引：`E:\CosyVoice3\CosyVoice3\xiaoban_question_audio_v1\manifest.json`
 - 人工试听页：`E:\CosyVoice3\CosyVoice3\xiaoban_question_audio_v1\review.html`
 - 文案索引：`E:\CosyVoice3\CosyVoice3\xiaoban_question_audio_v1\review_index.tsv`
-- 完整文案清单：`文案清单01.tsv`
+- 完整文案清单：`copy-list-01.tsv`
 
 交付时必须报告题数、唯一文稿数、有效 WAV 数、manifest 条目数、缺失数、哈希不匹配数、损坏数和人工试听状态。
 

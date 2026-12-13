@@ -2,7 +2,7 @@
 """Resolve module locations that differ between the working copy and the repo.
 
 The operator working copy keeps voice modules under
-``firmware/xiaozhi_tutor/server/``; the repository keeps them under ``voice/``.
+``voice/``; the repository keeps them under ``voice/``.
 Tests must pass in both layouts.
 """
 from pathlib import Path
@@ -23,7 +23,7 @@ def voice_dir():
 
 
 def voice_module(name):
-    return first_existing(f"voice/{name}", f"firmware/xiaozhi_tutor/server/{name}")
+    return first_existing(f"voice/{name}", f"voice/{name}")
 
 
 def source_file(relative):

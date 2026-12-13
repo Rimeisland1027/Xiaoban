@@ -2,7 +2,7 @@
 
 ## 做了什么
 
-按标准仓库结构和英文路径重做私有库 `Rimeisland1027/Xiaoban`。工作区保持原样（`docs/devlog/`、`firmware/xiaozhi_tutor/server/` 等旧路径不变），仓库是干净的镜像，两者用 `docs/architecture/repository-map.md` 对照。
+按标准仓库结构和英文路径重做私有库 `Rimeisland1027/Xiaoban`。工作区保持原样（`docs/devlog/`、`voice/` 等旧路径不变），仓库是干净的镜像，两者用 `docs/architecture/repository-map.md` 对照。
 
 - 提交 `2dcbe05`：重组结构、英文路径、新增仓库文档。
 - 提交随后一条：补充 CI 位置与测试路径说明。
@@ -14,7 +14,7 @@ README.md / README.zh-CN.md / CHANGELOG.md / CONTRIBUTING.md
 NOTICE / LICENSE / AGENTS.md
 .gitignore / .gitattributes / requirements.txt / requirements-tools.txt
 server/        判题、知识、网关、测试、fsrs_vendor、schema SQL（保留在 server/ 因为 knowledge_store 按同目录读取）
-voice/         语音端伴学模块（原 firmware/xiaozhi_tutor/server/*.py）
+voice/         语音端伴学模块（原 voice/*.py）
 patches/       语音端与固件补丁（原 server/*.patch）
 deploy/        systemd、nginx（原 server/*.service|conf），以及 ci-tests.yml
 legacy/        bi_service v1/v2、旧 setup 脚本、旧 tutorFlow、重复的 tutor.py、tutor-engine 原型
@@ -31,13 +31,13 @@ docs/          design/、knowledge/、questions/yuwen-g3s/、hardware/、archite
 
 - 仓库内跑全量回归：`138 项，OK（2 项跳过）`。跳过的是 `invite_audio`、`reading_hints` 两项依赖生成音频缓存的测试，缓存不进仓库，有缓存时照常运行。
 - 工作区回归：`138 项，OK`（缓存齐全，两项照跑）。
-- 两处都通过，说明测试已经与目录布局解耦：新增 `server/test_paths.py`，测试通过它解析语音模块，工作区找 `firmware/xiaozhi_tutor/server/`，仓库找 `voice/`。
+- 两处都通过，说明测试已经与目录布局解耦：新增 `server/test_paths.py`，测试通过它解析语音模块，工作区找 `voice/`，仓库找 `voice/`。
 - 远端核对：私有库、顶层结构与上面一致、无中文路径、无 bin/db/pdf/wav。
 - 凭据扫描：无 `sk-`、无口令、无私钥。
 
 ## 改动过的源码
 
-- `server/test_*.py`（12 个文件）：改用 `test_paths`，不再硬编码 `firmware/xiaozhi_tutor/server/`。
+- `server/test_*.py`（12 个文件）：改用 `test_paths`，不再硬编码 `voice/`。
 - `server/test_paths.py`：新增，解析布局差异。
 - `server/test_invite_audio.py`、`server/test_reading_hints.py`：缓存不存在时 `skipTest`。
 - 其余业务代码未改。

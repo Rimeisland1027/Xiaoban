@@ -10,7 +10,7 @@
 
 ## 1. 开工和完成条件
 
-- 依次阅读[开工必读](notion-挑战杯-20261128/00-开工必读.md)、[当前状态与交接](notion-挑战杯-20261128/01-当前状态与交接.md)、[11 月 27 日开发日志](notion-挑战杯-20261128/02-开发日志/2026-11-27.md)。出问题时再查[操作手册](notion-挑战杯-20261128/03-操作手册/README.md)。历史首页和交接首段的固件、测试数量可能滞后。用最新日志和实际版本核对。
+- 依次阅读[开工必读](notion-snapshots-20261128/00-getting-started.md)、[当前状态与交接](notion-snapshots-20261128/01-current-status.md)、[11 月 27 日开发日志](notion-snapshots-20261128/02-devlog/2026-11-27.md)。出问题时再查[操作手册](notion-snapshots-20261128/03-operations/README.md)。历史首页和交接首段的固件、测试数量可能滞后。用最新日志和实际版本核对。
 - 交付本机可重启的开发环境，包含家长页、调试页、8092、语音 WebSocket、OTA 和 8090 兼容服务。浏览器可以选择 225 道题，COM8 能从网页直达指定题，真人语音答题和休眠可验收。保留正式云端作为可立即切回的环境。
 - 工作区以外的运行数据、代码快照和日志，建议放入 WSL 的 `~/xiaoban-dev/`。按原样留一份只读基线，再在独立开发目录做修改。Git 不可用时，记录文件哈希和明确的备份路径。
 - 先排查已有端口和进程。刷机、改分区或启动槽、覆盖配置、部署线上之前，按仓库规则说明影响并取得确认。WSL 安装若涉及启用系统组件、重启电脑，先报告影响。现网停止、改 DNS、公开本机端口属于另行切换的操作。
@@ -51,7 +51,7 @@ Get-FileHash firmware/xiaozhi_tutor/xiaoban-tutor-debug-20261127.bin
 | --- | --- |
 | 家长页和调试页 | 工作区 `web/xiaoban/{index,debug}.html` |
 | 8092 | 工作区 `server/xiaoban_service.py`，线上 `/opt/banxue/xiaoban_service.py` |
-| 8090 | `legacy/bi_service_v3.py` 和线上 `/opt/banxue/models/` 中匹配的模型。区分实际使用的模型与可选模型 |
+| 8090 | `server/bi_service_v3.py` 和线上 `/opt/banxue/models/` 中匹配的模型。区分实际使用的模型与可选模型 |
 | 题库 | `knowledge_base/` 的三科 JSON 与 `server/pinyin_map.json`。线上 `/opt/banxue/kb/` 可对照。条目期望为语文 125、英语 55、数学 45 |
 | 小智 | 线上当前目录 `/opt/xiaozhi-esp32-server-main/main/xiaozhi-server`。本机 `C:\xz\xiaozhi-server.zip` 是上游归档参考 |
 | 小智差异 | 对照线上实际运行源、工作区补丁和 `voice/tutorFlow.py`。关注 11 月 26 日 ASR/VAD/TTS、11 月 27 日休眠、单题调试和长题播报修复 |
@@ -127,7 +127,7 @@ cd "$HOME/xiaoban-dev/xiaozhi-server"
 
 1. 先从另一台同网设备访问 8088、8003 和 8000，并检查 OTA 中的 WebSocket URL。核对 `display.json` 和实际字卡 URL 都指向局域网，下载的 360×360 一位字卡应有 **16,200 字节**。
 2. 从工作区板级源码同步到 `C:\xz\xiaoban-voice-20261126` 再编译。板端现状包括写死的 `CONFIG_OTA_VERSION_URL`、`tutor_feed.cc` 的 `DISPLAY_URL` 和原有设备身份。切换地址时保持设备身份及 Wi-Fi 配网数据。不要把临时局域网 IP 设为生产固件默认值。
-3. 提交待确认项，说明 COM8 会重启，列出目标镜像 SHA-256 和回滚方案。获准后先读分区表与当前应用槽，核对本机实际 `ota_0` 的偏移和容量，再保存完整读回与哈希。当前交接记录为 `0x310000`、`0x600000`。只有核对通过才按[操作手册](notion-挑战杯-20261128/03-操作手册/增量编译与应用槽烧录.md)刷应用槽。
+3. 提交待确认项，说明 COM8 会重启，列出目标镜像 SHA-256 和回滚方案。获准后先读分区表与当前应用槽，核对本机实际 `ota_0` 的偏移和容量，再保存完整读回与哈希。当前交接记录为 `0x310000`、`0x600000`。只有核对通过才按[操作手册](notion-snapshots-20261128/03-operations/incremental-build-app-slot-flash.md)刷应用槽。
 4. 在串口确认启动、Wi-Fi、`STATE: idle`。从网页点击「进入此题」，人无需唤醒或说“对”。先测认读字卡 `YW-G3S-U1-L01-P1-M1-Q1`，再在聆听时切换到长选择题 `YW-G3S-U1-L01-P1-M1-Q2`。核对题干与选项上屏、音频播完、重新开麦。语文文字、英语和数学各真人答一题，查实际 ASR 转写和判分反馈。长题的超时限制应只覆盖合成，播报应完整。
 5. 再测家长选课、正常“开始复习”和确认、调试后正式进度不变、主动休眠、静默约 15 秒触发休眠、固定结束语和重新唤醒。计时分开记录空闲阈值与合成、播报耗时。
 

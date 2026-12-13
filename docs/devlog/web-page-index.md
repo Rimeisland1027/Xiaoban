@@ -20,7 +20,7 @@
 - 网关路由在 [local_gateway.py](../server/local_gateway.py)，运行副本为 `E:/xiaoban-dev/workspace/server/local_gateway.py`。增加或改名页面、CSS、JS 文件时要检查显式静态路由。
 - 家长页和单题调试的业务接口由 [xiaoban_service.py](../server/xiaoban_service.py) 提供，监听 8092。知识体系读取由 [knowledge_identity.py](../server/knowledge_identity.py) 提供，监听本机 8096。图谱页面本机入口通过 8088 转发。
 - 8097 三个诊断视图共用 Python 内联模板。8098 演示复用正式图谱页面，图谱改版时两处一起更新。
-- 公网历史入口是 `https://rimeisland.club/xiaoban/` 和 `https://rimeisland.club/xiaoban/debug.html`。本次只核对本地运行地址，公网部署版本待核实。部署相关反代源文件为 [xiaoban-api-new.conf](../deploy/xiaoban-api-new.conf)。
+- 公网历史入口是 `https://rimeisland.club/xiaoban/` 和 `https://rimeisland.club/xiaoban/debug.html`。本次只核对本地运行地址，公网部署版本待核实。部署相关反代源文件为 [xiaoban-api-new.conf](../server/xiaoban-api-new.conf)。
 
 ## 重设计范围
 

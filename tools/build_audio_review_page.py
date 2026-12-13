@@ -17,7 +17,7 @@ from question_bank import load_questions  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 KB = ROOT / "knowledge_base"
 DEFAULT_BANKS = [
-    ROOT / "drafts/yuwen_g3s/question_bank.json",
+    ROOT / "knowledge_base/source/yuwen_g3s/question_bank.json",
     KB / "shuxue_rj_g3s_full.json",
     KB / "yingyu_pep_g3s_full.json",
 ]

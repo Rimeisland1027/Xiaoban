@@ -6,4 +6,4 @@
 
 运行文件为 server/xiaoban_service.py、listen_policy.py、knowledge_review.py 和 voice/tutorFlow.py、reading_hints/。新增 server/test_reading_hints.py。原始代码分别在 before/（工作区）与 runtime/（E 盘同步前）。回退时恢复各自同名文件至工作区、E:/xiaoban-dev/workspace/server 和 E:/xiaoban-dev/src/xiaozhi-server/core/handle，停用新增测试并重启知识、伴学、语音服务。旧版不读取缓存。不涉及学习数据库改动。
 生成使用 generate.py 补普通文字、build.py 构造提示、variants.py 和 again.py 试听备选、pack.py 固化选中音频。缓存按完整提示标记文本 SHA256 命名。三个单字缤、凝、夺在试听后保留旧版更清楚的录音。胳臂按题库 gē bei 采用胳呗的合成近音，显示仍是胳臂，轻声请重点复核。新题无缓存时动态合成。不要把 248 当成学生判对数。班课多词未说完时保留原题，识别把眨听成茶等情况仍可能被误判。
-check 见 tests.log、verify.log、start.log。verify.py 使用 E 盘实际模块并模拟传输，检查缓存哈希、字幕、半句和完整句策略及本机 HTTP，不等同端到端真机。运行副本验证脚本的 banxue 环境提示可选 funasr_onnx 不可用，音频对照实际用 banxue8090 环境的 sherpa_onnx。verified.json 的 text 为合成默认文案，实际选用音频以 sha256 和 pack.py 为准。试听.wav 选取八条缓存，供离线回放。
+check 见 tests.log、verify.log、start.log。verify.py 使用 E 盘实际模块并模拟传输，检查缓存哈希、字幕、半句和完整句策略及本机 HTTP，不等同端到端真机。运行副本验证脚本的 banxue 环境提示可选 funasr_onnx 不可用，音频对照实际用 banxue8090 环境的 sherpa_onnx。verified.json 的 text 为合成默认文案，实际选用音频以 sha256 和 pack.py 为准。sample.wav 选取八条缓存，供离线回放。

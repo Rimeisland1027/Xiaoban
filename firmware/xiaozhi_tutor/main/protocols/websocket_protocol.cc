@@ -21,7 +21,7 @@ namespace {
 
 // The bridge only lends its 8096 device credential to a connection that holds
 // the proof secret an operator wrote into NVS. The server checks the same
-// message layout (see firmware/xiaozhi_tutor/server/knowledgeVoice.py).
+// message layout (see voice/knowledgeVoice.py).
 constexpr const char* kKnowledgeProofContext = "xiaoban-kg-v1";
 // Reject timestamps from an unset clock instead of shipping a proof the server
 // must reject anyway.

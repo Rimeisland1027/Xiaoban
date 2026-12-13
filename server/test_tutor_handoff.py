@@ -424,7 +424,7 @@ class VoiceTests(unittest.IsolatedAsyncioTestCase):
         audio.sendAudioMessage = audio.send_tts_message = AsyncMock()
         dto = ModuleType("core.providers.tts.dto.dto")
         dto.SentenceType = object()
-        spec = importlib.util.spec_from_file_location("tested_flow", first_existing("legacy/tutorFlow-20261126.py", "server/tutorFlow.py"))
+        spec = importlib.util.spec_from_file_location("tested_flow", first_existing("legacy/tutorFlow-20261126.py", "legacy/tutorFlow-20261126.py"))
         flow = importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules, {audio.__name__: audio, dto.__name__: dto}):
             spec.loader.exec_module(flow)

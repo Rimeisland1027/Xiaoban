@@ -36,9 +36,9 @@ Notion 最后编辑时间（UTC） `2026-11-27T14:09:50.241Z`
 | 家长选课 | `web/xiaoban/index.html`、`server/xiaoban_service.py` | `/api/select` 保存后用 `/api/selection` 核对课时 |
 | 确认与出题 | `legacy/tutorFlow-20261126.py`、`server/xiaoban_service.py` | 说“开始复习”进入；确认与判分由题库服务执行 |
 | 题库 | `knowledge_base/*.json` | 语文 6 条目/10 课时/125 题；按课时全量复习 |
-| 字卡 | `server/pinyin_map.json`、`tutor_feed.cc`、`xiaoban_display.cc` | 认读题出 1bit 卡；选择题走纯文字 |
+| 字卡 | `server/pinyin_map.json`、`tutor_feed.cc`、`legacy/xiaoban_display.cc` | 认读题出 1bit 卡；选择题走纯文字 |
 | 唤醒 | `firmware/xiaozhi_wake_xiaoban/`、`tools/srmodels_dump.py` | MultiNet “小伴”，保留“你好小智” |
-| 触摸 | `cst816_touch.cc`、`xiaoban_display.cc` | I²C 0x15，SDA GPIO1 / SCL GPIO2 |
+| 触摸 | `cst816_touch.cc`、`legacy/xiaoban_display.cc` | I²C 0x15，SDA GPIO1 / SCL GPIO2 |
 
 ## 历史基线
 

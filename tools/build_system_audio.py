@@ -137,7 +137,7 @@ def main() -> None:
         "manifest": str(out / "manifest.json"),
         "review": str(out / "review.html"),
     }
-    (ROOT / "handoff/2026-12-05-system-prompts/build-report.json").write_text(
+    (ROOT / "docs/devlog/2026-12-05-system-prompts/build-report.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

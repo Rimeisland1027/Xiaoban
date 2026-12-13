@@ -16,8 +16,8 @@
 
 ## 本地源文件
 
-- `docs/design/voice-spec.md`
-- `docs/design/question-design-spec.md`
+- `docs/语音生成规范.md`
+- `docs/题目设计规范.md`
 - `docs/devlog/2026-12-03-log.md`
 
 本地文档是后续维护源；Notion 页面为团队共享版本。两页当前均为未验证状态，未代替用户做人工验收。

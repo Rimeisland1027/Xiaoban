@@ -1,0 +1,2058 @@
+{
+  "edition": "人教 PEP 2012 年审查版三年级上册",
+  "status": "审阅稿",
+  "questions": [
+    {
+      "qid": "EN3S-U1-01-1",
+      "objective_id": "EN3S-U1-01",
+      "objective": "听懂并回应见面问候",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "1 · A 对话，4 页",
+      "task_type": "情境口答",
+      "material": "小伴来跟你打招呼啦。Hello! 你会用英语怎么回？",
+      "prompt": "小伴来跟你打招呼啦。Hello! 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴来跟你打招呼啦。Hello! 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Hi! 或 Hello!",
+      "rubric": "Hi! 或 Hello!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-02-1",
+      "objective_id": "EN3S-U1-02",
+      "objective": "用 I’m … 作自我介绍",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "1 · A 对话，4 页",
+      "task_type": "情境口答",
+      "material": "今天你是 Mike。第一次见到同桌，你会怎么用英语打招呼、介绍自己？",
+      "prompt": "今天你是 Mike。第一次见到同桌，你会怎么用英语打招呼、介绍自己？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "今天你是 Mike。第一次见到同桌，你会怎么用英语打招呼、介绍自己？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Hi, I’m Mike. 问候语可换；I am Mike 也可以。",
+      "rubric": "Hi, I’m Mike. 问候语可换；I am Mike 也可以。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-03-1",
+      "objective_id": "EN3S-U1-03",
+      "objective": "听辨 ruler、pencil、crayon、eraser",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "2 · A 词汇，5 页",
+      "task_type": "看图口答",
+      "material": "图卡：① 铅笔　② 蜡笔　③ 尺子（用图）。",
+      "prompt": "哪张图里画的是 crayon？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：① 铅笔　② 蜡笔　③ 尺子（用图）。",
+        "spoken_text": "哪张图里画的是 crayon？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二张或蜡笔",
+      "rubric": "第二张或蜡笔",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-04-1",
+      "objective_id": "EN3S-U1-04",
+      "objective": "说出第一组学习用品名",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "2 · A 词汇，5 页",
+      "task_type": "看图口答",
+      "material": "图卡：一支铅笔。",
+      "prompt": "这件文具用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一支铅笔。",
+        "spoken_text": "这件文具用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "pencil 或 a pencil",
+      "rubric": "pencil 或 a pencil",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-05-1",
+      "objective_id": "EN3S-U1-05",
+      "objective": "说自己有某件用品并回应相同情况",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "2 · A 歌谣，5 页",
+      "task_type": "情境口答",
+      "material": "你有一把尺子。你会用英语怎么告诉小伴？",
+      "prompt": "你有一把尺子。你会用英语怎么告诉小伴？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你有一把尺子。你会用英语怎么告诉小伴？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "I have a ruler.",
+      "rubric": "I have a ruler.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-05-2",
+      "objective_id": "EN3S-U1-05",
+      "objective": "说自己有某件用品并回应相同情况",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "2 · A 歌谣，5 页",
+      "task_type": "情境口答",
+      "material": "同桌对你说：“I have a ruler.” 你也有一把，可以用英语怎么接话？",
+      "prompt": "同桌对你说：“I have a ruler.” 你也有一把，可以用英语怎么接话？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同桌对你说：“I have a ruler.” 你也有一把，可以用英语怎么接话？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Me too. 或 I have a ruler, too.",
+      "rubric": "Me too. 或 I have a ruler, too.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-06-1",
+      "objective_id": "EN3S-U1-06",
+      "objective": "按 A–Z 顺序说字母名",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "3 · A 字母歌，6 页",
+      "task_type": "听辨应答",
+      "material": "我们来玩字母接龙。A, B，接下来是哪两个字母？",
+      "prompt": "我们来玩字母接龙。A, B，接下来是哪两个字母？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "我们来玩字母接龙。A, B，接下来是哪两个字母？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "C, D，顺序正确。",
+      "rubric": "C, D，顺序正确。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-07-1",
+      "objective_id": "EN3S-U1-07",
+      "objective": "看字形辨认大小写字母",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "3 · A 字母活动，6、9 页",
+      "task_type": "看字口答",
+      "material": "B\n① d　② b　③ p",
+      "prompt": "哪个小写字母和上面的大写字母是一对？它怎么读？",
+      "presentation": {
+        "screen_text": "B\n① d　② b　③ p",
+        "visual_brief": "",
+        "spoken_text": "哪个小写字母和上面的大写字母是一对？它怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "②；字母名 B。配对、认读分别记。",
+      "rubric": "②；字母名 B。配对、认读分别记。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-08-1",
+      "objective_id": "EN3S-U1-08",
+      "objective": "听懂询问姓名并回答",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "4 · B 对话，7 页",
+      "task_type": "听辨应答",
+      "material": "今天你是 Sarah。新同学问你：“What’s your name?” 你怎么回答？",
+      "prompt": "今天你是 Sarah。新同学问你：“What’s your name?” 你怎么回答？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "今天你是 Sarah。新同学问你：“What’s your name?” 你怎么回答？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Sarah 即可，也接受 My name is Sarah.",
+      "rubric": "Sarah 即可，也接受 My name is Sarah.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-09-1",
+      "objective_id": "EN3S-U1-09",
+      "objective": "主动询问对方姓名",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "4 · B 对话，7 页",
+      "task_type": "情境口答",
+      "material": "你想知道新同桌叫什么，可以用英语怎么问？",
+      "prompt": "你想知道新同桌叫什么，可以用英语怎么问？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你想知道新同桌叫什么，可以用英语怎么问？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "What’s your name? 或 What is your name?",
+      "rubric": "What’s your name? 或 What is your name?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-10-1",
+      "objective_id": "EN3S-U1-10",
+      "objective": "分别使用见面和道别用语",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "4 · B 对话，7 页",
+      "task_type": "情境口答",
+      "material": "你刚见到新同学，会用英语怎么打招呼？",
+      "prompt": "你刚见到新同学，会用英语怎么打招呼？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你刚见到新同学，会用英语怎么打招呼？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Hi! 或 Hello!",
+      "rubric": "Hi! 或 Hello!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-10-2",
+      "objective_id": "EN3S-U1-10",
+      "objective": "分别使用见面和道别用语",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "4 · B 对话，7 页",
+      "task_type": "情境口答",
+      "material": "放学了，你会用英语怎么跟同桌说再见？",
+      "prompt": "放学了，你会用英语怎么跟同桌说再见？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "放学了，你会用英语怎么跟同桌说再见？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Bye! 或 Goodbye!",
+      "rubric": "Bye! 或 Goodbye!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-11-1",
+      "objective_id": "EN3S-U1-11",
+      "objective": "辨认 bag、pen、pencil box、book",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "5 · B 词汇，8 页",
+      "task_type": "看图口答",
+      "material": "图卡：① 铅笔　② 钢笔　③ 书包。",
+      "prompt": "小伴要找 pen。它在第几张图里？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：① 铅笔　② 钢笔　③ 书包。",
+        "spoken_text": "小伴要找 pen。它在第几张图里？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二张或钢笔。",
+      "rubric": "第二张或钢笔。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-11-2",
+      "objective_id": "EN3S-U1-11",
+      "objective": "辨认 bag、pen、pencil box、book",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "5 · B 词汇，8 页",
+      "task_type": "看图口答",
+      "material": "图卡：一个文具盒。",
+      "prompt": "这件文具用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一个文具盒。",
+        "spoken_text": "这件文具用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "pencil box 或 pencil case",
+      "rubric": "pencil box 或 pencil case",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-12-1",
+      "objective_id": "EN3S-U1-12",
+      "objective": "听懂 open、show、close、carry 和用品的搭配",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "5 · B 指令，8 页",
+      "task_type": "听辨应答",
+      "material": "老师说：“Open your pencil box.” 她想让你打开什么？",
+      "prompt": "老师说：“Open your pencil box.” 她想让你打开什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "老师说：“Open your pencil box.” 她想让你打开什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "文具盒或 pencil box",
+      "rubric": "文具盒或 pencil box",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-13-1",
+      "objective_id": "EN3S-U1-13",
+      "objective": "在混排列中认读用品词",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "6 · 阅读与检测，9–10 页",
+      "task_type": "看字口答",
+      "material": "① bag　② book　③ pen",
+      "prompt": "哪个词是“书”？",
+      "presentation": {
+        "screen_text": "① bag　② book　③ pen",
+        "visual_brief": "",
+        "spoken_text": "哪个词是“书”？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "② 或 book",
+      "rubric": "② 或 book",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U1-14-1",
+      "objective_id": "EN3S-U1-14",
+      "objective": "从短故事识别人物和游戏情境",
+      "unit": "Unit 1 · Hello!（2–11 页）",
+      "source": "6 · C 故事，11 页",
+      "task_type": "情境口答",
+      "material": "门外的朋友说：“Hi! I’m Zip.” 来的是谁呀？",
+      "prompt": "门外的朋友说：“Hi! I’m Zip.” 来的是谁呀？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "门外的朋友说：“Hi! I’m Zip.” 来的是谁呀？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Zip 或小松鼠 Zip",
+      "rubric": "Zip 或小松鼠 Zip",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-01-1",
+      "objective_id": "EN3S-U2-01",
+      "objective": "用 Good morning 问候与回应",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "1 · A 对话，14 页",
+      "task_type": "情境口答",
+      "material": "早上到校时，老师对你说：“Good morning!” 你会用英语怎么回？",
+      "prompt": "早上到校时，老师对你说：“Good morning!” 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "早上到校时，老师对你说：“Good morning!” 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Good morning! 或 Morning!",
+      "rubric": "Good morning! 或 Morning!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-02-1",
+      "objective_id": "EN3S-U2-02",
+      "objective": "用 This is … 介绍第三人",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "1 · A 对话，14 页",
+      "task_type": "情境口答",
+      "material": "Sarah 站在你旁边。你会用英语怎么把她介绍给 Mike？",
+      "prompt": "Sarah 站在你旁边。你会用英语怎么把她介绍给 Mike？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "Sarah 站在你旁边。你会用英语怎么把她介绍给 Mike？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "This is Sarah. 可加称呼或问候。",
+      "rubric": "This is Sarah. 可加称呼或问候。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-03-1",
+      "objective_id": "EN3S-U2-03",
+      "objective": "听辨 red、yellow、green、blue",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "2 · A 词汇与指令，15 页",
+      "task_type": "看图口答",
+      "material": "色块：① 红　② 绿　③ 黄。",
+      "prompt": "小伴想用 green 涂一片叶子。屏幕上第几块是它要的颜色？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "色块：① 红　② 绿　③ 黄。",
+        "spoken_text": "小伴想用 green 涂一片叶子。屏幕上第几块是它要的颜色？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二块或绿色",
+      "rubric": "第二块或绿色",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-04-1",
+      "objective_id": "EN3S-U2-04",
+      "objective": "命名所见颜色",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "2 · A 词汇与指令，15 页",
+      "task_type": "看图口答",
+      "material": "色块：纯蓝色。",
+      "prompt": "屏幕上的颜色用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "色块：纯蓝色。",
+        "spoken_text": "屏幕上的颜色用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "blue 或 It’s blue.",
+      "rubric": "blue 或 It’s blue.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-05-1",
+      "objective_id": "EN3S-U2-05",
+      "objective": "听懂 Show me + 颜色",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "2 · A 指令，15 页",
+      "task_type": "听辨应答",
+      "material": "桌上摆着几支彩笔。老师说：“Show me yellow.” 她想看哪种颜色的笔？",
+      "prompt": "桌上摆着几支彩笔。老师说：“Show me yellow.” 她想看哪种颜色的笔？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "桌上摆着几支彩笔。老师说：“Show me yellow.” 她想看哪种颜色的笔？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "黄色或 yellow",
+      "rubric": "黄色或 yellow",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-06-1",
+      "objective_id": "EN3S-U2-06",
+      "objective": "辨认并说出 Aa–Dd 的字母名",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "3 · 语音，16 页",
+      "task_type": "看字口答",
+      "material": "d",
+      "prompt": "屏幕上的字母怎么读？",
+      "presentation": {
+        "screen_text": "d",
+        "visual_brief": "",
+        "spoken_text": "屏幕上的字母怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "字母名 D。",
+      "rubric": "字母名 D。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-07-1",
+      "objective_id": "EN3S-U2-07",
+      "objective": "听辨 Aa–Dd 教材例词的起始音",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "3 · 语音，16 页",
+      "task_type": "听辨应答",
+      "material": "bag 和哪个词开头的声音一样，book 还是 dog？",
+      "prompt": "bag 和哪个词开头的声音一样，book 还是 dog？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "bag 和哪个词开头的声音一样，book 还是 dog？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "book 或第一个。",
+      "rubric": "book 或第一个。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-09-1",
+      "objective_id": "EN3S-U2-09",
+      "objective": "用 Good afternoon 回应下午问候",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "4 · B 对话，17 页",
+      "task_type": "情境口答",
+      "material": "下午见面时，老师对你说：“Good afternoon!” 你会用英语怎么回？",
+      "prompt": "下午见面时，老师对你说：“Good afternoon!” 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "下午见面时，老师对你说：“Good afternoon!” 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Good afternoon!",
+      "rubric": "Good afternoon!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-10-1",
+      "objective_id": "EN3S-U2-10",
+      "objective": "用 Nice to meet you 回应初次介绍",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "4 · B 对话，17 页",
+      "task_type": "情境口答",
+      "material": "新同学对你说：“Nice to meet you.” 你会用英语怎么回？",
+      "prompt": "新同学对你说：“Nice to meet you.” 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "新同学对你说：“Nice to meet you.” 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Nice to meet you, too. 或 Nice to meet you.",
+      "rubric": "Nice to meet you, too. 或 Nice to meet you.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-11-1",
+      "objective_id": "EN3S-U2-11",
+      "objective": "听辨和命名 white、black、orange、brown",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "5 · B 词汇，18 页",
+      "task_type": "看图口答",
+      "material": "色块：① 棕　② 白　③ 黑。",
+      "prompt": "哪一块是 brown？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "色块：① 棕　② 白　③ 黑。",
+        "spoken_text": "哪一块是 brown？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第一块或棕色。",
+      "rubric": "第一块或棕色。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-11-2",
+      "objective_id": "EN3S-U2-11",
+      "objective": "听辨和命名 white、black、orange、brown",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "5 · B 词汇，18 页",
+      "task_type": "看图口答",
+      "material": "色块：纯橙色。",
+      "prompt": "这是什么颜色？用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "色块：纯橙色。",
+        "spoken_text": "这是什么颜色？用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "orange 或 It’s orange.",
+      "rubric": "orange 或 It’s orange.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-12-1",
+      "objective_id": "EN3S-U2-12",
+      "objective": "听懂涂色和四个动作口令",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "5 · B 指令，18 页",
+      "task_type": "听辨应答",
+      "material": "体育老师说：“Turn around.” 你该转个身，还是坐下来？",
+      "prompt": "体育老师说：“Turn around.” 你该转个身，还是坐下来？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "体育老师说：“Turn around.” 你该转个身，还是坐下来？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "转身或第一个",
+      "rubric": "转身或第一个",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-13-1",
+      "objective_id": "EN3S-U2-13",
+      "objective": "看词区分八个核心颜色",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "6 · 阅读与检测，19–20 页",
+      "task_type": "看字口答",
+      "material": "① white　② black　③ brown",
+      "prompt": "哪一个词表示白色？",
+      "presentation": {
+        "screen_text": "① white　② black　③ brown",
+        "visual_brief": "",
+        "spoken_text": "哪一个词表示白色？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "① 或 white",
+      "rubric": "① 或 white",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U2-14-1",
+      "objective_id": "EN3S-U2-14",
+      "objective": "从花朵故事提取颜色信息",
+      "unit": "Unit 2 · Colours（12–21 页）",
+      "source": "6 · C 故事，21 页",
+      "task_type": "情境口答",
+      "material": "小伙伴指着一朵花说：“Look! A red flower.” 这朵花是什么颜色的？",
+      "prompt": "小伙伴指着一朵花说：“Look! A red flower.” 这朵花是什么颜色的？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伙伴指着一朵花说：“Look! A red flower.” 这朵花是什么颜色的？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "红色或 red",
+      "rubric": "红色或 red",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-01-1",
+      "objective_id": "EN3S-U3-01",
+      "objective": "听懂 How are you? 并回应",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "1 · A 对话，24 页",
+      "task_type": "听辨应答",
+      "material": "早上碰到同桌，她问你：“How are you?” 你会用英语怎么回？",
+      "prompt": "早上碰到同桌，她问你：“How are you?” 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "早上碰到同桌，她问你：“How are you?” 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "I’m fine. / Very well. / I’m OK. 等符合问候的回答；也可如实说不舒服。",
+      "rubric": "I’m fine. / Very well. / I’m OK. 等符合问候的回答；也可如实说不舒服。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-02-1",
+      "objective_id": "EN3S-U3-02",
+      "objective": "听懂并接受共同活动邀请",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "1 · A 对话，24 页",
+      "task_type": "情境口答",
+      "material": "同学对你说：“Let’s go to school!” 你也想一起去，会用英语怎么回？",
+      "prompt": "同学对你说：“Let’s go to school!” 你也想一起去，会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同学对你说：“Let’s go to school!” 你也想一起去，会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "OK! / Great! / Let’s go! 等表示同意的回应。",
+      "rubric": "OK! / Great! / Let’s go! 等表示同意的回应。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-03-1",
+      "objective_id": "EN3S-U3-03",
+      "objective": "听辨和命名 face、ear、eye、nose、mouth",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "2 · A 词汇，25 页",
+      "task_type": "听辨应答",
+      "material": "木偶的 nose 掉了。它脸上少了什么？",
+      "prompt": "木偶的 nose 掉了。它脸上少了什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "木偶的 nose 掉了。它脸上少了什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "鼻子。",
+      "rubric": "鼻子。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-03-2",
+      "objective_id": "EN3S-U3-03",
+      "objective": "听辨和命名 face、ear、eye、nose、mouth",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "2 · A 词汇，25 页",
+      "task_type": "看图口答",
+      "material": "图卡：一只耳朵。",
+      "prompt": "图上画的是身体的哪个部位？用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一只耳朵。",
+        "spoken_text": "图上画的是身体的哪个部位？用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "ear 或 an ear",
+      "rubric": "ear 或 an ear",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-04-1",
+      "objective_id": "EN3S-U3-04",
+      "objective": "听懂 open、close、touch 搭配部位",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "2 · A 指令，25 页",
+      "task_type": "听辨应答",
+      "material": "大家玩游戏时，老师说：“Close your eyes.” 你该睁开眼睛还是闭上眼睛？",
+      "prompt": "大家玩游戏时，老师说：“Close your eyes.” 你该睁开眼睛还是闭上眼睛？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "大家玩游戏时，老师说：“Close your eyes.” 你该睁开眼睛还是闭上眼睛？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "闭上",
+      "rubric": "闭上",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-05-1",
+      "objective_id": "EN3S-U3-05",
+      "objective": "识别 Ee–Ii 大小写和字母名",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "3 · 语音，26 页",
+      "task_type": "看字口答",
+      "material": "H\n① f　② i　③ h",
+      "prompt": "哪个小写字母和上面的大写字母是一对？它怎么读？",
+      "presentation": {
+        "screen_text": "H\n① f　② i　③ h",
+        "visual_brief": "",
+        "spoken_text": "哪个小写字母和上面的大写字母是一对？它怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "③；字母名 H。分开记。",
+      "rubric": "③；字母名 H。分开记。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-06-1",
+      "objective_id": "EN3S-U3-06",
+      "objective": "听辨 Ee–Ii 教材例词的起始音",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "3 · 语音，26 页",
+      "task_type": "听辨应答",
+      "material": "foot 和哪个词开头的声音一样，face 还是 egg？",
+      "prompt": "foot 和哪个词开头的声音一样，face 还是 egg？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "foot 和哪个词开头的声音一样，face 还是 egg？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "face 或第一个。只播音。",
+      "rubric": "face 或第一个。只播音。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-08-1",
+      "objective_id": "EN3S-U3-08",
+      "objective": "交流近况时轮流问和答",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "4 · B 对话，27 页",
+      "task_type": "情境口答",
+      "material": "你想知道同桌今天怎么样，可以用英语怎么问？",
+      "prompt": "你想知道同桌今天怎么样，可以用英语怎么问？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你想知道同桌今天怎么样，可以用英语怎么问？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "How are you?",
+      "rubric": "How are you?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-08-2",
+      "objective_id": "EN3S-U3-08",
+      "objective": "交流近况时轮流问和答",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "4 · B 对话，27 页",
+      "task_type": "情境口答",
+      "material": "同桌笑着说：“Very well, thanks.” 他今天感觉怎么样？",
+      "prompt": "同桌笑着说：“Very well, thanks.” 他今天感觉怎么样？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同桌笑着说：“Very well, thanks.” 他今天感觉怎么样？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "很好、挺好或 very well",
+      "rubric": "很好、挺好或 very well",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-09-1",
+      "objective_id": "EN3S-U3-09",
+      "objective": "用 Let’s … 邀请做木偶",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "4 · B 对话，27 页",
+      "task_type": "情境口答",
+      "material": "你想和同桌一起做个木偶，会用英语怎么邀请他？",
+      "prompt": "你想和同桌一起做个木偶，会用英语怎么邀请他？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你想和同桌一起做个木偶，会用英语怎么邀请他？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Let’s make a puppet. 或其他清楚表达一起做木偶的邀请。",
+      "rubric": "Let’s make a puppet. 或其他清楚表达一起做木偶的邀请。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-10-1",
+      "objective_id": "EN3S-U3-10",
+      "objective": "听辨和命名 head、body、arm、hand、leg、foot",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "5 · B 词汇，28 页",
+      "task_type": "听辨应答",
+      "material": "木偶的 arm 松了。你要帮它修手臂，还是手掌？",
+      "prompt": "木偶的 arm 松了。你要帮它修手臂，还是手掌？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "木偶的 arm 松了。你要帮它修手臂，还是手掌？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "手臂或第一个。",
+      "rubric": "手臂或第一个。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-10-2",
+      "objective_id": "EN3S-U3-10",
+      "objective": "听辨和命名 head、body、arm、hand、leg、foot",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "5 · B 词汇，28 页",
+      "task_type": "看图口答",
+      "material": "图卡：一只脚。",
+      "prompt": "图上画的是身体的哪个部位？用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一只脚。",
+        "spoken_text": "图上画的是身体的哪个部位？用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "foot 或 a foot",
+      "rubric": "foot 或 a foot",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-11-1",
+      "objective_id": "EN3S-U3-11",
+      "objective": "理解动作与身体部位搭配",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "5 · B 指令，28 页",
+      "task_type": "听辨应答",
+      "material": "游戏开始了，老师说：“Clap your hands.” 你该做什么动作？",
+      "prompt": "游戏开始了，老师说：“Clap your hands.” 你该做什么动作？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "游戏开始了，老师说：“Clap your hands.” 你该做什么动作？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "拍手或鼓掌",
+      "rubric": "拍手或鼓掌",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-12-1",
+      "objective_id": "EN3S-U3-12",
+      "objective": "认读身体部位词并和图对应",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "6 · 阅读与检测，29–30 页",
+      "task_type": "看字口答",
+      "material": "① hand　② head　③ leg",
+      "prompt": "哪个词表示头？",
+      "presentation": {
+        "screen_text": "① hand　② head　③ leg",
+        "visual_brief": "",
+        "spoken_text": "哪个词表示头？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "② 或 head",
+      "rubric": "② 或 head",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U3-13-1",
+      "objective_id": "EN3S-U3-13",
+      "objective": "听懂并复现木偶制作的先后",
+      "unit": "Unit 3 · Look at me!（22–31 页）",
+      "source": "6 · C 故事，31 页",
+      "task_type": "情境口答",
+      "material": "小伴教你做木偶：“First, make the head. Then, make the body.” 你先做哪个部位？",
+      "prompt": "小伴教你做木偶：“First, make the head. Then, make the body.” 你先做哪个部位？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴教你做木偶：“First, make the head. Then, make the body.” 你先做哪个部位？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "头或 head",
+      "rubric": "头或 head",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R1-01-1",
+      "objective_id": "EN3S-R1-01",
+      "objective": "在一段新见面场景中辨别人物、介绍和问候",
+      "unit": "Recycle 1 · 称呼、颜色和身体（32–35 页）",
+      "source": "1 · 配图对话，32 页",
+      "task_type": "情境口答",
+      "material": "Mike 对 Sarah 说：“Hi, Sarah! This is John.” 他介绍的是谁？",
+      "prompt": "Mike 对 Sarah 说：“Hi, Sarah! This is John.” 他介绍的是谁？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "Mike 对 Sarah 说：“Hi, Sarah! This is John.” 他介绍的是谁？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "John",
+      "rubric": "John",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R1-01-2",
+      "objective_id": "EN3S-R1-01",
+      "objective": "在一段新见面场景中辨别人物、介绍和问候",
+      "unit": "Recycle 1 · 称呼、颜色和身体（32–35 页）",
+      "source": "1 · 配图对话，32 页",
+      "task_type": "情境口答",
+      "material": "你和 Chen Jie 碰到了 Mike。你会怎么用英语跟 Mike 打招呼，再把 Chen Jie 介绍给他？",
+      "prompt": "你和 Chen Jie 碰到了 Mike。你会怎么用英语跟 Mike 打招呼，再把 Chen Jie 介绍给他？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你和 Chen Jie 碰到了 Mike。你会怎么用英语跟 Mike 打招呼，再把 Chen Jie 介绍给他？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Hi, Mike! This is Chen Jie. 问候和名字正确即可。",
+      "rubric": "Hi, Mike! This is Chen Jie. 问候和名字正确即可。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R1-02-1",
+      "objective_id": "EN3S-R1-02",
+      "objective": "同时识别颜色和身体部位",
+      "unit": "Recycle 1 · 称呼、颜色和身体（32–35 页）",
+      "source": "1 · 听与看，33 页",
+      "task_type": "看图口答",
+      "material": "图卡：左边木偶红手臂、蓝腿，右边木偶蓝手臂、红腿。",
+      "prompt": "看看图。Blue arms 是哪只木偶的哪个部位？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：左边木偶红手臂、蓝腿，右边木偶蓝手臂、红腿。",
+        "spoken_text": "看看图。Blue arms 是哪只木偶的哪个部位？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "右边木偶的手臂，两项都说清。",
+      "rubric": "右边木偶的手臂，两项都说清。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R1-03-1",
+      "objective_id": "EN3S-R1-03",
+      "objective": "随情境选择姓名问答、介绍或近况回应",
+      "unit": "Recycle 1 · 称呼、颜色和身体（32–35 页）",
+      "source": "2 · 游戏和歌曲，34–35 页",
+      "task_type": "听辨应答",
+      "material": "新同学想认识你。What’s your name?",
+      "prompt": "新同学想认识你。What’s your name?",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "新同学想认识你。What’s your name?"
+      },
+      "response_mode": "audio",
+      "reference_answer": "孩子自己的名字即可。",
+      "rubric": "孩子自己的名字即可。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R1-03-2",
+      "objective_id": "EN3S-R1-03",
+      "objective": "随情境选择姓名问答、介绍或近况回应",
+      "unit": "Recycle 1 · 称呼、颜色和身体（32–35 页）",
+      "source": "2 · 游戏和歌曲，34–35 页",
+      "task_type": "情境口答",
+      "material": "小伴今天来找你玩。How are you? 你会用英语怎么回？",
+      "prompt": "小伴今天来找你玩。How are you? 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴今天来找你玩。How are you? 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "I’m fine. 等符合近况的回答。",
+      "rubric": "I’m fine. 等符合近况的回答。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R1-04-1",
+      "objective_id": "EN3S-R1-04",
+      "objective": "将混排的字母或词与已有图形线索对应",
+      "unit": "Recycle 1 · 称呼、颜色和身体（32–35 页）",
+      "source": "2 · 配对，35 页",
+      "task_type": "看字口答",
+      "material": "① g　② e　③ a",
+      "prompt": "屏幕上哪个是大写 E 的小写字母？请说第几个。",
+      "presentation": {
+        "screen_text": "① g　② e　③ a",
+        "visual_brief": "",
+        "spoken_text": "屏幕上哪个是大写 E 的小写字母？请说第几个。"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二个或中间的字母。",
+      "rubric": "第二个或中间的字母。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-01-1",
+      "objective_id": "EN3S-U4-01",
+      "objective": "听懂并使用 What’s this?",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "1 · A 对话，38 页",
+      "task_type": "情境口答",
+      "material": "小伴手里有个新玩具。你想知道这是什么，会用英语怎么问？",
+      "prompt": "小伴手里有个新玩具。你想知道这是什么，会用英语怎么问？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴手里有个新玩具。你想知道这是什么，会用英语怎么问？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "What’s this? 或 What is this?",
+      "rubric": "What’s this? 或 What is this?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-01-2",
+      "objective_id": "EN3S-U4-01",
+      "objective": "听懂并使用 What’s this?",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "1 · A 对话，38 页",
+      "task_type": "情境口答",
+      "material": "小伴指着手边的玩具问：“What’s this?” 它想知道什么？",
+      "prompt": "小伴指着手边的玩具问：“What’s this?” 它想知道什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴指着手边的玩具问：“What’s this?” 它想知道什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "问这是什么。",
+      "rubric": "问这是什么。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-02-1",
+      "objective_id": "EN3S-U4-02",
+      "objective": "回答近处的动物是什么",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "1 · A 对话，38 页",
+      "task_type": "情境口答",
+      "material": "小伴手里的动物玩具会喵喵叫。What’s this?",
+      "prompt": "小伴手里的动物玩具会喵喵叫。What’s this?",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴手里的动物玩具会喵喵叫。What’s this?"
+      },
+      "response_mode": "audio",
+      "reference_answer": "cat、a cat 或 It’s a cat.",
+      "rubric": "cat、a cat 或 It’s a cat.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-03-1",
+      "objective_id": "EN3S-U4-03",
+      "objective": "听辨和命名 cat、bear、pig、duck、dog",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "2 · A 词汇，39 页",
+      "task_type": "看图口答",
+      "material": "图卡：① 猪　② 鸭　③ 熊。",
+      "prompt": "哪张图里画的是 bear？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：① 猪　② 鸭　③ 熊。",
+        "spoken_text": "哪张图里画的是 bear？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第三张或熊。",
+      "rubric": "第三张或熊。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-03-2",
+      "objective_id": "EN3S-U4-03",
+      "objective": "听辨和命名 cat、bear、pig、duck、dog",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "2 · A 词汇，39 页",
+      "task_type": "看图口答",
+      "material": "图卡：一只鸭子。",
+      "prompt": "图里的小动物用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一只鸭子。",
+        "spoken_text": "图里的小动物用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "duck 或 a duck",
+      "rubric": "duck 或 a duck",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-04-1",
+      "objective_id": "EN3S-U4-04",
+      "objective": "在短句里找所描述的动物",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "2 · A 歌谣，39 页",
+      "task_type": "听辨应答",
+      "material": "农场里，Mike 说：“Look at the pig!” 他请你看什么动物？",
+      "prompt": "农场里，Mike 说：“Look at the pig!” 他请你看什么动物？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "农场里，Mike 说：“Look at the pig!” 他请你看什么动物？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "猪或 pig",
+      "rubric": "猪或 pig",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-05-1",
+      "objective_id": "EN3S-U4-05",
+      "objective": "识别 Jj–Nn 大小写和字母名",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "3 · 语音，40 页",
+      "task_type": "看字口答",
+      "material": "M\n① j　② n　③ m",
+      "prompt": "哪个小写字母和上面的大写字母是一对？它怎么读？",
+      "presentation": {
+        "screen_text": "M\n① j　② n　③ m",
+        "visual_brief": "",
+        "spoken_text": "哪个小写字母和上面的大写字母是一对？它怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "③；字母名 M。分开记。",
+      "rubric": "③；字母名 M。分开记。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-06-1",
+      "objective_id": "EN3S-U4-06",
+      "objective": "听辨 Jj–Nn 教材例词的起始音",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "3 · 语音，40 页",
+      "task_type": "听辨应答",
+      "material": "kite 和哪个词开头的声音一样，cat 还是 monkey？",
+      "prompt": "kite 和哪个词开头的声音一样，cat 还是 monkey？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "kite 和哪个词开头的声音一样，cat 还是 monkey？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "cat 或第一个。",
+      "rubric": "cat 或第一个。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-08-1",
+      "objective_id": "EN3S-U4-08",
+      "objective": "按远近使用 this 或 that",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "4 · B 对话，41 页",
+      "task_type": "情境口答",
+      "material": "远处的树下有只动物。你想知道那是什么，会用英语怎么问？",
+      "prompt": "远处的树下有只动物。你想知道那是什么，会用英语怎么问？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "远处的树下有只动物。你想知道那是什么，会用英语怎么问？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "What’s that? 或 What is that?",
+      "rubric": "What’s that? 或 What is that?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-09-1",
+      "objective_id": "EN3S-U4-09",
+      "objective": "表达对一种动物的喜欢",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "4 · B 对话，41 页",
+      "task_type": "情境口答",
+      "material": "小伴想知道你喜欢哪种动物。你能用一句英语告诉它吗？",
+      "prompt": "小伴想知道你喜欢哪种动物。你能用一句英语告诉它吗？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴想知道你喜欢哪种动物。你能用一句英语告诉它吗？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "如 I like pandas. 能说清喜欢以及所选动物即可。",
+      "rubric": "如 I like pandas. 能说清喜欢以及所选动物即可。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-10-1",
+      "objective_id": "EN3S-U4-10",
+      "objective": "识别 elephant、monkey、bird、tiger、panda 和场景词 zoo",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "5 · B 词汇，42 页",
+      "task_type": "看图口答",
+      "material": "图卡：① 猴子　② 大象　③ 鸟。",
+      "prompt": "小伴说它想看 elephant。你会给它看第几张图？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：① 猴子　② 大象　③ 鸟。",
+        "spoken_text": "小伴说它想看 elephant。你会给它看第几张图？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二张或大象。",
+      "rubric": "第二张或大象。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-10-2",
+      "objective_id": "EN3S-U4-10",
+      "objective": "识别 elephant、monkey、bird、tiger、panda 和场景词 zoo",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "5 · B 词汇，42 页",
+      "task_type": "看图口答",
+      "material": "图卡：一只老虎。",
+      "prompt": "图里是什么动物？用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一只老虎。",
+        "spoken_text": "图里是什么动物？用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "tiger 或 a tiger",
+      "rubric": "tiger 或 a tiger",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-11-1",
+      "objective_id": "EN3S-U4-11",
+      "objective": "理解 Act like + 动物",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "5 · B 指令，42 页",
+      "task_type": "听辨应答",
+      "material": "游戏里，小伴说：“Act like a monkey.” 你要学哪种动物的样子？",
+      "prompt": "游戏里，小伴说：“Act like a monkey.” 你要学哪种动物的样子？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "游戏里，小伴说：“Act like a monkey.” 你要学哪种动物的样子？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "猴子或 monkey",
+      "rubric": "猴子或 monkey",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-12-1",
+      "objective_id": "EN3S-U4-12",
+      "objective": "从词群中辨认动物词",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "6 · 阅读与检测，43–44 页",
+      "task_type": "看字口答",
+      "material": "① pig　② pen　③ panda",
+      "prompt": "哪个词是“熊猫”？",
+      "presentation": {
+        "screen_text": "① pig　② pen　③ panda",
+        "visual_brief": "",
+        "spoken_text": "哪个词是“熊猫”？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "③ 或 panda",
+      "rubric": "③ 或 panda",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U4-13-1",
+      "objective_id": "EN3S-U4-13",
+      "objective": "理解 Follow me 和角色的行动顺序",
+      "unit": "Unit 4 · We love animals（36–45 页）",
+      "source": "6 · C 故事，45 页",
+      "task_type": "听辨应答",
+      "material": "小猪对小狗说：“Follow me!” 谁要跟在小猪后面？",
+      "prompt": "小猪对小狗说：“Follow me!” 谁要跟在小猪后面？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小猪对小狗说：“Follow me!” 谁要跟在小猪后面？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "小狗或 dog",
+      "rubric": "小狗或 dog",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-01-1",
+      "objective_id": "EN3S-U5-01",
+      "objective": "用 I’d like some … 表达想要的食物",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "1 · A 对话，48 页",
+      "task_type": "情境口答",
+      "material": "早餐时，你想吃些面包。你会用英语怎么告诉小伴？",
+      "prompt": "早餐时，你想吃些面包。你会用英语怎么告诉小伴？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "早餐时，你想吃些面包。你会用英语怎么告诉小伴？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "I’d like some bread. 或 I would like bread. 表达想要面包即可。",
+      "rubric": "I’d like some bread. 或 I would like bread. 表达想要面包即可。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-02-1",
+      "objective_id": "EN3S-U5-02",
+      "objective": "听懂用 Here you are 递物",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "1 · A 对话，48 页",
+      "task_type": "听辨应答",
+      "material": "Sarah 说：“Some milk, please.” Mike 说：“Here you are.” 是谁把牛奶递了过去？",
+      "prompt": "Sarah 说：“Some milk, please.” Mike 说：“Here you are.” 是谁把牛奶递了过去？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "Sarah 说：“Some milk, please.” Mike 说：“Here you are.” 是谁把牛奶递了过去？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Mike",
+      "rubric": "Mike",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-02-2",
+      "objective_id": "EN3S-U5-02",
+      "objective": "听懂用 Here you are 递物",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "1 · A 对话，48 页",
+      "task_type": "情境口答",
+      "material": "你把牛奶递给同学时，可以用英语说什么？",
+      "prompt": "你把牛奶递给同学时，可以用英语说什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你把牛奶递给同学时，可以用英语说什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Here you are. 或 Here you go.",
+      "rubric": "Here you are. 或 Here you go.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-03-1",
+      "objective_id": "EN3S-U5-03",
+      "objective": "听辨和命名 juice、egg、milk、bread",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "2 · A 词汇，49 页",
+      "task_type": "看图口答",
+      "material": "图卡：① 面包　② 鸡蛋　③ 果汁。",
+      "prompt": "哪张图里画的是 juice？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：① 面包　② 鸡蛋　③ 果汁。",
+        "spoken_text": "哪张图里画的是 juice？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第三张或果汁。",
+      "rubric": "第三张或果汁。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-03-2",
+      "objective_id": "EN3S-U5-03",
+      "objective": "听辨和命名 juice、egg、milk、bread",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "2 · A 词汇，49 页",
+      "task_type": "看图口答",
+      "material": "图卡：一个鸡蛋。",
+      "prompt": "图上的食物用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一个鸡蛋。",
+        "spoken_text": "图上的食物用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "egg 或 an egg",
+      "rubric": "egg 或 an egg",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-04-1",
+      "objective_id": "EN3S-U5-04",
+      "objective": "区分 eat、drink 并理解 have",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "2 · A 指令，49 页",
+      "task_type": "听辨应答",
+      "material": "小伴说：“Drink some milk.” 它请你做什么？",
+      "prompt": "小伴说：“Drink some milk.” 它请你做什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴说：“Drink some milk.” 它请你做什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "喝牛奶或 drink milk，动作和饮品都说清即可。",
+      "rubric": "喝牛奶或 drink milk，动作和饮品都说清即可。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-04-2",
+      "objective_id": "EN3S-U5-04",
+      "objective": "区分 eat、drink 并理解 have",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "2 · A 指令，49 页",
+      "task_type": "听辨应答",
+      "material": "同桌说：“Eat some bread.” 他请你做什么？",
+      "prompt": "同桌说：“Eat some bread.” 他请你做什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同桌说：“Eat some bread.” 他请你做什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "吃面包或 eat bread，动作和食物都说清即可。",
+      "rubric": "吃面包或 eat bread，动作和食物都说清即可。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-05-1",
+      "objective_id": "EN3S-U5-05",
+      "objective": "识别 Oo–Tt 大小写和字母名",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "3 · 语音，50 页",
+      "task_type": "看字口答",
+      "material": "P\n① q　② p　③ t",
+      "prompt": "哪个小写字母和上面的大写字母是一对？它怎么读？",
+      "presentation": {
+        "screen_text": "P\n① q　② p　③ t",
+        "visual_brief": "",
+        "spoken_text": "哪个小写字母和上面的大写字母是一对？它怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "②；字母名 P。分开记。",
+      "rubric": "②；字母名 P。分开记。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-06-1",
+      "objective_id": "EN3S-U5-06",
+      "objective": "听辨 Oo–Tt 的教材例词音",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "3 · 语音，50 页",
+      "task_type": "听辨应答",
+      "material": "six 和哪个词开头的声音一样，Sarah 还是 ten？",
+      "prompt": "six 和哪个词开头的声音一样，Sarah 还是 ten？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "six 和哪个词开头的声音一样，Sarah 还是 ten？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Sarah 或第一个。只播音。",
+      "rubric": "Sarah 或第一个。只播音。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-08-1",
+      "objective_id": "EN3S-U5-08",
+      "objective": "用 Can I have some …, please? 礼貌请求",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "4 · B 对话，51 页",
+      "task_type": "情境口答",
+      "material": "你想喝点水，会用英语怎么向同桌要水呢？",
+      "prompt": "你想喝点水，会用英语怎么向同桌要水呢？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你想喝点水，会用英语怎么向同桌要水呢？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Can I have some water, please? 或其他清楚、礼貌地请求水的说法。",
+      "rubric": "Can I have some water, please? 或其他清楚、礼貌地请求水的说法。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-09-1",
+      "objective_id": "EN3S-U5-09",
+      "objective": "在递物后使用致谢和回应",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "4 · B 对话，51 页",
+      "task_type": "情境口答",
+      "material": "同学把果汁递给你。你会用英语怎么谢谢他？",
+      "prompt": "同学把果汁递给你。你会用英语怎么谢谢他？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同学把果汁递给你。你会用英语怎么谢谢他？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Thanks! 或 Thank you!",
+      "rubric": "Thanks! 或 Thank you!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-09-2",
+      "objective_id": "EN3S-U5-09",
+      "objective": "在递物后使用致谢和回应",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "4 · B 对话，51 页",
+      "task_type": "情境口答",
+      "material": "你帮同学拿了面包，他说：“Thank you!” 你怎样用英语回应？",
+      "prompt": "你帮同学拿了面包，他说：“Thank you!” 你怎样用英语回应？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你帮同学拿了面包，他说：“Thank you!” 你怎样用英语回应？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "You’re welcome. 等合适回应。",
+      "rubric": "You’re welcome. 等合适回应。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-10-1",
+      "objective_id": "EN3S-U5-10",
+      "objective": "听辨和命名 fish、rice、water、cake",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "5 · B 词汇，52 页",
+      "task_type": "看图口答",
+      "material": "图卡：① 米饭　② 鱼　③ 蛋糕。",
+      "prompt": "小伴午饭想吃 rice。你会选第几张图？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：① 米饭　② 鱼　③ 蛋糕。",
+        "spoken_text": "小伴午饭想吃 rice。你会选第几张图？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第一张或米饭。",
+      "rubric": "第一张或米饭。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-10-2",
+      "objective_id": "EN3S-U5-10",
+      "objective": "听辨和命名 fish、rice、water、cake",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "5 · B 词汇，52 页",
+      "task_type": "看图口答",
+      "material": "图卡：一条鱼。",
+      "prompt": "图上的食物用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：一条鱼。",
+        "spoken_text": "图上的食物用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "fish",
+      "rubric": "fish",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-11-1",
+      "objective_id": "EN3S-U5-11",
+      "objective": "识别 cut the cake 和其他餐桌指令",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "5 · B 指令，52 页",
+      "task_type": "听辨应答",
+      "material": "生日会上，小伴说：“Cut the cake.” 它请你切蛋糕，还是吃蛋糕？",
+      "prompt": "生日会上，小伴说：“Cut the cake.” 它请你切蛋糕，还是吃蛋糕？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "生日会上，小伴说：“Cut the cake.” 它请你切蛋糕，还是吃蛋糕？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "切蛋糕或第一个",
+      "rubric": "切蛋糕或第一个",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-12-1",
+      "objective_id": "EN3S-U5-12",
+      "objective": "认读食物词并复合搭配",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "6 · 阅读与检测，53–54 页",
+      "task_type": "看字口答",
+      "material": "① milk　② bread　③ egg",
+      "prompt": "哪个词是“面包”？",
+      "presentation": {
+        "screen_text": "① milk　② bread　③ egg",
+        "visual_brief": "",
+        "spoken_text": "哪个词是“面包”？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "② 或 bread。",
+      "rubric": "② 或 bread。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-12-2",
+      "objective_id": "EN3S-U5-12",
+      "objective": "认读食物词并复合搭配",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "6 · 阅读与检测，53–54 页",
+      "task_type": "情境口答",
+      "material": "“吃面包”用英语说，是 eat bread 还是 drink bread？",
+      "prompt": "“吃面包”用英语说，是 eat bread 还是 drink bread？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "“吃面包”用英语说，是 eat bread 还是 drink bread？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "eat bread、eat 或第一个。",
+      "rubric": "eat bread、eat 或第一个。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U5-13-1",
+      "objective_id": "EN3S-U5-13",
+      "objective": "从点餐故事找出谁要了什么",
+      "unit": "Unit 5 · Let’s eat!（46–55 页）",
+      "source": "6 · C 故事，55 页",
+      "task_type": "情境口答",
+      "material": "Zoom 点餐时说：“I’d like some fish, please.” 他想吃什么？",
+      "prompt": "Zoom 点餐时说：“I’d like some fish, please.” 他想吃什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "Zoom 点餐时说：“I’d like some fish, please.” 他想吃什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "鱼或 fish",
+      "rubric": "鱼或 fish",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-01-1",
+      "objective_id": "EN3S-U6-01",
+      "objective": "听懂并使用 How many …?",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "1 · A 对话，58 页",
+      "task_type": "情境口答",
+      "material": "桌上有一些盘子。用英语问问小伴有几个盘子。",
+      "prompt": "桌上有一些盘子。用英语问问小伴有几个盘子。",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "桌上有一些盘子。用英语问问小伴有几个盘子。"
+      },
+      "response_mode": "audio",
+      "reference_answer": "How many plates? 或 How many plates are there?",
+      "rubric": "How many plates? 或 How many plates are there?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-01-2",
+      "objective_id": "EN3S-U6-01",
+      "objective": "听懂并使用 How many …?",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "1 · A 对话，58 页",
+      "task_type": "听辨应答",
+      "material": "同学问：“How many plates?” 他想知道盘子是什么颜色，还是一共有几个？",
+      "prompt": "同学问：“How many plates?” 他想知道盘子是什么颜色，还是一共有几个？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同学问：“How many plates?” 他想知道盘子是什么颜色，还是一共有几个？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "数量或几个",
+      "rubric": "数量或几个",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-02-1",
+      "objective_id": "EN3S-U6-02",
+      "objective": "理解 This one, please 的选择功能",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "1 · A 对话，58 页",
+      "task_type": "情境口答",
+      "material": "你在店里挑中了一个杯子。你会怎么用英语告诉店员“请给我这个”？",
+      "prompt": "你在店里挑中了一个杯子。你会怎么用英语告诉店员“请给我这个”？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你在店里挑中了一个杯子。你会怎么用英语告诉店员“请给我这个”？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "This one, please. 或同义的礼貌选择句，只评口头表达。",
+      "rubric": "This one, please. 或同义的礼貌选择句，只评口头表达。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-03-1",
+      "objective_id": "EN3S-U6-03",
+      "objective": "听辨与说出 one–five",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "2 · A 数字，59 页",
+      "task_type": "看字口答",
+      "material": "① 2　② 5　③ 4",
+      "prompt": "小伴说的数是 five。哪张卡上写着这个数？",
+      "presentation": {
+        "screen_text": "① 2　② 5　③ 4",
+        "visual_brief": "",
+        "spoken_text": "小伴说的数是 five。哪张卡上写着这个数？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二张或中间那张。",
+      "rubric": "第二张或中间那张。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-03-2",
+      "objective_id": "EN3S-U6-03",
+      "objective": "听辨与说出 one–five",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "2 · A 数字，59 页",
+      "task_type": "看字口答",
+      "material": "3",
+      "prompt": "卡片上的数用英语怎么读？",
+      "presentation": {
+        "screen_text": "3",
+        "visual_brief": "",
+        "spoken_text": "卡片上的数用英语怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "three",
+      "rubric": "three",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-04-1",
+      "objective_id": "EN3S-U6-04",
+      "objective": "数物品后用英语回答数量",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "2 · A 数数，58–59 页",
+      "task_type": "看图口答",
+      "material": "图卡：●　●　●　●。",
+      "prompt": "屏幕上一共有几个圆点？用英语怎么说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "图卡：●　●　●　●。",
+        "spoken_text": "屏幕上一共有几个圆点？用英语怎么说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "four 或 four dots",
+      "rubric": "four 或 four dots",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-05-1",
+      "objective_id": "EN3S-U6-05",
+      "objective": "识别 Uu–Zz 大小写和字母名",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "3 · 语音，60 页",
+      "task_type": "看字口答",
+      "material": "W\n① v　② w　③ u",
+      "prompt": "哪个小写字母和上面的大写字母是一对？它怎么读？",
+      "presentation": {
+        "screen_text": "W\n① v　② w　③ u",
+        "visual_brief": "",
+        "spoken_text": "哪个小写字母和上面的大写字母是一对？它怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "②；字母名 W。分开记。",
+      "rubric": "②；字母名 W。分开记。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-06-1",
+      "objective_id": "EN3S-U6-06",
+      "objective": "听辨 Uu–Zz 教材例词中练习的发音",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "3 · 语音，60 页",
+      "task_type": "听辨应答",
+      "material": "box 和 fox 最后都有一个相同的音。它是字母 X 还是 Z 发出来的？",
+      "prompt": "box 和 fox 最后都有一个相同的音。它是字母 X 还是 Z 发出来的？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "box 和 fox 最后都有一个相同的音。它是字母 X 还是 Z 发出来的？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "X。只播词，不显示拼写。",
+      "rubric": "X。只播词，不显示拼写。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-08-1",
+      "objective_id": "EN3S-U6-08",
+      "objective": "用 Happy birthday 祝福并回应",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "4 · B 对话，61 页",
+      "task_type": "情境口答",
+      "material": "今天是同学的生日，你会用英语对他说什么？",
+      "prompt": "今天是同学的生日，你会用英语对他说什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "今天是同学的生日，你会用英语对他说什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Happy birthday!",
+      "rubric": "Happy birthday!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-08-2",
+      "objective_id": "EN3S-U6-08",
+      "objective": "用 Happy birthday 祝福并回应",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "4 · B 对话，61 页",
+      "task_type": "情境口答",
+      "material": "今天你过生日。小伴对你说：“Happy birthday!” 你会用英语怎么回？",
+      "prompt": "今天你过生日。小伴对你说：“Happy birthday!” 你会用英语怎么回？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "今天你过生日。小伴对你说：“Happy birthday!” 你会用英语怎么回？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Thank you! 或 Thanks!",
+      "rubric": "Thank you! 或 Thanks!",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-09-1",
+      "objective_id": "EN3S-U6-09",
+      "objective": "问年龄和回答年龄",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "4 · B 对话，61 页",
+      "task_type": "情境口答",
+      "material": "你想知道新朋友几岁了，可以用英语怎么问？",
+      "prompt": "你想知道新朋友几岁了，可以用英语怎么问？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你想知道新朋友几岁了，可以用英语怎么问？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "How old are you?",
+      "rubric": "How old are you?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-09-2",
+      "objective_id": "EN3S-U6-09",
+      "objective": "问年龄和回答年龄",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "4 · B 对话，61 页",
+      "task_type": "听辨应答",
+      "material": "今天你来演一个八岁的小朋友。How old are you?",
+      "prompt": "今天你来演一个八岁的小朋友。How old are you?",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "今天你来演一个八岁的小朋友。How old are you?"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Eight 即可，I’m eight (years old). 也可以。",
+      "rubric": "Eight 即可，I’m eight (years old). 也可以。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-10-1",
+      "objective_id": "EN3S-U6-10",
+      "objective": "听辨与说出 six–ten",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "5 · B 数字，62 页",
+      "task_type": "看字口答",
+      "material": "① 6　② 9　③ 10",
+      "prompt": "哪张数字卡上写的是 nine？",
+      "presentation": {
+        "screen_text": "① 6　② 9　③ 10",
+        "visual_brief": "",
+        "spoken_text": "哪张数字卡上写的是 nine？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "第二张或中间那张。",
+      "rubric": "第二张或中间那张。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-10-2",
+      "objective_id": "EN3S-U6-10",
+      "objective": "听辨与说出 six–ten",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "5 · B 数字，62 页",
+      "task_type": "看字口答",
+      "material": "7",
+      "prompt": "卡片上的数用英语怎么读？",
+      "presentation": {
+        "screen_text": "7",
+        "visual_brief": "",
+        "spoken_text": "卡片上的数用英语怎么读？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "seven",
+      "rubric": "seven",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-11-1",
+      "objective_id": "EN3S-U6-11",
+      "objective": "区分姓名、年龄和物品数量",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "5 · B 应用，62 页",
+      "task_type": "听辨应答",
+      "material": "今天你来演 Mike。你九岁了，手里拿着两支笔。有同学问你：“How old are you?” 你会用英语怎么答？",
+      "prompt": "今天你来演 Mike。你九岁了，手里拿着两支笔。有同学问你：“How old are you?” 你会用英语怎么答？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "今天你来演 Mike。你九岁了，手里拿着两支笔。有同学问你：“How old are you?” 你会用英语怎么答？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Nine 即可。答姓名或笔数不能得分。",
+      "rubric": "Nine 即可。答姓名或笔数不能得分。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-12-1",
+      "objective_id": "EN3S-U6-12",
+      "objective": "将数字词、数字和物品数对应",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "6 · 阅读与检测，63–64 页",
+      "task_type": "看字口答",
+      "material": "six\n① ●●●　② ●●● ●●●　③ ●● ●●",
+      "prompt": "哪一组圆点的个数和屏幕上的英语单词一样？",
+      "presentation": {
+        "screen_text": "six\n① ●●●　② ●●● ●●●　③ ●● ●●",
+        "visual_brief": "",
+        "spoken_text": "哪一组圆点的个数和屏幕上的英语单词一样？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "② 或中间一组。",
+      "rubric": "② 或中间一组。",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-U6-13-1",
+      "objective_id": "EN3S-U6-13",
+      "objective": "从生日故事获取礼物或蜡烛信息",
+      "unit": "Unit 6 · Happy birthday!（56–65 页）",
+      "source": "6 · C 故事，65 页",
+      "task_type": "情境口答",
+      "material": "生日会上，小伙伴说：“I see so many candles!” 他看到了好多什么？",
+      "prompt": "生日会上，小伙伴说：“I see so many candles!” 他看到了好多什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "生日会上，小伙伴说：“I see so many candles!” 他看到了好多什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "蜡烛或 candles",
+      "rubric": "蜡烛或 candles",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R2-01-1",
+      "objective_id": "EN3S-R2-01",
+      "objective": "从连续对话提取姓名、年龄和请求的食物",
+      "unit": "Recycle 2 · 动物、食物、数字和交流（66–69 页）",
+      "source": "1 · 配图对话，66 页",
+      "task_type": "情境口答",
+      "material": "小客人说：“I’m Lily. I’m seven. Some cake, please.” 她想吃什么？",
+      "prompt": "小客人说：“I’m Lily. I’m seven. Some cake, please.” 她想吃什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小客人说：“I’m Lily. I’m seven. Some cake, please.” 她想吃什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "蛋糕或 cake",
+      "rubric": "蛋糕或 cake",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R2-02-1",
+      "objective_id": "EN3S-R2-02",
+      "objective": "识别并使用礼貌拒绝 No, thanks",
+      "unit": "Recycle 2 · 动物、食物、数字和交流（66–69 页）",
+      "source": "1 · 配图对话，66 页",
+      "task_type": "情境口答",
+      "material": "同桌问你还要不要牛奶。你已经喝饱了，会用英语怎么跟他说？",
+      "prompt": "同桌问你还要不要牛奶。你已经喝饱了，会用英语怎么跟他说？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "同桌问你还要不要牛奶。你已经喝饱了，会用英语怎么跟他说？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "No, thanks. 或 No, thank you.",
+      "rubric": "No, thanks. 或 No, thank you.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R2-03-1",
+      "objective_id": "EN3S-R2-03",
+      "objective": "辨认混排词汇并按类别归组",
+      "unit": "Recycle 2 · 动物、食物、数字和交流（66–69 页）",
+      "source": "1 · 听与分类，67 页",
+      "task_type": "情境口答",
+      "material": "小伴说了三个词，duck、tiger、bread。哪个是食物的名字？",
+      "prompt": "小伴说了三个词，duck、tiger、bread。哪个是食物的名字？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "小伴说了三个词，duck、tiger、bread。哪个是食物的名字？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "bread、面包或第三个",
+      "rubric": "bread、面包或第三个",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R2-04-1",
+      "objective_id": "EN3S-R2-04",
+      "objective": "在新情境选择提问或应答",
+      "unit": "Recycle 2 · 动物、食物、数字和交流（66–69 页）",
+      "source": "2 · 游戏与填空，68–69 页",
+      "task_type": "情境口答",
+      "material": "你看见远处有只动物，想知道那是什么。你会用英语怎么问小伴？",
+      "prompt": "你看见远处有只动物，想知道那是什么。你会用英语怎么问小伴？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "你看见远处有只动物，想知道那是什么。你会用英语怎么问小伴？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "What’s that? 或 What animal is that?",
+      "rubric": "What’s that? 或 What animal is that?",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R2-04-2",
+      "objective_id": "EN3S-R2-04",
+      "objective": "在新情境选择提问或应答",
+      "unit": "Recycle 2 · 动物、食物、数字和交流（66–69 页）",
+      "source": "2 · 游戏与填空，68–69 页",
+      "task_type": "听辨应答",
+      "material": "池塘里有两只鸭子。同桌问你：“How many ducks?” 你会用英语怎么答？",
+      "prompt": "池塘里有两只鸭子。同桌问你：“How many ducks?” 你会用英语怎么答？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "池塘里有两只鸭子。同桌问你：“How many ducks?” 你会用英语怎么答？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "Two 即可，也可说 Two ducks.",
+      "rubric": "Two 即可，也可说 Two ducks.",
+      "followup": ""
+    },
+    {
+      "qid": "EN3S-R2-05-1",
+      "objective_id": "EN3S-R2-05",
+      "objective": "根据听读线索补全熟悉短语",
+      "unit": "Recycle 2 · 动物、食物、数字和交流（66–69 页）",
+      "source": "2 · 综合回顾，68–69 页",
+      "task_type": "情境口答",
+      "material": "早上见到老师，小伴刚说了一个词，Good。它接下来该说什么？",
+      "prompt": "早上见到老师，小伴刚说了一个词，Good。它接下来该说什么？",
+      "presentation": {
+        "screen_text": "",
+        "visual_brief": "",
+        "spoken_text": "早上见到老师，小伴刚说了一个词，Good。它接下来该说什么？"
+      },
+      "response_mode": "audio",
+      "reference_answer": "morning 或 Good morning!",
+      "rubric": "morning 或 Good morning!",
+      "followup": ""
+    }
+  ]
+}

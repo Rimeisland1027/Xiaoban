@@ -49,18 +49,18 @@ def wav_duration(path: Path) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--bank", type=Path, default=ROOT / "drafts/yuwen_g3s/question_bank.json"
+        "--bank", type=Path, default=ROOT / "knowledge_base/source/yuwen_g3s/question_bank.json"
     )
     parser.add_argument(
         "--cache-root", type=Path, default=Path("E:/CosyVoice3/CosyVoice3")
     )
     parser.add_argument(
-        "--tsv", type=Path, default=ROOT / "drafts/yuwen_g3s/播报文案清单.tsv"
+        "--tsv", type=Path, default=ROOT / "knowledge_base/source/yuwen_g3s/copy-list.tsv"
     )
     parser.add_argument(
         "--markdown",
         type=Path,
-        default=ROOT / "docs/语文三年级上册全册播报文案清单.md",
+        default=ROOT / "docs/design/yuwen-g3s-copy-list.md",
     )
     args = parser.parse_args()
 

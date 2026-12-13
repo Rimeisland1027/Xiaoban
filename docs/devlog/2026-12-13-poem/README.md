@@ -5,5 +5,5 @@
 - 交接及回退见 docs/devlog/2026-12-13-poem/。
 
 ## 验证及回退
-- tests.log 为 server 全部 unittest，verify.py 与 verify.log 核对运行目录和端口。独立检查进程未安装 funasr_onnx，未对真实录音做识别验证。寒食带背.wav 为示范音拼接。
+- tests.log 为 server 全部 unittest，verify.py 与 verify.log 核对运行目录和端口。独立检查进程未安装 funasr_onnx，未对真实录音做识别验证。hanshi-recitation.wav 为示范音拼接。
 - 回退先停本机语音、8092、8096。runtime 中 completeness.py 还原到 E:/xiaoban-dev/src/xiaozhi-server/core/providers/asr，tutorFlow.py 和 knowledgeVoice.py 还原到 core/handle，其他还原到 E:/xiaoban-dev/workspace/server。用 scripts/start-all.sh 重启。工作区原文件在 before，新增 poem_coach.py、test_poem_coach.py、completeness.py、poem_audio 可另存移出。无数据库结构变更。

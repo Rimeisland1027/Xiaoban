@@ -1,0 +1,156 @@
+# Moved paths (before 2026-12-13 → now)
+
+Use this table when a Notion page or an old hand-off still points at a path
+from before the repository/layout standardisation.
+
+## Directory-level moves
+
+| Old | New |
+| --- | --- |
+| `server/*.patch` | `patches/` |
+| `server/*.service, server/*.conf` | `deploy/` |
+| `server/bi_service.py, bi_service_v2.py` | `legacy/` |
+| `server/setup_*.sh, asr_setup.sh, fetch_model_hf.sh, whisper-server.service` | `legacy/` |
+| `server/tutorFlow.py` | `legacy/tutorFlow-20261126.py` |
+| `server/plugins/tutor.py` | `legacy/tutor-plugin.py` |
+| `tutor/*.py` | `legacy/tutor-engine/` |
+| `firmware/xiaozhi_tutor/server/` | `voice/ (incl. audio caches)` |
+| `firmware/xiaozhi_wake_xiaoban/` | `firmware/wake_word/` |
+| `handoff/` | `docs/devlog/` |
+| `UI设计规程.md` | `docs/design/ui-guidelines.md` |
+| `xiaoban_knowledge_graph_implementation_guide_v1.0.md` | `docs/design/knowledge-graph-guide.md` |
+| `docs/题目设计规范.md` | `docs/design/question-design-spec.md` |
+| `docs/语音生成规范*.md` | `docs/design/voice-spec*.md` |
+| `docs/数学三年级上册全册知识点拆分.md` | `docs/knowledge/math-g3s.md` |
+| `docs/英语三年级上册全册知识点拆分.md` | `docs/knowledge/english-g3s.md` |
+| `docs/语文三年级上册全册知识点拆分.md` | `docs/knowledge/yuwen-g3s.md` |
+| `docs/语文三年级上册全册题目/` | `docs/questions/yuwen-g3s/` |
+| `docs/hardware/整机安装说明.md` | `docs/hardware/assembly.md` |
+| `knowledge_base/*第一单元知识模块与题库.md` | `knowledge_base/*-unit1-modules.md` |
+| `drafts/` | `knowledge_base/source/` |
+| `xiaoban_display.cc, xiaoban_writing.cc` | `legacy/` |
+| `文案清单01.tsv` | `docs/design/copy-list.tsv` |
+
+## File renames
+
+| Old | New |
+| --- | --- |
+| `docs/devlog/2026-11-29-log-date-archive/小伴日志-20261128.md` | `docs/devlog/2026-11-29-log-date-archive/2026-11-28-log.md` |
+| `docs/devlog/2026-11-29-log-date-archive/小伴日志-20261129.md` | `docs/devlog/2026-11-29-log-date-archive/2026-11-29-log.md` |
+| `docs/devlog/2026-12-03-debug-entry/小伴日志.before.md` | `docs/devlog/2026-12-03-debug-entry/log.before.md` |
+| `docs/devlog/2026-12-03-debug-entry/本地调试.before.html` | `docs/devlog/2026-12-03-debug-entry/local-debug.before.html` |
+| `docs/devlog/2026-12-03-debug-lan/小伴日志.before.md` | `docs/devlog/2026-12-03-debug-lan/log.before.md` |
+| `docs/devlog/2026-12-03-debug-lan/本地调试.before.html` | `docs/devlog/2026-12-03-debug-lan/local-debug.before.html` |
+| `docs/devlog/2026-12-03-drive-rebuild/Drive文件清单.json` | `docs/devlog/2026-12-03-drive-rebuild/drive-file-list.json` |
+| `docs/devlog/2026-12-03-drive-rebuild/从这里开始-本地重建.md` | `docs/devlog/2026-12-03-drive-rebuild/start-here-local-rebuild.md` |
+| `docs/devlog/2026-12-03-drive-rebuild/归档记录.md` | `docs/devlog/2026-12-03-drive-rebuild/archive-notes.md` |
+| `docs/devlog/2026-12-03-local-no-token/本地调试.html.before` | `docs/devlog/2026-12-03-local-no-token/local-debug.html.before` |
+| `docs/devlog/2026-12-03-math-and-launcher/启动小伴.cmd` | `docs/devlog/2026-12-03-math-and-launcher/start-xiaoban.cmd` |
+| `docs/devlog/2026-12-03-notion-summary/Notion当日日志-整理前.md` | `docs/devlog/2026-12-03-notion-summary/notion-daily-log-before.md` |
+| `docs/devlog/2026-12-03-notion-summary/Notion当日日志-整理后.md` | `docs/devlog/2026-12-03-notion-summary/notion-daily-log-after.md` |
+| `docs/devlog/2026-12-03-pan-172244/UI设计规程.md` | `docs/devlog/2026-12-03-pan-172244/ui-guidelines.md` |
+| `docs/devlog/2026-12-03-site-tech-doc/官网技术分享-项目概览.md` | `docs/devlog/2026-12-03-site-tech-doc/site-tech-talk-overview.md` |
+| `docs/devlog/2026-12-03-site-tech-doc/知识库首页-去重前.md` | `docs/devlog/2026-12-03-site-tech-doc/kb-home-before-dedup.md` |
+| `docs/devlog/2026-12-03-site-tech-doc/知识库首页-整理前.md` | `docs/devlog/2026-12-03-site-tech-doc/kb-home-before-cleanup.md` |
+| `docs/devlog/2026-12-03-t06-t07/本地调试.html.before-links` | `docs/devlog/2026-12-03-t06-t07/local-debug.html.before-links` |
+| `docs/devlog/2026-12-03-t06-t07/桌面图谱.png` | `docs/devlog/2026-12-03-t06-t07/desktop-graph.png` |
+| `docs/devlog/2026-12-03-t06-t07/移动端图谱.png` | `docs/devlog/2026-12-03-t06-t07/mobile-graph.png` |
+| `docs/devlog/2026-12-03-yuwen-bank/小伴日志-20261203.before.md` | `docs/devlog/2026-12-03-yuwen-bank/2026-12-03-log.before.md` |
+| `docs/devlog/2026-12-03-yuwen-bank/知识点依据.md` | `docs/devlog/2026-12-03-yuwen-bank/knowledge-point-basis.md` |
+| `docs/devlog/2026-12-03-yuwen-full-integration/handoff__小伴日志-20261203.md` | `docs/devlog/2026-12-03-yuwen-full-integration/handoff-2026-12-03-log.md` |
+| `docs/devlog/2026-12-03-yuwen-full-voice-review/文案修改对照.md` | `docs/devlog/2026-12-03-yuwen-full-voice-review/copy-change-diff.md` |
+| `docs/devlog/2026-12-03-yuwen-full-voice-review/文案清单01.tsv` | `docs/devlog/2026-12-03-yuwen-full-voice-review/copy-list-01.tsv` |
+| `docs/devlog/2026-12-03-yuwen-full-voice-review/语文三年级上册全册播报文案清单.md` | `docs/devlog/2026-12-03-yuwen-full-voice-review/yuwen-g3s-copy-list.md` |
+| `docs/devlog/2026-12-03-yuwen-integration/source/小伴日志-20261203.before.md` | `docs/devlog/2026-12-03-yuwen-integration/source/2026-12-03-log.before.md` |
+| `docs/devlog/2026-12-03-yuwen-recitation-prefix/播报文案清单.before.md` | `docs/devlog/2026-12-03-yuwen-recitation-prefix/copy-list.before.md` |
+| `docs/devlog/2026-12-03-yuwen-screen-repeat/小伴日志-20261203.md` | `docs/devlog/2026-12-03-yuwen-screen-repeat/2026-12-03-log.md` |
+| `docs/devlog/2026-12-03-yuwen-voice-copy-pass/播报文案清单.tsv` | `docs/devlog/2026-12-03-yuwen-voice-copy-pass/copy-list.tsv` |
+| `docs/devlog/2026-12-03-yuwen-voice-copy-pass/文案修改对照.md` | `docs/devlog/2026-12-03-yuwen-voice-copy-pass/copy-change-diff.md` |
+| `docs/devlog/2026-12-03-yuwen-voice-copy-pass/语文三年级上册全册播报文案清单.md` | `docs/devlog/2026-12-03-yuwen-voice-copy-pass/yuwen-g3s-copy-list.md` |
+| `docs/devlog/2026-12-04-english-live/before/小伴日志-20261204.md` | `docs/devlog/2026-12-04-english-live/before/2026-12-04-log.md` |
+| `docs/devlog/2026-12-04-english-live/before/英语三年级上册全册知识点拆分.md` | `docs/devlog/2026-12-04-english-live/before/english-g3s-knowledge-points.md` |
+| `docs/devlog/2026-12-04-english-live/before/英语三年级上册题目审阅清单.md` | `docs/devlog/2026-12-04-english-live/before/english-g3s-review-checklist.md` |
+| `docs/devlog/2026-12-04-english-live/before/英语三年级上册题目审阅稿.json` | `docs/devlog/2026-12-04-english-live/before/english-g3s-review-draft.json` |
+| `docs/devlog/2026-12-04-english-questions/before/小伴日志-20261204.md` | `docs/devlog/2026-12-04-english-questions/before/2026-12-04-log.md` |
+| `docs/devlog/2026-12-04-english-wording/before/小伴日志-20261204.md` | `docs/devlog/2026-12-04-english-wording/before/2026-12-04-log.md` |
+| `docs/devlog/2026-12-04-english-wording/before/英语三年级上册题目审阅清单.md` | `docs/devlog/2026-12-04-english-wording/before/english-g3s-review-checklist.md` |
+| `docs/devlog/2026-12-04-english-wording/before/英语三年级上册题目审阅稿.json` | `docs/devlog/2026-12-04-english-wording/before/english-g3s-review-draft.json` |
+| `docs/devlog/2026-12-04-english-wording/修改对照.md` | `docs/devlog/2026-12-04-english-wording/change-diff.md` |
+| `docs/devlog/2026-12-04-knowledge-map/before/小伴日志-20261204.md` | `docs/devlog/2026-12-04-knowledge-map/before/2026-12-04-log.md` |
+| `docs/devlog/2026-12-04-math-grading/before/数学三年级上册口答题.md` | `docs/devlog/2026-12-04-math-grading/before/math-g3s-oral-questions.md` |
+| `docs/devlog/2026-12-04-mixed-voice-english-slower/提示词.txt` | `docs/devlog/2026-12-04-mixed-voice-english-slower/prompts.txt` |
+| `docs/devlog/2026-12-04-mixed-voice-instruct/提示词.txt` | `docs/devlog/2026-12-04-mixed-voice-instruct/prompts.txt` |
+| `docs/devlog/2026-12-04-mixed-voice-rl-normal/提示词.txt` | `docs/devlog/2026-12-04-mixed-voice-rl-normal/prompts.txt` |
+| `docs/devlog/2026-12-04-mixed-voice-samples/试听文案.txt` | `docs/devlog/2026-12-04-mixed-voice-samples/sample-copy.txt` |
+| `docs/devlog/2026-12-04-mixed-voice-try3/提示词.txt` | `docs/devlog/2026-12-04-mixed-voice-try3/prompts.txt` |
+| `docs/devlog/2026-12-04-remove-handwriting/before/workspace/docs/语文三年级上册全册题目/覆盖对照.md` | `docs/devlog/2026-12-04-remove-handwriting/before/workspace/docs/语文三年级上册全册题目/coverage.md` |
+| `docs/devlog/2026-12-04-wooden-puppet-wording/before/英语三年级上册题目审阅清单.md` | `docs/devlog/2026-12-04-wooden-puppet-wording/before/english-g3s-review-checklist.md` |
+| `docs/devlog/2026-12-04-wooden-puppet-wording/before/英语三年级上册题目审阅稿.json` | `docs/devlog/2026-12-04-wooden-puppet-wording/before/english-g3s-review-draft.json` |
+| `docs/devlog/2026-12-05-bilingual-reference/文案.json` | `docs/devlog/2026-12-05-bilingual-reference/copy-text.json` |
+| `docs/devlog/2026-12-05-bilingual-reference/语音生成规范-v2.before.md` | `docs/devlog/2026-12-05-bilingual-reference/voice-spec-v2.before.md` |
+| `docs/devlog/2026-12-05-bilingual-v2-samples/发布与回退索引.md` | `docs/devlog/2026-12-05-bilingual-v2-samples/release-rollback-index.md` |
+| `docs/devlog/2026-12-05-bilingual-v2-samples/试听说明.md` | `docs/devlog/2026-12-05-bilingual-v2-samples/listening-notes.md` |
+| `docs/devlog/2026-12-05-desktop-audio-review/本地调试.before.html` | `docs/devlog/2026-12-05-desktop-audio-review/local-debug.before.html` |
+| `docs/devlog/2026-12-05-voice-v2-long-samples/试听记录.json` | `docs/devlog/2026-12-05-voice-v2-long-samples/listening-log.json` |
+| `docs/devlog/2026-12-05-voice-v2-samples/试听记录.json` | `docs/devlog/2026-12-05-voice-v2-samples/listening-log.json` |
+| `docs/devlog/2026-12-11-knowledge-tree-structure/before/启动小伴.cmd` | `docs/devlog/2026-12-11-knowledge-tree-structure/before/start-xiaoban.cmd` |
+| `docs/devlog/2026-12-12-bold/小伴日志-20261212.md` | `docs/devlog/2026-12-12-bold/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-coach/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-coach/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-demo-plan/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-demo-plan/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-discovery/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-discovery/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-invite/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-invite/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-memory/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-memory/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-progress/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-progress/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-reader/小伴日志-20261212.md` | `docs/devlog/2026-12-12-reader/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-reading-hint/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-reading-hint/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-review-display/小伴日志-20261212.md` | `docs/devlog/2026-12-12-review-display/2026-12-12-log.md` |
+| `docs/devlog/2026-12-12-smart-turn/before/小伴日志-20261212.md` | `docs/devlog/2026-12-12-smart-turn/before/2026-12-12-log.md` |
+| `docs/devlog/2026-12-13-commands/before/小伴日志-20261213.md` | `docs/devlog/2026-12-13-commands/before/2026-12-13-log.md` |
+| `docs/devlog/2026-12-13-invite-cache/before/小伴日志-20261213.md` | `docs/devlog/2026-12-13-invite-cache/before/2026-12-13-log.md` |
+| `docs/devlog/2026-12-13-invite-cache/新课.wav` | `docs/devlog/2026-12-13-invite-cache/new-lesson.wav` |
+| `docs/devlog/2026-12-13-invite-cache/热身.wav` | `docs/devlog/2026-12-13-invite-cache/warmup.wav` |
+| `docs/devlog/2026-12-13-invite-cache/续练.wav` | `docs/devlog/2026-12-13-invite-cache/resume.wav` |
+| `docs/devlog/2026-12-13-poem/before/小伴日志-20261213.md` | `docs/devlog/2026-12-13-poem/before/2026-12-13-log.md` |
+| `docs/devlog/2026-12-13-poem/寒食带背.wav` | `docs/devlog/2026-12-13-poem/hanshi-recitation.wav` |
+| `docs/devlog/2026-12-13-reading/试听.wav` | `docs/devlog/2026-12-13-reading/sample.wav` |
+| `docs/devlog/2026-12-13-reading/读音复核.csv` | `docs/devlog/2026-12-13-reading/pronunciation-check.csv` |
+| `docs/devlog/2026-12-13-review-boundary/before/小伴日志-20261213.md` | `docs/devlog/2026-12-13-review-boundary/before/2026-12-13-log.md` |
+| `docs/devlog/notion-snapshots-20261128/02-开发日志/截至-2026-11-24.md` | `docs/devlog/notion-snapshots-20261128/02-开发日志/until-2026-11-24.md` |
+| `docs/devlog/notion-snapshots-20261128/03-操作手册/唤醒无声与字卡排障.md` | `docs/devlog/notion-snapshots-20261128/03-操作手册/wake-silence-card-troubleshooting.md` |
+| `docs/devlog/notion-snapshots-20261128/03-操作手册/增量编译与应用槽烧录.md` | `docs/devlog/notion-snapshots-20261128/03-操作手册/incremental-build-app-slot-flash.md` |
+| `docs/devlog/notion-snapshots-20261128/00-开工必读.md` | `docs/devlog/notion-snapshots-20261128/00-getting-started.md` |
+| `docs/devlog/notion-snapshots-20261128/01-当前状态与交接.md` | `docs/devlog/notion-snapshots-20261128/01-current-status.md` |
+| `docs/devlog/notion-snapshots-20261128/04-交付与证据.md` | `docs/devlog/notion-snapshots-20261128/04-delivery-and-evidence.md` |
+| `docs/devlog/2026-12-05-中英混合参考接入-20261205.md` | `docs/devlog/2026-12-05-bilingual-reference-audio.md` |
+| `docs/devlog/DeepSeek-小伴本机迁移指南.md` | `docs/devlog/deepseek-local-migration-guide.md` |
+| `docs/devlog/HANDOFF_小伴_20261122.md` | `docs/devlog/2026-11-22-handoff.md` |
+| `docs/devlog/HANDOFF_小伴_20261123.md` | `docs/devlog/2026-11-23-handoff.md` |
+| `docs/devlog/唤醒词改造-小伴.md` | `docs/devlog/wake-word-rework.md` |
+| `docs/devlog/小伴固件-重建与编译-20261202.md` | `docs/devlog/2026-12-02-firmware-rebuild.md` |
+| `docs/devlog/小伴开发日志.md` | `docs/devlog/devlog-index-legacy.md` |
+| `docs/devlog/小伴数学复习交接.md` | `docs/devlog/math-review-handoff.md` |
+| `docs/devlog/小伴数学配图-线稿版-20261204.md` | `docs/devlog/2026-12-04-math-figures-lineart.md` |
+| `docs/devlog/小伴日志-20261126.md` | `docs/devlog/2026-11-26-log.md` |
+| `docs/devlog/小伴日志-20261127.md` | `docs/devlog/2026-11-27-log.md` |
+| `docs/devlog/小伴日志-20261128.md` | `docs/devlog/2026-11-28-log.md` |
+| `docs/devlog/小伴日志-20261129.md` | `docs/devlog/2026-11-29-log.md` |
+| `docs/devlog/小伴日志-20261202.md` | `docs/devlog/2026-12-02-log.md` |
+| `docs/devlog/小伴日志-20261203.md` | `docs/devlog/2026-12-03-log.md` |
+| `docs/devlog/小伴日志-20261204.md` | `docs/devlog/2026-12-04-log.md` |
+| `docs/devlog/小伴日志-20261205.md` | `docs/devlog/2026-12-05-log.md` |
+| `docs/devlog/小伴日志-20261206.md` | `docs/devlog/2026-12-06-log.md` |
+| `docs/devlog/小伴日志-20261207.md` | `docs/devlog/2026-12-07-log.md` |
+| `docs/devlog/小伴日志-20261209.md` | `docs/devlog/2026-12-09-log.md` |
+| `docs/devlog/小伴日志-20261210.md` | `docs/devlog/2026-12-10-log.md` |
+| `docs/devlog/小伴日志-20261211.md` | `docs/devlog/2026-12-11-log.md` |
+| `docs/devlog/小伴日志-20261212.md` | `docs/devlog/2026-12-12-log.md` |
+| `docs/devlog/小伴日志-20261213.md` | `docs/devlog/2026-12-13-log.md` |
+| `docs/devlog/小伴本机开发环境-20261128.md` | `docs/devlog/2026-11-28-local-environment.md` |
+| `docs/devlog/小伴知识图谱-T01-工程审计-20261202.md` | `docs/devlog/2026-12-02-kg-t01-engineering-audit.md` |
+| `docs/devlog/小伴知识图谱-T02-数据契约-20261202.md` | `docs/devlog/2026-12-02-kg-t02-data-contract.md` |
+| `docs/devlog/小伴知识图谱-T03-T04-交接-20261202.md` | `docs/devlog/2026-12-02-kg-t03-t04-handoff.md` |
+| `docs/devlog/小伴知识图谱-T05-鉴权修复-20261202.md` | `docs/devlog/2026-12-02-kg-t05-auth-fix.md` |
+| `docs/devlog/小伴知识图谱-T10-T05-中断交接-20261202.md` | `docs/devlog/2026-12-02-kg-t10-t05-interrupted.md` |
+| `docs/devlog/小伴网页位置索引.md` | `docs/devlog/web-page-index.md` |
+| `docs/devlog/小伴英语复习交接.md` | `docs/devlog/english-review-handoff.md` |
+| `docs/devlog/小伴语音联调_20261126.md` | `docs/devlog/2026-11-26-voice-integration.md` |

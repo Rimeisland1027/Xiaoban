@@ -334,8 +334,8 @@
 | `整机安装说明.md` | 本文档（安装/烧录/配网/验收） |
 | `整机接线图_v3.png` | 单页接线图，组装时放旁边 |
 | `esp32s3_robot_v3/` | ESP 固件工程（.ino + 两个字库头文件） |
-| `legacy/bi_service_v3.py` | 云端后端（Paraformer + DeepSeek + 渲染） |
-| `deploy/banxue-bi-v3.service` | 云端 systemd 服务 |
+| `server/bi_service_v3.py` | 云端后端（Paraformer + DeepSeek + 渲染） |
+| `server/banxue-bi-v3.service` | 云端 systemd 服务 |
 
 ---
 

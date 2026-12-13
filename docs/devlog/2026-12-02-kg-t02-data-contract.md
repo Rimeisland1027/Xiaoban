@@ -45,4 +45,4 @@ $py = 'E:/xiaoban-dev/venvs/banxue/Scripts/python.exe'
 
 ## 变更与回滚
 
-新增 server/knowledge_store.py、server/schema/knowledge_schema_v1.sql、server/test_knowledge_store.py 和本报告。四个目标在写入前均不存在，原文件无需覆盖备份。撤回本阶段代码可移除这四个新增文件。隔离库回滚使用迁移前快照恢复到新路径，核验后在测试环境切换。若将来正式启用后已有新事件，恢复旧快照会丢失之后的写入，需先备份最新状态再制定恢复方案。T02 交付供契约确认，未进行正式迁移或 T03 接入。
+新增 server/knowledge_store.py、server/knowledge_schema_v1.sql、server/test_knowledge_store.py 和本报告。四个目标在写入前均不存在，原文件无需覆盖备份。撤回本阶段代码可移除这四个新增文件。隔离库回滚使用迁移前快照恢复到新路径，核验后在测试环境切换。若将来正式启用后已有新事件，恢复旧快照会丢失之后的写入，需先备份最新状态再制定恢复方案。T02 交付供契约确认，未进行正式迁移或 T03 接入。

@@ -29,7 +29,7 @@ from question_bank import (  # noqa: E402
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_OUT = ROOT / "handoff/2026-12-05-bilingual-v2-samples"
+DEFAULT_OUT = ROOT / "docs/devlog/2026-12-05-bilingual-v2-samples"
 CASES = [
     {
         "no": "01",
@@ -108,7 +108,7 @@ def main() -> None:
         "lead_silence_ms": int(LEAD_SILENCE * 1000),
         "reference": {
             "zh": "E:/CosyVoice3/CosyVoice3/xiaoban_ref_clean.wav",
-            "bilingual": "handoff/2026-12-05-bilingual-reference/mixed-reference.wav",
+            "bilingual": "docs/devlog/2026-12-05-bilingual-reference/mixed-reference.wav",
             "bilingual_sha256": "e0af36a5671d2dab4a5dd93e3a4529764678a99fafffe51f5b7d3507b04ff57e",
         },
         "cases": cases,

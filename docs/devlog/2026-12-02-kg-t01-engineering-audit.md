@@ -16,7 +16,7 @@ T01 完成。已从启动脚本、运行目录源码以及 SQLite 文件确认 8
 | 小智 8000/8003 | `scripts/start-xiaozhi.sh` 在 `E:/xiaoban-dev/src/xiaozhi-server` 用 xiaozhi venv 启动 `app.py`。运行入口为该目录 `core/handle/tutorFlow.py`（6da113a07cf4…7254b5a），与桌面及 E 盘两个项目中的业务/固件交接副本均不同。同步前须审查差异；不能从某个交接副本直接覆盖。 |
 | 家长与调试页 | 两个 HTML 在桌面和 E 盘均逐文件哈希相同，内联原生 JS/CSS，通过相对 URL 访问同源 API。此页面目录未发现包清单、构建步骤或外部 JS；页脚有外链。8088 对静态文件使用显式路由，因此新增图谱子页或本地 JS 资源时需要同步注册路由。 |
 
-历史启动方式为桌面 `启动小伴.cmd` 菜单 0 / 1 / 2 对应启动、停止、监控，或在 E 盘开发根用 Git Bash 的 `bash scripts/start-all.sh --monitor`。本次未启动这些常驻服务。
+历史启动方式为桌面 `start-xiaoban.cmd` 菜单 0 / 1 / 2 对应启动、停止、监控，或在 E 盘开发根用 Git Bash 的 `bash scripts/start-all.sh --monitor`。本次未启动这些常驻服务。
 
 ## SQLite 现状
 

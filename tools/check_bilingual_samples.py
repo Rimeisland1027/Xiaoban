@@ -29,7 +29,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--samples", type=Path,
                         default=Path(__file__).resolve().parents[1] /
-                        "handoff/2026-12-05-bilingual-v2-samples/samples.json")
+                        "docs/devlog/2026-12-05-bilingual-v2-samples/samples.json")
     parser.add_argument("--report", type=Path, default=None)
     args = parser.parse_args()
 

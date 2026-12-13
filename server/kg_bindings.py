@@ -16,7 +16,7 @@ shell history. A replacement proof is only accepted through ``--proof-file``
 (file or ``-`` for stdin) so it never appears in argv. The generated proof is
 printed once; write it into the device NVS as ``kg_proof`` (namespace ``xiaoban``).
 
-Keep the file out of the repository, ``handoff/`` and backups: it holds both the
+Keep the file out of the repository, ``docs/devlog/`` and backups: it holds both the
 long-lived 8096 token and the proof secret.
 """
 import argparse

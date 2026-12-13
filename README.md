@@ -90,6 +90,13 @@ Both are built on top of upstream projects and are not vendored here:
 - **Voice service**: deploy [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server), then apply `patches/` and copy `voice/*.py` into its `core/handle/` and `core/providers/` as described in [`docs/architecture/boundaries.md`](docs/architecture/boundaries.md).
 - **Firmware**: use [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) with ESP-IDF 5.4.1, copy `firmware/xiaozhi_tutor/` into `main/boards/`, and apply the board-level changes listed in the same document.
 
+## Local runtime
+
+On the operator machine the six services run from `E:/xiaoban-dev` (voice, OTA,
+gateway, grading, knowledge, TTS); `AGENTS.md` lists the sync commands. Textbook
+PDFs and official competition documents stay in `docs/textbooks/` and
+`docs/competition/` and are not tracked.
+
 ## Design notes
 
 - [`docs/architecture/boundaries.md`](docs/architecture/boundaries.md) — which layers come from upstream and which are ours.

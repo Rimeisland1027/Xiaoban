@@ -41,7 +41,7 @@
 
 - **现象**：伴学模式下生字认读断网重连，按 reset 之后，拔数据线、按 BOOT/reset、下滑关机都回不去，屏幕一直停在认读字卡。
 - **根因**：服务端 `display.json` 仍是 `rev=192, card=1`（中断的认读题没被清掉）；旧 `TutorFeed` 开机 `s_rev=-1`，4 秒后无条件重放这张卡，字卡挂在 `lv_layer_top` 上盖住待机界面，而且只有服务端改 `rev` 才会消失，与聊天状态完全无关。
-- **修复（固件）**：字卡改为跟随会话状态。`TutorFeed` 只在 connecting/listening/speaking 时上屏；回到待机 15 秒后收回；开机时残留字卡只记录 `rev`、不上屏。字卡另支持长按手动退回待机。源码为 [tutor_feed.cc](../firmware/xiaozhi_tutor/boards/tutor_feed.cc)、[xiaoban_display.cc](../firmware/xiaozhi_tutor/boards/xiaoban_display.cc) 和 [.h](../firmware/xiaozhi_tutor/boards/xiaoban_display.h)，构建工程 `C:\xz\xiaoban-voice-20261126`。
+- **修复（固件）**：字卡改为跟随会话状态。`TutorFeed` 只在 connecting/listening/speaking 时上屏；回到待机 15 秒后收回；开机时残留字卡只记录 `rev`、不上屏。字卡另支持长按手动退回待机。源码为 [tutor_feed.cc](../firmware/xiaozhi_tutor/boards/tutor_feed.cc)、[legacy/xiaoban_display.cc](../firmware/xiaozhi_tutor/boards/legacy/xiaoban_display.cc) 和 [.h](../firmware/xiaozhi_tutor/boards/xiaoban_display.h)，构建工程 `C:\xz\xiaoban-voice-20261126`。
 - **镜像**：[xiaoban-cardfix-20261126.bin](../firmware/xiaozhi_tutor/xiaoban-cardfix-20261126.bin)，3,844,048 字节，SHA-256 `7c1b5dcc77ad2abb02c14006927232e058d8cf3c38d7b26a14f6f0935bd04ed8`。只写 `ota_0`（0x310000），esptool 报 `Hash of data verified`，`FLASH_EXIT=0`。
 - **串口验证**：重启后依次出现 `STATE: idle`、`W: TutorFeed: stale card rev=192 ignored: device idle`，全程没有 `card shown`，设备停在待机界面。
 - **待办**：真机复测一次完整认读（唤醒→开始复习→字卡出现→答完进下一题），确认字卡仍随题目出现；服务端建议在会话断开或超时时 `set_display(False)`，从源头清掉残留字卡。

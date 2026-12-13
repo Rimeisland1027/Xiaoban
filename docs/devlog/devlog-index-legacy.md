@@ -25,7 +25,7 @@
 - 将实机主线迁移到小智 ESP-IDF 5.4.1，新增 `xiaoban-lcd` 板型，接入圆屏、触摸、音频及 BOOT 键。工程位于 `C:\xz\xiaozhi`，工作区的 `xiaozhi-src` 是上游参考快照，现见根目录 README 所列归档。
 - ESP-SR 采用 MultiNet 中文命令词路径，通过拼音音节注册“小伴”“小伴小伴”“你好小伴”，并保留 WakeNet 的“你好小智”。模型分区扩到 3 MB，容纳 fst、mn7_cn 和 wn9。
 - 首版把 MultiNet 的 TIMEOUT 当作命中，静音时约每 6 秒误唤醒。改为仅在 DETECTED 且有候选时触发，超时清理后继续监听。COM8 日志记录修复版 25 秒静音零命中，晚间交接记录已有唤醒、对话和表情显示。触摸一度无坐标，离线组件配置也曾阻塞重编。
-- 依据：`wake-word-rework.md`、`2026-11-22-handoff.md`、`docs/devlog/handoff-overview.md`、`docs/devlog/logs/serial-verification.md`、`firmware/xiaozhi_wake_xiaoban/` 和 `tools/srmodels_dump.py`。
+- 依据：`wake-word-rework.md`、`2026-11-22-handoff.md`、`docs/devlog/HANDOFF.md`、`docs/devlog/logs/serial-verification.md`、`firmware/xiaozhi_wake_xiaoban/` 和 `tools/srmodels_dump.py`。
 
 ## 2026-11-23 · 语文复习闭环
 

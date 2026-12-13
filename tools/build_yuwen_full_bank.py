@@ -17,7 +17,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_SOURCE = ROOT / "drafts/yuwen_g3s/question_bank.json"
+DEFAULT_SOURCE = ROOT / "knowledge_base/source/yuwen_g3s/question_bank.json"
 DEFAULT_OUTPUT = ROOT / "knowledge_base/yuwen_g3s_full.json"
 UNIT_NAMES = {
     1: "第一单元",

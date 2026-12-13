@@ -20,4 +20,4 @@ python -B -m unittest discover -s server -p test_tutor_handoff.py   # 应 9/9 OK
 
 - 补丁只影响“生成绝对字卡 URL”的前缀，不改判题、题库或线上默认行为。
 - 真机本次**未刷机**，设备镜像未改动，无需回滚镜像。
-- 完整交付记录：`docs/devlog/2026-11-28-local-environment.md`；当日日志：`docs/devlog/notion-snapshots-20261128/02-开发日志/2026-11-28.md`。
+- 完整交付记录：`docs/devlog/2026-11-28-local-environment.md`；当日日志：`docs/devlog/notion-snapshots-20261128/02-devlog/2026-11-28.md`。

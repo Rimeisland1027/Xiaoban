@@ -1,7 +1,7 @@
 # 六下个人知识星图接入 · 2026-12-07
 
 依据 Notion「01 · 当前状态与交接」中的待验项「六下个人知识星图」，以及本地
-`docs/design/knowledge-graph-guide.md`，把六年级下册题库的知识点
+`xiaoban_knowledge_graph_implementation_guide_v1.0.md`，把六年级下册题库的知识点
 映射写入知识星图目录，使正式/单题作答能生成个人节点。
 
 ## 做了什么

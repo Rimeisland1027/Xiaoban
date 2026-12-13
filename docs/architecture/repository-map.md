@@ -1,41 +1,73 @@
-# Repository map (operator working copy → this repository)
+# Repository map: local working copy ↔ GitHub mirror
 
-The operator machine keeps the active working copy (with runtime directories,
-firmware images, audio caches and student databases). This repository is the
-clean mirror. Use this table when syncing a change.
+Since 2026-12-13 the working copy on the operator machine uses the **same
+layout** as the private repository. The only differences are the untracked
+runtime directories, caches and third-party documents listed below.
 
-| Working copy | Repository | Notes |
-| --- | --- | --- |
-| `server/*.py`, `server/pinyin_map.json` | `server/` | grading, knowledge, gateway, tests |
-| `server/*.patch` | `patches/` | diffs against the upstream voice server |
-| `server/*.service`, `server/*.conf` | `deploy/` | systemd units and nginx snippets |
-| `server/*.sql` | `server/` | database schema versions (read by `knowledge_store.py` from its own directory) |
-| `server/bi_service*.py`, `server/setup_*.sh`, `server/asr_setup.sh`, `server/fetch_model_hf.sh` | `legacy/` | superseded prototypes and installers |
-| `server/tutorFlow.py` (old, 2026-11-26) | `legacy/tutorFlow-20261126.py` | superseded by `voice/tutorFlow.py` |
-| `server/plugins/tutor.py` | `legacy/tutor-plugin.py` | duplicate of the voice-side module |
-| `knowledge_base/*.json`, figures | `knowledge_base/` | question banks and figure assets |
-| `knowledge_base/build_unit1*.py`, `import_to_tutor.py` | `knowledge_base/` | legacy bank builders; kept next to the banks because they resolve paths relative to themselves |
-| `drafts/yuwen_g3s/question_bank.json`, `voice_copy_overrides.json` | `knowledge_base/source/yuwen_g3s/` | source data used by the full-bank audit test |
-| `web/xiaoban/` | `web/xiaoban/` | parent and debug pages |
-| `tools/` | `tools/` | offline tooling |
-| `tutor/*.py` | `legacy/tutor-engine/` | prototype review engine |
-| `firmware/xiaozhi_tutor/boards/`, `main/` | same paths | board-level sources |
-| `firmware/xiaozhi_tutor/server/*.py` | `voice/` | tutor modules copied into the upstream voice server |
-| `firmware/xiaozhi_wake_xiaoban/` | `firmware/wake_word/` | wake-word sources |
-| `docs/*.md` | `docs/design/`, `docs/knowledge/`, `docs/questions/`, `docs/hardware/` | renamed to English paths |
-| `handoff/小伴日志-YYYYMMDD.md` | `docs/devlog/YYYY-MM-DD-log.md` | daily log |
-| `handoff/<topic>/README.md`, `RESULT.md` | `docs/devlog/<topic>/` | per-topic hand-off |
-| `handoff/notion-挑战杯-20261128/` | `docs/devlog/notion-snapshots-20261128/` | Notion snapshots |
-| `UI设计规程.md` | `docs/design/ui-guidelines.md` | UI guidelines |
-| `xiaoban_knowledge_graph_implementation_guide_v1.0.md` | `docs/design/knowledge-graph-guide.md` | knowledge graph guide |
+## Tracked paths (identical in both)
 
-## Rules
+```
+AGENTS.md  README.md  README.zh-CN.md  CHANGELOG.md  CONTRIBUTING.md  NOTICE
+LICENSE  .gitignore  .gitattributes  requirements.txt  requirements-tools.txt
+server/     grading, knowledge, gateway, tests, schema SQL, fsrs_vendor
+voice/      tutor modules copied into the upstream voice server
+patches/    diffs against the upstream voice server and firmware
+deploy/     systemd units, nginx snippets, CI definition
+legacy/     superseded prototypes and old entry points
+firmware/   xiaozhi_tutor/boards, xiaozhi_tutor/main, wake_word
+web/xiaoban/
+knowledge_base/   question banks, figures, source/yuwen_g3s, legacy builders
+tools/
+docs/       README, architecture/, design/, knowledge/, questions/, hardware/, devlog/
+```
 
-- Never copy `work/`, `tmp/`, `build/`, `logs/`, `data/`, Chrome profiles,
-  `node_modules/`, `*.bin`, `*.db`, `*.pdf`, `*.wav`.
-- `docs/devlog/` keeps the original Chinese text; only paths are translated.
-- Repository documents (`README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`,
-  `NOTICE`, `docs/README.md`, `docs/architecture/*`) are maintained in English.
-- After a sync, run `python -B -m unittest discover -s server -v` from the
-  repository root with the environment variables from
-  `.github/workflows/tests.yml`.
+## Local only (never committed)
+
+| Path | Why |
+| --- | --- |
+| `work/`, `tmp/`, `build/`, `data/`, `workspace/` | scratch, build output, runtime data |
+| `.claude/`, `.infinite-canvas/` | tool state |
+| `docs/textbooks/`, `docs/competition/` | third-party textbooks and official competition documents |
+| `voice/invite_audio/`, `voice/reading_hints/`, `voice/poem_audio/` | generated audio caches (tests skip when absent) |
+| `*.bin`, `*.db`, `*.wav`, `*.pdf`, images in devlog evidence | binaries and evidence |
+
+## Runtime copies (outside the repo)
+
+The live services run from `E:/xiaoban-dev` and are updated by copying the
+tracked sources:
+
+| Source | Runtime destination |
+| --- | --- |
+| `server/xiaoban_service.py` and the other `server/*.py` | `E:/xiaoban-dev/workspace/server/` |
+| `voice/*.py` | `E:/xiaoban-dev/src/xiaozhi-server/core/handle/` and `core/providers/` (see `docs/architecture/boundaries.md`) |
+| `patches/*.patch` | applied to the upstream voice server |
+| `firmware/xiaozhi_tutor/boards/` | `E:/xiaoban-dev/firmware/xiaozhi/main/boards/xiaoban-lcd/` |
+| `firmware/xiaozhi_tutor/main/` | `E:/xiaoban-dev/firmware/xiaozhi/main/` |
+| `firmware/wake_word/` | wake-word sources for the board build |
+| `web/xiaoban/` | `E:/xiaoban-dev/workspace/web/xiaoban/` |
+
+## Syncing the repository
+
+1. Edit the local working copy.
+2. Run the regression suite (see `README.md`).
+3. Export the tracked tree into a clone of the repository and commit:
+
+   ```bash
+   python tools/export_repo.py --dest ../Xiaoban-repo
+   cd ../Xiaoban-repo && git add -A && git commit -m "..." && git push
+   ```
+
+   `tools/export_repo.py` copies the tracked directories, rewrites nothing and
+   leaves the excluded paths out; the repository and the working copy stay
+   byte-identical for tracked files.
+
+## Hand-off convention (agents)
+
+- One folder per topic: `docs/devlog/<YYYY-MM-DD>-<topic>/README.md`, plus
+  `RESULT.md` when the work is finished; keep `before/` backups locally.
+- Daily record: `docs/devlog/<YYYY-MM-DD>-log.md`, linked from
+  `docs/devlog/INDEX.md`.
+- Evidence binaries stay on the operator machine; the Markdown references them
+  by their local paths.
+- Old paths from before 2026-12-13 (`handoff/`, Chinese file names) are mapped
+  in `docs/devlog/MOVED-PATHS.md`.

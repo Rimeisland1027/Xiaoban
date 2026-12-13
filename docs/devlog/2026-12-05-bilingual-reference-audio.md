@@ -2,7 +2,7 @@
 
 ## 依据
 
-- Notion「05 · 语音生成规范」v2.0-draft（https://app.notion.com/p/42b2eafc9ddc811ab278dfbb3f830a54），本地镜像 docs/design/voice-spec-v2.md。
+- Notion「05 · 语音生成规范」v2.0-draft（https://app.notion.com/p/42b2eafc9ddc811ab278dfbb3f830a54），本地镜像 docs/语音生成规范-v2.md。
 - 用户要求：先把所有预存语音资源打包备份到 E:/xiaoban-dev/backup 后删除，再按新规范重新生成；三条对照试听通过后才重建正式缓存。
 
 ## 开工前核对（本地 / 线上分开）
@@ -40,7 +40,7 @@
    - 增加版本白名单、版本与合成文本一致性、speaker 与版本一致性校验。
 6. 新增 tools/build_bilingual_samples.py、tools/check_bilingual_samples.py（三条对照试听生成与 ASR 检查）。
 7. tools/build_english_audio.py 标记废弃，直接拒绝运行，避免旧 instruct 路径再产出音频。
-8. docs/design/voice-spec-v2.md 状态、第 10 节当前状态、变更记录已更新。
+8. docs/语音生成规范-v2.md 状态、第 10 节当前状态、变更记录已更新。
 
 ## 三条对照试听（试听通过后已获用户确认）
 
@@ -49,7 +49,7 @@
 - 02 watermelon / sandwiches：02-zh.wav 7.36 s / 02-bilingual.wav 7.76 s
 - 03 information：03-zh.wav 10.12 s / 03-bilingual.wav 9.20 s
 - 全部 24 kHz 单声道 16 bit，开头 120 ms 全零；ASR 6 条 overlap 全 1.0，needs_listen 0，无漏读、无重复、无串语种。
-- 试听页 docs/devlog/2026-12-05-bilingual-v2-samples/review.html；说明见 试听说明.md。
+- 试听页 docs/devlog/2026-12-05-bilingual-v2-samples/review.html；说明见 listening-notes.md。
 - 用户已在 2026-12-05 01:2x 确认试听通过，授权重建正式缓存。
 
 ## 正式缓存重建
@@ -87,7 +87,7 @@
 ## 回滚
 
 - 回到重建前：见 E:/xiaoban-dev/backup/20261205-voice-resources-before-v2/ROLLBACK.md。
-- 本次发布索引：docs/devlog/2026-12-05-bilingual-v2-samples/发布与回退索引.md 与 release-index-v2.json（含 manifest、服务、参考音 SHA-256）。
+- 本次发布索引：docs/devlog/2026-12-05-bilingual-v2-samples/release-rollback-index.md 与 release-index-v2.json（含 manifest、服务、参考音 SHA-256）。
 
 ## 遗留
 

@@ -12,7 +12,7 @@
    固件与线上服务的真实版本、待验证项、回滚位置。
 3. **02 · 开发日志**最新一篇：https://app.notion.com/p/4242eafc9ddc81cfb21ef236a24d2640
 
-本地对照：`docs/devlog/小伴日志-YYYY-MM-DD.md`、`docs/devlog/小伴语音联调_*.md`。
+本地对照：`docs/devlog/YYYY-MM-DD-log.md`，同主题交接在 `docs/devlog/<日期>-<主题>/README.md`。目录规范见 `docs/architecture/repository-map.md`。
 知识库首页：https://app.notion.com/p/4222eafc9ddc8161a338d5cfc0e151ff
 
 ## 2. 硬规则
@@ -23,6 +23,7 @@
 - 改完当天在 Notion「02 · 开发日志」补当天页，并在 `docs/devlog/` 留一份。
 - 服务端改动要同步：`server/xiaoban_service.py` → `/opt/banxue/`；`voice/tutorFlow.py` → 小智服务 `core/handle/`。
 - 固件改动先改工作区 `firmware/xiaozhi_tutor/boards/`，再同步到构建工程 `E:\xiaoban-dev\firmware\xiaozhi`。
+- 本地与 GitHub 私有库同构：改完跑回归，再 `python tools/export_repo.py --dest <仓库克隆>`，在克隆里提交推送。排除项见 `docs/architecture/repository-map.md`。
 
 ## 3. 常用命令
 
@@ -35,8 +36,8 @@ systemctl restart banxue-xiaoban
 bash /root/restart_xiaozhi.sh
 
 # 固件只刷应用槽 + 抓串口
-idf.py -p COM9 app-flash
-idf.py -p COM9 monitor
+idf.py -p COM8 app-flash
+idf.py -p COM8 monitor
 ```
 
 部署与回滚细节见 Notion「03 · 操作手册」：https://app.notion.com/p/4242eafc9ddc815680ecff36a1f7e9f0

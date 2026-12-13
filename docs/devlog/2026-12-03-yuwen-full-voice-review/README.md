@@ -10,10 +10,10 @@
 
 ## 当前题库
 
-- 结构化题库：`drafts/yuwen_g3s/question_bank.json`
-- 口语改写覆盖：`drafts/yuwen_g3s/voice_copy_overrides.json`
+- 结构化题库：`knowledge_base/source/yuwen_g3s/question_bank.json`
+- 口语改写覆盖：`knowledge_base/source/yuwen_g3s/voice_copy_overrides.json`
 - 运行题库：`knowledge_base/yuwen_g3s_full.json`
-- 完整文案清单：`文案清单01.tsv`
+- 完整文案清单：`copy-list-01.tsv`
 - 分单元审阅记录：`work/yuwen-voice-review/units_1_3.json`、`units_4_6.json`、`units_7_8.json`
 
 ## 服务端
@@ -42,6 +42,6 @@
 
 - 修改前题库和草稿：本目录下 `question_bank.json`、`core.tsv`、`supplement.tsv`、`build.py`。
 - 修改前运行题库：本目录下 `yuwen_g3s_full.json`。
-- 修改前文案清单：本目录下 `文案清单01.tsv`。
+- 修改前文案清单：本目录下 `copy-list-01.tsv`。
 - 删除的旧语音保存在本目录 `audio-before/`，清单见 `removed_audio.json`。
-- 回滚时恢复上述文件，并重新生成 `drafts/yuwen_g3s/question_bank.json` 与 `knowledge_base/yuwen_g3s_full.json`。
+- 回滚时恢复上述文件，并重新生成 `knowledge_base/source/yuwen_g3s/question_bank.json` 与 `knowledge_base/yuwen_g3s_full.json`。

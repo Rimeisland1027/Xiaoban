@@ -49,7 +49,7 @@ Notion 最后编辑时间（UTC） `2026-11-26T14:24:12.771Z`
 | 模型 | SenseVoiceSmall / sherpa-sense-voice / paraformer-zh / tts-zh / silero-vad，总约 1.6 GB |
 | 工作区补丁 | `XIAOBAN_PUBLIC_BASE_URL`（`docs/devlog/2026-11-28-local-migration/`，原文件 `5664db1e…`） |
 | 本机证据 | `E:\xiaoban-dev\logs\evidence\`（健康、225 题、鉴权、字卡、9 项回归、8090/8095、E2E、final-status） |
-| 交付记录 | `docs/devlog/2026-11-28-local-environment.md`；日志 `02-开发日志/2026-11-28.md` |
+| 交付记录 | `docs/devlog/2026-11-28-local-environment.md`；日志 `02-devlog/2026-11-28.md` |
 | 真机基线 | `docs/devlog/2026-11-28-local-migration/device-serial-reset.log`（刷前 App 1.4.5）；读回 `ota_0-20261128-readback.bin`（sha256 `b3f6d320…`）、otadata/分区表 |
 | 开发固件 | `firmware/xiaozhi_tutor/xiaoban-localdev-20261128.bin`（3,845,792 B，sha256 `6116ece6…`），只刷 `0x310000` |
 
