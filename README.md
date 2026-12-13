@@ -75,8 +75,10 @@ python -B -m unittest discover -s server -v
 ```
 
 Two tests that read generated audio caches (`invite_audio/`, `reading_hints/`)
-skip when those caches are absent; the caches are not committed. The same
-environment variables are used by the CI workflow in `.github/workflows/`.
+skip when those caches are absent; the caches are not committed. The CI
+definition lives in [`deploy/ci-tests.yml`](deploy/ci-tests.yml); copy it to
+`.github/workflows/tests.yml` when pushing with a token that has the `workflow`
+scope. The same environment variables are used by that workflow.
 
 Tools that replay real Silero VAD or SenseVoice audio need the extra packages in `requirements-tools.txt`.
 

@@ -22,7 +22,11 @@ consistent and keep the daily working copy and the repo in sync.
   python -B -m unittest discover -s server -v
   ```
 
-- New tests go next to the existing ones in `server/test_*.py`.
+- New tests go next to the existing ones in `server/test_*.py`. Resolve voice
+  modules through `server/test_paths.py` so the same test works in the working
+  copy (`firmware/xiaozhi_tutor/server/`) and in this repository (`voice/`).
+- The CI definition is `deploy/ci-tests.yml`; install it as
+  `.github/workflows/tests.yml` when the pushing token has the `workflow` scope.
 - The voice modules in `voice/` are copied into the upstream voice server.
   Record the corresponding change as a patch in `patches/` so it can be
   re-applied after an upstream update.
