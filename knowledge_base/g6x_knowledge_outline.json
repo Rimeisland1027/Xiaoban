@@ -1,0 +1,2018 @@
+{
+ "schema_version": 1,
+ "book": "六年级下册",
+ "subjects": [
+  {
+   "id": "chinese",
+   "title": "语文",
+   "units": [
+    {
+     "id": "chinese.u1",
+     "title": "第一单元",
+     "theme": "民风民俗",
+     "groups": [
+      {
+       "id": "chinese.l01",
+       "title": "北京的春节",
+       "note": "第 1 课",
+       "points": [
+        "yw6x.k001",
+        "yw6x.k002",
+        "yw6x.k003",
+        "yw6x.k004",
+        "yw6x.k005",
+        "yw6x.k006"
+       ]
+      },
+      {
+       "id": "chinese.l02",
+       "title": "腊八粥",
+       "note": "第 2 课",
+       "points": [
+        "yw6x.k007",
+        "yw6x.k008",
+        "yw6x.k009"
+       ]
+      },
+      {
+       "id": "chinese.l03",
+       "title": "古诗三首（寒食、迢迢牵牛星、十五夜望月）",
+       "note": "第 3 课",
+       "points": [
+        "yw6x.k011",
+        "yw6x.k012",
+        "yw6x.k013",
+        "yw6x.k014.1",
+        "yw6x.k014.2",
+        "yw6x.k014.3",
+        "yw6x.k015"
+       ]
+      },
+      {
+       "id": "chinese.l04",
+       "title": "藏戏",
+       "note": "第 4 课",
+       "points": [
+        "yw6x.k016",
+        "yw6x.k017",
+        "yw6x.k018"
+       ]
+      },
+      {
+       "id": "chinese.u1kj",
+       "title": "口语交际：即兴发言",
+       "note": "",
+       "points": [
+        "yw6x.k019"
+       ]
+      },
+      {
+       "id": "chinese.u1yd",
+       "title": "语文园地一",
+       "note": "",
+       "points": [
+        "yw6x.k021",
+        "yw6x.k022",
+        "yw6x.k024",
+        "yw6x.k025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chinese.u2",
+     "title": "第二单元",
+     "theme": "外国文学名著",
+     "groups": [
+      {
+       "id": "chinese.l05",
+       "title": "鲁滨逊漂流记（节选）",
+       "note": "第 5 课",
+       "points": [
+        "yw6x.k026",
+        "yw6x.k027",
+        "yw6x.k028",
+        "yw6x.k029",
+        "yw6x.k030"
+       ]
+      },
+      {
+       "id": "chinese.l06",
+       "title": "骑鹅旅行记（节选）",
+       "note": "第 6 课",
+       "points": [
+        "yw6x.k031",
+        "yw6x.k032"
+       ]
+      },
+      {
+       "id": "chinese.l07",
+       "title": "汤姆·索亚历险记（节选）",
+       "note": "第 7 课",
+       "points": [
+        "yw6x.k033",
+        "yw6x.k034"
+       ]
+      },
+      {
+       "id": "chinese.u2kj",
+       "title": "口语交际：同读一本书",
+       "note": "",
+       "points": [
+        "yw6x.k035"
+       ]
+      },
+      {
+       "id": "chinese.u2xz",
+       "title": "习作：写作品梗概",
+       "note": "",
+       "points": [
+        "yw6x.k036"
+       ]
+      },
+      {
+       "id": "chinese.u2yd",
+       "title": "语文园地二",
+       "note": "",
+       "points": [
+        "yw6x.k038",
+        "yw6x.k039",
+        "yw6x.k040"
+       ]
+      },
+      {
+       "id": "chinese.u2kl",
+       "title": "快乐读书吧：漫步世界名著花园",
+       "note": "",
+       "points": [
+        "yw6x.k041"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chinese.u3",
+     "title": "第三单元",
+     "theme": "表达真情实感",
+     "groups": [
+      {
+       "id": "chinese.l08",
+       "title": "匆匆",
+       "note": "第 8 课",
+       "points": [
+        "yw6x.k042",
+        "yw6x.k043",
+        "yw6x.k044"
+       ]
+      },
+      {
+       "id": "chinese.l09",
+       "title": "那个星期天",
+       "note": "第 9 课",
+       "points": [
+        "yw6x.k047",
+        "yw6x.k048",
+        "yw6x.k049"
+       ]
+      },
+      {
+       "id": "chinese.u3jl",
+       "title": "交流平台·初试身手",
+       "note": "",
+       "points": [
+        "yw6x.k050",
+        "yw6x.k051"
+       ]
+      },
+      {
+       "id": "chinese.u3lw",
+       "title": "习作例文（别了，语文课；阳光的两种用法）",
+       "note": "",
+       "points": [
+        "yw6x.k052"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chinese.u4",
+     "title": "第四单元",
+     "theme": "理想和信念",
+     "groups": [
+      {
+       "id": "chinese.l10",
+       "title": "古诗三首（马诗、石灰吟、竹石）",
+       "note": "第 10 课",
+       "points": [
+        "yw6x.k054",
+        "yw6x.k055",
+        "yw6x.k056",
+        "yw6x.k057.1",
+        "yw6x.k057.2",
+        "yw6x.k057.3"
+       ]
+      },
+      {
+       "id": "chinese.l11",
+       "title": "十六年前的回忆",
+       "note": "第 11 课",
+       "points": [
+        "yw6x.k059",
+        "yw6x.k060",
+        "yw6x.k061",
+        "yw6x.k062"
+       ]
+      },
+      {
+       "id": "chinese.l12",
+       "title": "为人民服务",
+       "note": "第 12 课",
+       "points": [
+        "yw6x.k063",
+        "yw6x.k064",
+        "yw6x.k065",
+        "yw6x.k066"
+       ]
+      },
+      {
+       "id": "chinese.l13",
+       "title": "董存瑞舍身炸暗堡",
+       "note": "第 13 课",
+       "points": [
+        "yw6x.k068",
+        "yw6x.k069"
+       ]
+      },
+      {
+       "id": "chinese.u4zh",
+       "title": "综合性学习：奋斗的历程",
+       "note": "",
+       "points": [
+        "yw6x.k070",
+        "yw6x.k071"
+       ]
+      },
+      {
+       "id": "chinese.u4yd",
+       "title": "语文园地四",
+       "note": "",
+       "points": [
+        "yw6x.k073",
+        "yw6x.k074",
+        "yw6x.k075",
+        "yw6x.k076"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chinese.u5",
+     "title": "第五单元",
+     "theme": "科学精神",
+     "groups": [
+      {
+       "id": "chinese.l14",
+       "title": "文言文二则（学弈、两小儿辩日）",
+       "note": "第 14 课",
+       "points": [
+        "yw6x.k077",
+        "yw6x.k078",
+        "yw6x.k079",
+        "yw6x.k080"
+       ]
+      },
+      {
+       "id": "chinese.l15",
+       "title": "真理诞生于一百个问号之后",
+       "note": "第 15 课",
+       "points": [
+        "yw6x.k082",
+        "yw6x.k083",
+        "yw6x.k084",
+        "yw6x.k085"
+       ]
+      },
+      {
+       "id": "chinese.l16",
+       "title": "表里的生物",
+       "note": "第 16 课",
+       "points": [
+        "yw6x.k087",
+        "yw6x.k088",
+        "yw6x.k089"
+       ]
+      },
+      {
+       "id": "chinese.l17",
+       "title": "他们那时候多有趣啊",
+       "note": "第 17 课",
+       "points": [
+        "yw6x.k090",
+        "yw6x.k091"
+       ]
+      },
+      {
+       "id": "chinese.u5kj",
+       "title": "口语交际：辩论",
+       "note": "",
+       "points": [
+        "yw6x.k092"
+       ]
+      },
+      {
+       "id": "chinese.u5yd",
+       "title": "语文园地五",
+       "note": "",
+       "points": [
+        "yw6x.k094",
+        "yw6x.k095",
+        "yw6x.k096",
+        "yw6x.k098"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chinese.u6",
+     "title": "第六单元",
+     "theme": "难忘小学生活",
+     "groups": [
+      {
+       "id": "chinese.u6zh",
+       "title": "综合性学习：难忘小学生活（回忆往事、依依惜别）",
+       "note": "",
+       "points": [
+        "yw6x.k099",
+        "yw6x.k100",
+        "yw6x.k101",
+        "yw6x.k102"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chinese.u7",
+     "title": "古诗词诵读",
+     "theme": "书末诵读",
+     "groups": [
+      {
+       "id": "chinese.gs.1",
+       "title": "读准字音",
+       "note": "",
+       "points": [
+        "yw6x.k104",
+        "yw6x.k105"
+       ]
+      },
+      {
+       "id": "chinese.gs.2",
+       "title": "诗意与情感",
+       "note": "",
+       "points": [
+        "yw6x.k106",
+        "yw6x.k107"
+       ]
+      },
+      {
+       "id": "chinese.gs.3",
+       "title": "背诵 · 前五首",
+       "note": "",
+       "points": [
+        "yw6x.k108.1",
+        "yw6x.k108.2",
+        "yw6x.k108.3",
+        "yw6x.k108.4",
+        "yw6x.k108.5"
+       ]
+      },
+      {
+       "id": "chinese.gs.4",
+       "title": "背诵 · 后五首",
+       "note": "",
+       "points": [
+        "yw6x.k109.1",
+        "yw6x.k109.2",
+        "yw6x.k109.3",
+        "yw6x.k109.4",
+        "yw6x.k109.5"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "title": "数学",
+   "units": [
+    {
+     "id": "math.u1",
+     "title": "负数",
+     "theme": "",
+     "groups": [
+      {
+       "id": "math.u1.1",
+       "title": "认识负数",
+       "note": "",
+       "points": [
+        "ma6x.k001",
+        "ma6x.k002"
+       ]
+      },
+      {
+       "id": "math.u1.2",
+       "title": "负数的应用",
+       "note": "",
+       "points": [
+        "ma6x.k003",
+        "ma6x.k004",
+        "ma6x.k005"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "math.u2",
+     "title": "百分数（二）",
+     "theme": "",
+     "groups": [
+      {
+       "id": "math.u2.1",
+       "title": "折扣",
+       "note": "",
+       "points": [
+        "ma6x.k006",
+        "ma6x.k007",
+        "ma6x.k008",
+        "ma6x.k013"
+       ]
+      },
+      {
+       "id": "math.u2.2",
+       "title": "成数",
+       "note": "",
+       "points": [
+        "ma6x.k009",
+        "ma6x.k010"
+       ]
+      },
+      {
+       "id": "math.u2.3",
+       "title": "税率和利率",
+       "note": "",
+       "points": [
+        "ma6x.k011",
+        "ma6x.k012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "math.u3",
+     "title": "圆柱与圆锥",
+     "theme": "",
+     "groups": [
+      {
+       "id": "math.u3.1",
+       "title": "圆柱的认识",
+       "note": "",
+       "points": [
+        "ma6x.k014",
+        "ma6x.k015",
+        "ma6x.k016"
+       ]
+      },
+      {
+       "id": "math.u3.2",
+       "title": "圆柱的表面积",
+       "note": "",
+       "points": [
+        "ma6x.k017",
+        "ma6x.k018",
+        "ma6x.k019"
+       ]
+      },
+      {
+       "id": "math.u3.3",
+       "title": "圆柱的体积",
+       "note": "",
+       "points": [
+        "ma6x.k020",
+        "ma6x.k021",
+        "ma6x.k022",
+        "ma6x.k023",
+        "ma6x.k024"
+       ]
+      },
+      {
+       "id": "math.u3.4",
+       "title": "圆锥",
+       "note": "",
+       "points": [
+        "ma6x.k025",
+        "ma6x.k026",
+        "ma6x.k027",
+        "ma6x.k028"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "math.u4",
+     "title": "比例",
+     "theme": "",
+     "groups": [
+      {
+       "id": "math.u4.1",
+       "title": "比例的意义和基本性质",
+       "note": "",
+       "points": [
+        "ma6x.k029",
+        "ma6x.k030",
+        "ma6x.k031",
+        "ma6x.k032"
+       ]
+      },
+      {
+       "id": "math.u4.2",
+       "title": "正比例和反比例",
+       "note": "",
+       "points": [
+        "ma6x.k033",
+        "ma6x.k043.o",
+        "ma6x.k035",
+        "ma6x.k034",
+        "ma6x.k041",
+        "ma6x.k042"
+       ]
+      },
+      {
+       "id": "math.u4.3",
+       "title": "比例尺和图形放缩",
+       "note": "",
+       "points": [
+        "ma6x.k036",
+        "ma6x.k037",
+        "ma6x.k038",
+        "ma6x.k039",
+        "ma6x.k040.o"
+       ]
+      },
+      {
+       "id": "math.u4.4",
+       "title": "自行车里的数学",
+       "note": "",
+       "points": [
+        "ma6x.k044"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "math.u5",
+     "title": "鸽巢问题",
+     "theme": "数学广角",
+     "groups": [
+      {
+       "id": "math.u5.1",
+       "title": "鸽巢问题",
+       "note": "",
+       "points": [
+        "ma6x.k045",
+        "ma6x.k046"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "math.u6",
+     "title": "整理和复习",
+     "theme": "",
+     "groups": [
+      {
+       "id": "math.u6.1",
+       "title": "数的认识",
+       "note": "",
+       "points": [
+        "ma6x.k047",
+        "ma6x.k048",
+        "ma6x.k049"
+       ]
+      },
+      {
+       "id": "math.u6.2",
+       "title": "数的运算",
+       "note": "",
+       "points": [
+        "ma6x.k068.o",
+        "ma6x.k050",
+        "ma6x.k051",
+        "ma6x.k052"
+       ]
+      },
+      {
+       "id": "math.u6.3",
+       "title": "式与方程、比",
+       "note": "",
+       "points": [
+        "ma6x.k053",
+        "ma6x.k054",
+        "ma6x.k055"
+       ]
+      },
+      {
+       "id": "math.u6.4",
+       "title": "图形与几何",
+       "note": "",
+       "points": [
+        "ma6x.k056",
+        "ma6x.k057",
+        "ma6x.k058",
+        "ma6x.k059",
+        "ma6x.k060",
+        "ma6x.k061.o",
+        "ma6x.k062"
+       ]
+      },
+      {
+       "id": "math.u6.5",
+       "title": "统计与概率",
+       "note": "",
+       "points": [
+        "ma6x.k063",
+        "ma6x.k064",
+        "ma6x.k065"
+       ]
+      },
+      {
+       "id": "math.u6.6",
+       "title": "数学思考",
+       "note": "",
+       "points": [
+        "ma6x.k066",
+        "ma6x.k070",
+        "ma6x.k067"
+       ]
+      },
+      {
+       "id": "math.u6.7",
+       "title": "有趣的平衡",
+       "note": "",
+       "points": [
+        "ma6x.k069"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "title": "英语",
+   "units": [
+    {
+     "id": "english.u1",
+     "title": "Unit 1",
+     "theme": "How tall are you?",
+     "groups": [
+      {
+       "id": "english.u1.1",
+       "title": "A 身高与比较",
+       "note": "",
+       "points": [
+        "en6x.u1.03",
+        "en6x.u1.01",
+        "en6x.u1.02"
+       ]
+      },
+      {
+       "id": "english.u1.2",
+       "title": "B 体重与尺码",
+       "note": "",
+       "points": [
+        "en6x.u1.06",
+        "en6x.u1.04",
+        "en6x.u1.05"
+       ]
+      },
+      {
+       "id": "english.u1.3",
+       "title": "读写",
+       "note": "",
+       "points": [
+        "en6x.u1.07",
+        "en6x.u1.08"
+       ]
+      },
+      {
+       "id": "english.u1.4",
+       "title": "语法与故事",
+       "note": "",
+       "points": [
+        "en6x.u1.09",
+        "en6x.u1.10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "english.u2",
+     "title": "Unit 2",
+     "theme": "Last weekend",
+     "groups": [
+      {
+       "id": "english.u2.1",
+       "title": "A 周末过得怎样",
+       "note": "",
+       "points": [
+        "en6x.u2.04",
+        "en6x.u2.01",
+        "en6x.u2.02"
+       ]
+      },
+      {
+       "id": "english.u2.2",
+       "title": "B 做过的事",
+       "note": "",
+       "points": [
+        "en6x.u2.05",
+        "en6x.u2.06",
+        "en6x.u2.03"
+       ]
+      },
+      {
+       "id": "english.u2.3",
+       "title": "读写",
+       "note": "",
+       "points": [
+        "en6x.u2.07",
+        "en6x.u2.08"
+       ]
+      },
+      {
+       "id": "english.u2.4",
+       "title": "语法与故事",
+       "note": "",
+       "points": [
+        "en6x.u2.09",
+        "en6x.u2.10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "english.u3",
+     "title": "Unit 3",
+     "theme": "Where did you go?",
+     "groups": [
+      {
+       "id": "english.u3.1",
+       "title": "A 发生了什么",
+       "note": "",
+       "points": [
+        "en6x.u3.04",
+        "en6x.u3.01",
+        "en6x.u3.02"
+       ]
+      },
+      {
+       "id": "english.u3.2",
+       "title": "B 假期出行",
+       "note": "",
+       "points": [
+        "en6x.u3.05",
+        "en6x.u3.03"
+       ]
+      },
+      {
+       "id": "english.u3.3",
+       "title": "读写",
+       "note": "",
+       "points": [
+        "en6x.u3.06",
+        "en6x.u3.07"
+       ]
+      },
+      {
+       "id": "english.u3.4",
+       "title": "语法与故事",
+       "note": "",
+       "points": [
+        "en6x.u3.08",
+        "en6x.u3.09"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "english.u4",
+     "title": "Unit 4",
+     "theme": "Then and now",
+     "groups": [
+      {
+       "id": "english.u4.1",
+       "title": "A 学校的变化",
+       "note": "",
+       "points": [
+        "en6x.u4.03",
+        "en6x.u4.01"
+       ]
+      },
+      {
+       "id": "english.u4.2",
+       "title": "B 我的变化",
+       "note": "",
+       "points": [
+        "en6x.u4.04",
+        "en6x.u4.02"
+       ]
+      },
+      {
+       "id": "english.u4.3",
+       "title": "读写",
+       "note": "",
+       "points": [
+        "en6x.u4.05",
+        "en6x.u4.06"
+       ]
+      },
+      {
+       "id": "english.u4.4",
+       "title": "语法与故事",
+       "note": "",
+       "points": [
+        "en6x.u4.07",
+        "en6x.u4.08"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "english.u5",
+     "title": "Recycle",
+     "theme": "Mike's happy days",
+     "groups": [
+      {
+       "id": "english.u5.1",
+       "title": "语法回顾",
+       "note": "",
+       "points": [
+        "en6x.rc.01",
+        "en6x.rc.03",
+        "en6x.rc.04",
+        "en6x.rc.06",
+        "en6x.rc.06s"
+       ]
+      },
+      {
+       "id": "english.u5.2",
+       "title": "表达与讲述",
+       "note": "",
+       "points": [
+        "en6x.rc.02",
+        "en6x.rc.05s",
+        "en6x.rc.09",
+        "en6x.rc.10"
+       ]
+      },
+      {
+       "id": "english.u5.3",
+       "title": "阅读",
+       "note": "",
+       "points": [
+        "en6x.rc.05",
+        "en6x.rc.07",
+        "en6x.rc.08",
+        "en6x.rc.12"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "titles": {
+  "yw6x.k001": "第1课生字认读（眨、宵、贩、恰）",
+  "yw6x.k002": "按时间顺序梳理老北京过春节的重点日子",
+  "yw6x.k003": "分清内容主次，说出详写部分及理由",
+  "yw6x.k004": "体会老舍“京味儿”语言，理解词语意思",
+  "yw6x.k005": "对比阅读：闽南除夕与老北京春节习俗的不同",
+  "yw6x.k006": "口头介绍自家过春节的一项活动",
+  "yw6x.k007": "第2课生字认读（咽、匙、稠、褐）",
+  "yw6x.k008": "分出等粥、喝粥两部分并说出详写等粥的好处",
+  "yw6x.k009": "从细腻描写体会八儿的馋和急",
+  "yw6x.k011": "第3课古诗难字认读（迢、擢、杼、脉）",
+  "yw6x.k012": "借注释说出古诗句意思",
+  "yw6x.k013": "体会三首古诗与传统节日的联系及思念之情",
+  "yw6x.k014.1": "背诵《寒食》",
+  "yw6x.k014.2": "背诵《迢迢牵牛星》",
+  "yw6x.k014.3": "背诵《十五夜望月》",
+  "yw6x.k015": "辨认表达思念的古诗句",
+  "yw6x.k016": "说出藏戏的特色和面具颜色的含义",
+  "yw6x.k017": "体会开头连续反问的作用",
+  "yw6x.k018": "简要复述唐东杰布与藏戏的传奇",
+  "yw6x.k019": "即兴发言：根据场合对象确定要点",
+  "yw6x.k021": "同一意思换不同说法（词句段运用）",
+  "yw6x.k022": "说出吉祥习俗的谐音寓意",
+  "yw6x.k024": "背诵《长歌行》（日积月累）",
+  "yw6x.k025": "理解并运用《长歌行》名句",
+  "yw6x.k026": "第5课生字认读（寞、栅、剔、毙）",
+  "yw6x.k027": "借作品梗概梳理鲁滨逊流落荒岛的主要事情",
+  "yw6x.k028": "说出鲁滨逊克服的困难、心态变化并评价人物",
+  "yw6x.k029": "学鲁滨逊把坏处与好处对照着看",
+  "yw6x.k030": "推断节选片段在小说中的位置",
+  "yw6x.k031": "说出尼尔斯变成小狐仙后世界的变化及原因",
+  "yw6x.k032": "多角度评价尼尔斯",
+  "yw6x.k033": "说出汤姆脱险的经过并评价汤姆",
+  "yw6x.k034": "推断结尾汤姆脸色煞白的原因",
+  "yw6x.k035": "读书交流：引用原文说明观点，判断理由是否充分",
+  "yw6x.k036": "写梗概：保留主干、去除枝叶",
+  "yw6x.k038": "体会夸张写法并口头仿说",
+  "yw6x.k039": "比较不同译文并说出喜好理由",
+  "yw6x.k040": "理解并选用日积月累中的名言",
+  "yw6x.k041": "整本书阅读：读名著的方法与印象深的情节",
+  "yw6x.k042": "第8课字词认读（挪、裸、徘徊、涔）",
+  "yw6x.k043": "体会连串问句表达的内心感受",
+  "yw6x.k044": "体会把看不见的时间写具体，并照样子口头说",
+  "yw6x.k047": "第9课生字认读（媚、叨、耽、偎）",
+  "yw6x.k048": "梳理“我”一天中的心情变化",
+  "yw6x.k049": "体会在叙述中自然流露情感",
+  "yw6x.k050": "比较两种表达情感的方式",
+  "yw6x.k051": "口头说出心情不同时对同一事物的不同感受",
+  "yw6x.k052": "从习作例文中体会怎样表达真情",
+  "yw6x.k054": "第10课生字认读（络、锤、凿、焚）",
+  "yw6x.k055": "借注释说出诗句的意思",
+  "yw6x.k056": "体会托物言志，说出诗人的志向",
+  "yw6x.k057.1": "背诵《马诗》",
+  "yw6x.k057.2": "背诵《石灰吟》",
+  "yw6x.k057.3": "背诵《竹石》",
+  "yw6x.k059": "第11课生字认读（稚、峻、僻、瞅）",
+  "yw6x.k060": "按时间顺序梳理事件并提取细节",
+  "yw6x.k061": "从外貌、神态、言行描写体会李大钊的品格",
+  "yw6x.k062": "体会首尾呼应的写法",
+  "yw6x.k063": "第12课生字认读（彻、迁、牺、葬）",
+  "yw6x.k064": "梳理课文围绕“为人民服务”论述的几个方面",
+  "yw6x.k065": "理解关联词连接句子的作用并口头运用",
+  "yw6x.k066": "理解“人固有一死，或重于泰山，或轻于鸿毛”",
+  "yw6x.k068": "从神态、言行描写体会董存瑞的品质",
+  "yw6x.k069": "简要复述董存瑞炸暗堡的经过",
+  "yw6x.k070": "运用阅读方法读“阅读材料”，体会人物和感情",
+  "yw6x.k071": "借助资料理解作品的创作背景",
+  "yw6x.k073": "体会文章开头和结尾的作用",
+  "yw6x.k074": "体会诗句中事物被赋予人的品格",
+  "yw6x.k075": "体会外貌神态描写对刻画人物的作用",
+  "yw6x.k076": "理解并选用日积月累中的俗语",
+  "yw6x.k077": "第14课文言难字认读（弈、鹄、缴、孰）",
+  "yw6x.k078": "借注释理解文言字词和句子",
+  "yw6x.k079": "说出《学弈》的故事内容和道理",
+  "yw6x.k080": "说出两小儿的观点及理由",
+  "yw6x.k082": "第15课生字认读（域、圃、溅、蕊）",
+  "yw6x.k083": "说出证明观点的事例及事例与观点的联系",
+  "yw6x.k084": "说出事例的叙述顺序",
+  "yw6x.k085": "理解题目含义并说出启发",
+  "yw6x.k087": "第16课生字认读（脆、玻璃、怖、恶）",
+  "yw6x.k088": "联系题目概括课文内容",
+  "yw6x.k089": "从言行和想法体会“我”是怎样的孩子",
+  "yw6x.k090": "比较科幻作品中未来与今天的上学方式",
+  "yw6x.k091": "理解科幻小说题目的含义",
+  "yw6x.k092": "辩论：听出漏洞并反驳，清楚说出观点和理由",
+  "yw6x.k094": "交流六年来养成的学习习惯",
+  "yw6x.k095": "借学过的文言字义推想词语意思",
+  "yw6x.k096": "体会引用名言的好处",
+  "yw6x.k098": "理解日积月累中的古训",
+  "yw6x.k099": "口头分享一件难忘的小学往事",
+  "yw6x.k100": "活动策划书的基本要素与修改",
+  "yw6x.k101": "读“阅读材料”体会老师的用心",
+  "yw6x.k102": "口头说一句毕业赠言",
+  "yw6x.k104": "古诗词诵读难字认读（浥、屐、扉、啭）",
+  "yw6x.k105": "按语境辨读诗中多音字（雨、重、劲）",
+  "yw6x.k106": "借注释说出诗句的意思",
+  "yw6x.k107": "体会古诗词表达的情感和关键字的妙处",
+  "yw6x.k108.1": "背诵《采薇（节选）》",
+  "yw6x.k108.2": "背诵《送元二使安西》",
+  "yw6x.k108.3": "背诵《春夜喜雨》",
+  "yw6x.k108.4": "背诵《早春呈水部张十八员外》",
+  "yw6x.k108.5": "背诵《江上渔者》",
+  "yw6x.k109.1": "背诵《泊船瓜洲》",
+  "yw6x.k109.2": "背诵《游园不值》",
+  "yw6x.k109.3": "背诵《卜算子·送鲍浩然之浙东》",
+  "yw6x.k109.4": "背诵《浣溪沙》",
+  "yw6x.k109.5": "背诵《清平乐》",
+  "ma6x.k001": "用正负数表示相反意义的量",
+  "ma6x.k002": "读负数并判断正数、负数和0",
+  "ma6x.k003": "比较零上温度与零下温度的高低",
+  "ma6x.k004": "用直线上的点表示正负数（文字描述位置）",
+  "ma6x.k005": "用正负数表示增长率（负增长、零增长）",
+  "ma6x.k006": "把折扣与百分数互相改写",
+  "ma6x.k007": "求打折后的现价和比原价便宜的钱",
+  "ma6x.k008": "已知折扣和现价（或少付的钱）求原价",
+  "ma6x.k013": "比较满减与打折哪种更省钱",
+  "ma6x.k009": "把成数与百分数互相改写",
+  "ma6x.k010": "解决成数问题",
+  "ma6x.k011": "计算应纳税额",
+  "ma6x.k012": "计算利息和到期本息和",
+  "ma6x.k014": "说出圆柱的底面、侧面和高的特征",
+  "ma6x.k015": "说出圆柱侧面展开图与底面周长、高的关系",
+  "ma6x.k016": "说出平面图形旋转后得到的立体图形及其尺寸",
+  "ma6x.k017": "计算圆柱的侧面积",
+  "ma6x.k018": "计算圆柱的表面积（按实际情况确定底面个数）",
+  "ma6x.k019": "用进一法取材料用量的近似数",
+  "ma6x.k020": "说出圆柱体积公式的推导依据",
+  "ma6x.k021": "计算圆柱的体积",
+  "ma6x.k022": "已知圆柱的体积求高或底面积",
+  "ma6x.k023": "计算圆柱形容器的容积并判断够不够",
+  "ma6x.k024": "用体积不变的方法求物体或容器的体积",
+  "ma6x.k025": "说出圆锥的特征",
+  "ma6x.k026": "说出圆锥与等底等高圆柱的体积关系",
+  "ma6x.k027": "计算圆锥的体积",
+  "ma6x.k028": "解决圆柱与圆锥体积相等的问题",
+  "ma6x.k029": "说出比例的意义并判断两个比能否组成比例",
+  "ma6x.k030": "指出比例的内项外项并用基本性质判断",
+  "ma6x.k031": "由两个乘积相等写出比例",
+  "ma6x.k032": "解比例",
+  "ma6x.k033": "判断两种量是否成正比例",
+  "ma6x.k043.o": "说出正比例关系的点连起来的形状（口述一步）",
+  "ma6x.k035": "由正比例关系的一组对应值求另一个值（文字表格，不看图象）",
+  "ma6x.k034": "判断两种量成正比例、反比例还是不成比例",
+  "ma6x.k041": "用正比例关系解决问题",
+  "ma6x.k042": "用反比例关系解决问题",
+  "ma6x.k036": "说出比例尺的意义并把线段比例尺改写成数值比例尺",
+  "ma6x.k037": "求比例尺",
+  "ma6x.k038": "由比例尺求实际距离",
+  "ma6x.k039": "由比例尺求图上距离",
+  "ma6x.k040.o": "说出按比放大或缩小后的边长和变化（口述一步）",
+  "ma6x.k044": "用齿轮关系求后齿轮圈数和蹬一圈的路程",
+  "ma6x.k045": "用鸽巢原理求“总有一个至少”的数",
+  "ma6x.k046": "求保证摸出同色至少要摸的个数",
+  "ma6x.k047": "说出数的分类和相互关系",
+  "ma6x.k048": "把小数、分数、百分数互相改写",
+  "ma6x.k049": "判断奇数偶数、质数合数的说法",
+  "ma6x.k068.o": "说出小数乘法积的小数位数和小数加减的对位（口述一步）",
+  "ma6x.k050": "根据一个乘法算式直接写出相关算式的得数",
+  "ma6x.k051": "用运算律进行简便计算",
+  "ma6x.k052": "在实际问题中选择合适的方法估算",
+  "ma6x.k053": "用含字母的式子表示数量关系并求值",
+  "ma6x.k054": "列方程解决实际问题",
+  "ma6x.k055": "按比分配解决问题",
+  "ma6x.k056": "说出平面图形的面积公式并计算",
+  "ma6x.k057": "判断角和三角形的说法并说明理由",
+  "ma6x.k058": "说出立体图形体积的统一公式",
+  "ma6x.k059": "用体积不变解决熔铸问题",
+  "ma6x.k060": "说出图形运动是否改变形状和大小",
+  "ma6x.k061.o": "说出常见轴对称图形对称轴的条数（口述一步）",
+  "ma6x.k062": "用方向和距离描述位置",
+  "ma6x.k063": "根据要描述的情况选择合适的统计图",
+  "ma6x.k064": "计算平均数（含去掉最高分和最低分）",
+  "ma6x.k065": "判断可能性的大小",
+  "ma6x.k066": "找出点数与线段条数的规律",
+  "ma6x.k070": "按规律填数、判断周期排列并求多边形内角和",
+  "ma6x.k067": "用列表或等量代换进行推理",
+  "ma6x.k069": "用杠杆平衡关系（刻度乘棋子数一定）求棋子数",
+  "en6x.u1.03": "A 词汇：taller, shorter, longer, younger, older",
+  "en6x.u1.01": "问答身高：How tall are you/is it? — I'm/It's … metres (tall).",
+  "en6x.u1.02": "用比较级比较两人：A is/I'm taller/older … than B.",
+  "en6x.u1.06": "B 词汇：heavier, thinner, bigger, smaller, stronger",
+  "en6x.u1.04": "问答体重：How heavy are you? — I'm … kilograms.",
+  "en6x.u1.05": "问答鞋码：What size are your shoes? — (My shoes are) size ….",
+  "en6x.u1.07": "阅读 Little Duck's shadow：提取信息",
+  "en6x.u1.08": "阅读 Little Duck's shadow：推断",
+  "en6x.u1.09": "口头说出形容词比较级（含双写、y 变 i）",
+  "en6x.u1.10": "故事 Zip、Zoom 选守门员：提取信息与推断",
+  "en6x.u2.04": "A 短语：cleaned my room, washed my clothes, stayed at home, watched TV",
+  "en6x.u2.01": "问答周末情况：How was your weekend? — It was good/fine/OK.",
+  "en6x.u2.02": "问答做过的事：What did you do …? — I + 动词过去式 ….",
+  "en6x.u2.05": "B 短语：read a book, saw a film, had a cold, slept",
+  "en6x.u2.06": "过去时间词：last weekend, last night, yesterday, the day before yesterday",
+  "en6x.u2.03": "一般疑问句：Did you …? — Yes, I did. / No, I didn't.",
+  "en6x.u2.07": "阅读 吴斌斌一家写给 Holiday Hotel 的信：提取信息",
+  "en6x.u2.08": "阅读 Holiday Hotel 的信：推断",
+  "en6x.u2.09": "口头说出规则动词过去式（-ed、双写、y 变 i）",
+  "en6x.u2.10": "故事 Zoom 忙碌的周末：提取信息与推断",
+  "en6x.u3.04": "A 短语：rode a horse, rode a bike, went camping, went fishing（hurt my foot 并入 EN6X-U3-01）",
+  "en6x.u3.01": "问答发生了什么：What happened? — I fell off my bike and hurt my foot.",
+  "en6x.u3.02": "问答去了哪里：Where did you go? — I/We went to ….",
+  "en6x.u3.05": "B 短语：ate fresh food, went swimming, took pictures, bought gifts",
+  "en6x.u3.03": "问答交通方式：How did you go there? — We went there by ….",
+  "en6x.u3.06": "阅读 吴斌斌的日记：提取信息",
+  "en6x.u3.07": "阅读 吴斌斌的日记：推断",
+  "en6x.u3.08": "口头说出不规则动词过去式（are→were, eat→ate, run→ran, drink→drank）",
+  "en6x.u3.09": "故事 Zoom 去月亮：提取信息与推断",
+  "en6x.u4.03": "A 词汇：dining hall, gym, grass；… years ago / last year",
+  "en6x.u4.01": "描述过去与现在：There was/were no … (before). Now there is/are ….",
+  "en6x.u4.04": "B 短语：go cycling, ice-skate, play badminton",
+  "en6x.u4.02": "描述个人变化：Before, I was …/couldn't …. Now I ….",
+  "en6x.u4.05": "阅读 What a dream!：提取信息",
+  "en6x.u4.06": "阅读 What a dream!：推断",
+  "en6x.u4.07": "用 was 与 is 口头对比描述变化：It was …. Now it is ….",
+  "en6x.u4.08": "故事 过去、现在与将来：提取信息与推断",
+  "en6x.rc.01": "冠词 a/an/some 与名词搭配",
+  "en6x.rc.03": "一般现在时第三人称说习惯：He goes fishing / She often reads ….",
+  "en6x.rc.04": "现在进行时说正在做的事：Bill is playing ping-pong.",
+  "en6x.rc.06": "从比较对话中读懂 the biggest / the smallest 并整理大小关系",
+  "en6x.rc.06s": "用 the biggest 表达给定对象最大",
+  "en6x.rc.02": "描述人物外貌：He's short and heavy. / She has long hair.",
+  "en6x.rc.05s": "口头按顺序讲过去的一天：First … Then … Finally …（顺序讲述）",
+  "en6x.rc.09": "一般将来时说计划：I'm going to … / We will ….",
+  "en6x.rc.10": "告别与祝愿：Good luck. / Have a good trip. / Keep in touch. / Take care.",
+  "en6x.rc.05": "读懂按顺序讲述的过去一天（After that／Next／Finally 处的信息提取）",
+  "en6x.rc.07": "阅读 Mike 的学校生活 PPT，找出错误信息",
+  "en6x.rc.08": "阅读告别会邀请：提取信息与推断",
+  "en6x.rc.12": "故事 Zip 要去美国：提取信息与推断"
+ },
+ "relations": [
+  {
+   "source": "en6x.rc.05",
+   "target": "en6x.rc.05s",
+   "relation": "prerequisite",
+   "note": "先读懂按顺序的讲述，再自己按顺序讲"
+  },
+  {
+   "source": "en6x.rc.06",
+   "target": "en6x.rc.06s",
+   "relation": "prerequisite",
+   "note": "先读懂 the biggest，再自己用它表达"
+  },
+  {
+   "source": "en6x.u1.02",
+   "target": "en6x.u1.07",
+   "relation": "prerequisite",
+   "note": "短文里要读懂比较两者的句子"
+  },
+  {
+   "source": "en6x.u1.03",
+   "target": "en6x.u1.02",
+   "relation": "prerequisite",
+   "note": "先认识 taller、older 这些词，才能用比较级比较两个人"
+  },
+  {
+   "source": "en6x.u1.03",
+   "target": "en6x.u1.09",
+   "relation": "prerequisite",
+   "note": "先见过比较级的词，再归纳变化规则"
+  },
+  {
+   "source": "en6x.u1.06",
+   "target": "en6x.u1.09",
+   "relation": "prerequisite",
+   "note": "先见过比较级的词，再归纳变化规则"
+  },
+  {
+   "source": "en6x.u1.07",
+   "target": "en6x.u1.08",
+   "relation": "prerequisite",
+   "note": "先找到文中的信息，再作推断"
+  },
+  {
+   "source": "en6x.u1.09",
+   "target": "en6x.rc.06",
+   "relation": "prerequisite",
+   "note": "先掌握比较级，再学最高级"
+  },
+  {
+   "source": "en6x.u2.02",
+   "target": "en6x.rc.05",
+   "relation": "prerequisite",
+   "note": "先掌握过去式，才能读懂讲过去一天的短文"
+  },
+  {
+   "source": "en6x.u2.02",
+   "target": "en6x.u2.03",
+   "relation": "prerequisite",
+   "note": "先会用过去式陈述，再学 Did you …? 的问答"
+  },
+  {
+   "source": "en6x.u2.02",
+   "target": "en6x.u2.07",
+   "relation": "prerequisite",
+   "note": "信里用过去式讲做过的事"
+  },
+  {
+   "source": "en6x.u2.02",
+   "target": "en6x.u3.02",
+   "relation": "prerequisite",
+   "note": "先会问答做过什么，再问答去了哪里"
+  },
+  {
+   "source": "en6x.u2.04",
+   "target": "en6x.u2.02",
+   "relation": "prerequisite",
+   "note": "先会说这些过去式短语，才能回答做过什么"
+  },
+  {
+   "source": "en6x.u2.04",
+   "target": "en6x.u2.09",
+   "relation": "prerequisite",
+   "note": "先见过 cleaned、washed 这些词，再归纳 -ed 的规则"
+  },
+  {
+   "source": "en6x.u2.05",
+   "target": "en6x.u2.02",
+   "relation": "prerequisite",
+   "note": "先会说这些过去式短语，才能回答做过什么"
+  },
+  {
+   "source": "en6x.u2.07",
+   "target": "en6x.u2.08",
+   "relation": "prerequisite",
+   "note": "先找到文中的信息，再作推断"
+  },
+  {
+   "source": "en6x.u2.09",
+   "target": "en6x.u3.08",
+   "relation": "prerequisite",
+   "note": "先掌握规则动词过去式，再记不规则变化"
+  },
+  {
+   "source": "en6x.u3.02",
+   "target": "en6x.u3.03",
+   "relation": "prerequisite",
+   "note": "先说去了哪里，再说怎么去的"
+  },
+  {
+   "source": "en6x.u3.02",
+   "target": "en6x.u3.06",
+   "relation": "prerequisite",
+   "note": "日记里用过去式讲去了哪里、做了什么"
+  },
+  {
+   "source": "en6x.u3.04",
+   "target": "en6x.u3.08",
+   "relation": "prerequisite",
+   "note": "rode、went 就是不规则过去式的例子"
+  },
+  {
+   "source": "en6x.u3.05",
+   "target": "en6x.u3.08",
+   "relation": "prerequisite",
+   "note": "ate、took、bought 就是不规则过去式的例子"
+  },
+  {
+   "source": "en6x.u3.06",
+   "target": "en6x.u3.07",
+   "relation": "prerequisite",
+   "note": "先找到文中的信息，再作推断"
+  },
+  {
+   "source": "en6x.u3.08",
+   "target": "en6x.u4.01",
+   "relation": "prerequisite",
+   "note": "先掌握 was、were，才能描述过去有什么"
+  },
+  {
+   "source": "en6x.u4.01",
+   "target": "en6x.u4.07",
+   "relation": "prerequisite",
+   "note": "先会分别描述过去和现在，再用 was 和 is 对比"
+  },
+  {
+   "source": "en6x.u4.03",
+   "target": "en6x.u4.01",
+   "relation": "prerequisite",
+   "note": "先认识这些地点和时间词，才能描述学校的变化"
+  },
+  {
+   "source": "en6x.u4.04",
+   "target": "en6x.u4.02",
+   "relation": "prerequisite",
+   "note": "先会说这些活动，才能描述自己的变化"
+  },
+  {
+   "source": "en6x.u4.05",
+   "target": "en6x.u4.06",
+   "relation": "prerequisite",
+   "note": "先找到文中的信息，再作推断"
+  },
+  {
+   "source": "ma6x.k001",
+   "target": "ma6x.k003",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k001",
+   "target": "ma6x.k004",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k001",
+   "target": "ma6x.k005",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k002",
+   "target": "ma6x.k004",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k002",
+   "target": "ma6x.k047",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k006",
+   "target": "ma6x.k007",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k006",
+   "target": "ma6x.k008",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k006",
+   "target": "ma6x.k011",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k006",
+   "target": "ma6x.k012",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k007",
+   "target": "ma6x.k013",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k009",
+   "target": "ma6x.k010",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k014",
+   "target": "ma6x.k015",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k014",
+   "target": "ma6x.k016",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k015",
+   "target": "ma6x.k017",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k017",
+   "target": "ma6x.k018",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k020",
+   "target": "ma6x.k021",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k021",
+   "target": "ma6x.k022",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k021",
+   "target": "ma6x.k023",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k021",
+   "target": "ma6x.k024",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k021",
+   "target": "ma6x.k026",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k021",
+   "target": "ma6x.k058",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k021",
+   "target": "ma6x.k059",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k026",
+   "target": "ma6x.k027",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k026",
+   "target": "ma6x.k028",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k027",
+   "target": "ma6x.k059",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k029",
+   "target": "ma6x.k030",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k029",
+   "target": "ma6x.k033",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k029",
+   "target": "ma6x.k036",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k029",
+   "target": "ma6x.k040.o",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k030",
+   "target": "ma6x.k031",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k030",
+   "target": "ma6x.k032",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k032",
+   "target": "ma6x.k038",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k032",
+   "target": "ma6x.k039",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k032",
+   "target": "ma6x.k041",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k032",
+   "target": "ma6x.k042",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k033",
+   "target": "ma6x.k034",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k033",
+   "target": "ma6x.k035",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k033",
+   "target": "ma6x.k041",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k033",
+   "target": "ma6x.k043.o",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k034",
+   "target": "ma6x.k042",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k036",
+   "target": "ma6x.k037",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k036",
+   "target": "ma6x.k038",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k036",
+   "target": "ma6x.k039",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k040.o",
+   "target": "ma6x.k060",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k041",
+   "target": "ma6x.k044",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k042",
+   "target": "ma6x.k069",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k045",
+   "target": "ma6x.k046",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k054",
+   "target": "ma6x.k067",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "ma6x.k066",
+   "target": "ma6x.k070",
+   "relation": "prerequisite",
+   "note": "题库知识点表标注的先修内容"
+  },
+  {
+   "source": "yw6x.k012",
+   "target": "yw6x.k013",
+   "relation": "prerequisite",
+   "note": "先读懂诗句的意思，才能体会诗里的思念"
+  },
+  {
+   "source": "yw6x.k012",
+   "target": "yw6x.k015",
+   "relation": "prerequisite",
+   "note": "先读懂诗句的意思，才能认出表达思念的诗句"
+  },
+  {
+   "source": "yw6x.k024",
+   "target": "yw6x.k025",
+   "relation": "prerequisite",
+   "note": "先会背《长歌行》，再理解和运用其中的名句"
+  },
+  {
+   "source": "yw6x.k027",
+   "target": "yw6x.k028",
+   "relation": "prerequisite",
+   "note": "先理清鲁滨逊经历的事，才能说他克服的困难和心态变化"
+  },
+  {
+   "source": "yw6x.k027",
+   "target": "yw6x.k036",
+   "relation": "prerequisite",
+   "note": "先会读梗概，再学写梗概"
+  },
+  {
+   "source": "yw6x.k043",
+   "target": "yw6x.k050",
+   "relation": "prerequisite",
+   "note": "《匆匆》直接抒情是比较两种表达方式的一方"
+  },
+  {
+   "source": "yw6x.k048",
+   "target": "yw6x.k049",
+   "relation": "prerequisite",
+   "note": "先理出心情变化，才能体会情感怎样融在叙述里"
+  },
+  {
+   "source": "yw6x.k049",
+   "target": "yw6x.k050",
+   "relation": "prerequisite",
+   "note": "《那个星期天》融情于事是比较两种表达方式的另一方"
+  },
+  {
+   "source": "yw6x.k050",
+   "target": "yw6x.k051",
+   "relation": "prerequisite",
+   "note": "先分清两种表达方式，再口头说出不同心情下的感受"
+  },
+  {
+   "source": "yw6x.k055",
+   "target": "yw6x.k056",
+   "relation": "prerequisite",
+   "note": "先读懂诗句的意思，才能体会托物言志"
+  },
+  {
+   "source": "yw6x.k056",
+   "target": "yw6x.k074",
+   "relation": "prerequisite",
+   "note": "先在古诗里体会托物言志，再看事物怎样被赋予人的品格"
+  },
+  {
+   "source": "yw6x.k061",
+   "target": "yw6x.k075",
+   "relation": "prerequisite",
+   "note": "先在课文里从描写体会人物，再总结外貌神态描写的作用"
+  },
+  {
+   "source": "yw6x.k062",
+   "target": "yw6x.k073",
+   "relation": "prerequisite",
+   "note": "先在课文里体会首尾呼应，再总结开头和结尾的作用"
+  },
+  {
+   "source": "yw6x.k078",
+   "target": "yw6x.k079",
+   "relation": "prerequisite",
+   "note": "先读懂文言字句，才能说《学弈》的故事和道理"
+  },
+  {
+   "source": "yw6x.k078",
+   "target": "yw6x.k080",
+   "relation": "prerequisite",
+   "note": "先读懂文言字句，才能说两小儿的观点和理由"
+  },
+  {
+   "source": "yw6x.k078",
+   "target": "yw6x.k095",
+   "relation": "prerequisite",
+   "note": "先会借注释读文言，再用学过的字义推想词语"
+  },
+  {
+   "source": "yw6x.k083",
+   "target": "yw6x.k084",
+   "relation": "prerequisite",
+   "note": "先找出证明观点的事例，再看事例是按什么顺序写的"
+  },
+  {
+   "source": "yw6x.k083",
+   "target": "yw6x.k085",
+   "relation": "prerequisite",
+   "note": "先弄清事例和观点的联系，才能理解题目并说启发"
+  },
+  {
+   "source": "yw6x.k106",
+   "target": "yw6x.k107",
+   "relation": "prerequisite",
+   "note": "先读懂诗句的意思，才能体会情感和关键字的妙处"
+  },
+  {
+   "source": "en6x.rc.02",
+   "target": "en6x.u1.02",
+   "relation": "related",
+   "note": "描述外貌会用到比较高矮胖瘦的词"
+  },
+  {
+   "source": "en6x.rc.03",
+   "target": "en6x.rc.04",
+   "relation": "related",
+   "note": "一般现在时和现在进行时放在一起辨别"
+  },
+  {
+   "source": "en6x.rc.08",
+   "target": "en6x.rc.10",
+   "relation": "related",
+   "note": "告别会的邀请和告别时说的话"
+  },
+  {
+   "source": "en6x.u1.01",
+   "target": "en6x.u1.04",
+   "relation": "related",
+   "note": "问身高和问体重是同一类问句"
+  },
+  {
+   "source": "en6x.u1.03",
+   "target": "en6x.u1.06",
+   "relation": "related",
+   "note": "同一单元的两组比较级词汇"
+  },
+  {
+   "source": "en6x.u1.04",
+   "target": "en6x.u1.05",
+   "relation": "related",
+   "note": "问体重和问鞋码是同一类问句"
+  },
+  {
+   "source": "en6x.u2.04",
+   "target": "en6x.u2.05",
+   "relation": "related",
+   "note": "同一单元的两组过去式短语"
+  },
+  {
+   "source": "en6x.u2.06",
+   "target": "en6x.u4.03",
+   "relation": "related",
+   "note": "都是表示过去时间的说法"
+  },
+  {
+   "source": "en6x.u3.04",
+   "target": "en6x.u3.05",
+   "relation": "related",
+   "note": "同一单元的两组过去式短语"
+  },
+  {
+   "source": "en6x.u4.01",
+   "target": "en6x.u4.02",
+   "relation": "related",
+   "note": "都是对比过去和现在"
+  },
+  {
+   "source": "yw6x.k002",
+   "target": "yw6x.k003",
+   "relation": "related",
+   "note": "梳理顺序和分清详略，都是在看课文怎样安排内容"
+  },
+  {
+   "source": "yw6x.k002",
+   "target": "yw6x.k060",
+   "relation": "related",
+   "note": "都是按时间顺序梳理内容"
+  },
+  {
+   "source": "yw6x.k003",
+   "target": "yw6x.k008",
+   "relation": "related",
+   "note": "两课都在学分清主次、体会详写的好处"
+  },
+  {
+   "source": "yw6x.k012",
+   "target": "yw6x.k055",
+   "relation": "related",
+   "note": "都是借注释读懂古诗"
+  },
+  {
+   "source": "yw6x.k012",
+   "target": "yw6x.k078",
+   "relation": "related",
+   "note": "读古诗和读文言文都要借助注释"
+  },
+  {
+   "source": "yw6x.k018",
+   "target": "yw6x.k069",
+   "relation": "related",
+   "note": "都是抓住主要情节简要复述"
+  },
+  {
+   "source": "yw6x.k028",
+   "target": "yw6x.k032",
+   "relation": "related",
+   "note": "都是评价名著里的人物"
+  },
+  {
+   "source": "yw6x.k032",
+   "target": "yw6x.k033",
+   "relation": "related",
+   "note": "都是评价名著里的人物"
+  },
+  {
+   "source": "yw6x.k035",
+   "target": "yw6x.k041",
+   "relation": "related",
+   "note": "都是交流读整本书的收获"
+  },
+  {
+   "source": "yw6x.k040",
+   "target": "yw6x.k076",
+   "relation": "related",
+   "note": "都是积累名言、俗语并学着用"
+  },
+  {
+   "source": "yw6x.k043",
+   "target": "yw6x.k044",
+   "relation": "related",
+   "note": "《匆匆》里表达感受的两种写法"
+  },
+  {
+   "source": "yw6x.k049",
+   "target": "yw6x.k052",
+   "relation": "related",
+   "note": "都是体会文章怎样表达真情"
+  },
+  {
+   "source": "yw6x.k055",
+   "target": "yw6x.k106",
+   "relation": "related",
+   "note": "都是借注释读懂古诗"
+  },
+  {
+   "source": "yw6x.k061",
+   "target": "yw6x.k068",
+   "relation": "related",
+   "note": "都是从神态、言行描写体会人物品质"
+  },
+  {
+   "source": "yw6x.k064",
+   "target": "yw6x.k066",
+   "relation": "related",
+   "note": "名句是理解全文论述的关键"
+  },
+  {
+   "source": "yw6x.k070",
+   "target": "yw6x.k071",
+   "relation": "related",
+   "note": "读同一组阅读材料的两种方法"
+  },
+  {
+   "source": "yw6x.k076",
+   "target": "yw6x.k098",
+   "relation": "related",
+   "note": "都是积累名言、俗语并学着用"
+  },
+  {
+   "source": "yw6x.k080",
+   "target": "yw6x.k092",
+   "relation": "related",
+   "note": "两小儿各讲观点和理由，辩论也要这样说"
+  },
+  {
+   "source": "yw6x.k088",
+   "target": "yw6x.k089",
+   "relation": "related",
+   "note": "读同一篇课文的两个角度"
+  },
+  {
+   "source": "yw6x.k090",
+   "target": "yw6x.k091",
+   "relation": "related",
+   "note": "读同一篇科幻小说的两个角度"
+  },
+  {
+   "source": "yw6x.k099",
+   "target": "yw6x.k102",
+   "relation": "related",
+   "note": "回忆往事和写赠言，都是和小学生活告别"
+  },
+  {
+   "source": "yw6x.k104",
+   "target": "yw6x.k105",
+   "relation": "related",
+   "note": "都是读准古诗词里的字音"
+  }
+ ],
+ "earlier": {
+  "ma6x.k001": [
+   "整数、小数的读写（前册）"
+  ],
+  "ma6x.k002": [
+   "分数、小数的读法（前册）"
+  ],
+  "ma6x.k005": [
+   "求一个数比另一个数多（少）百分之几（六上）"
+  ],
+  "ma6x.k006": [
+   "百分数的意义（六上）"
+  ],
+  "ma6x.k007": [
+   "小数乘法（五上）"
+  ],
+  "ma6x.k008": [
+   "已知一个数的百分之几是多少求这个数（六上）"
+  ],
+  "ma6x.k009": [
+   "百分数的意义（六上）"
+  ],
+  "ma6x.k012": [
+   "小数乘法（五上）"
+  ],
+  "ma6x.k014": [
+   "圆的认识（六上）"
+  ],
+  "ma6x.k015": [
+   "圆的周长（六上）"
+  ],
+  "ma6x.k017": [
+   "圆的周长（六上）"
+  ],
+  "ma6x.k018": [
+   "圆的面积（六上）"
+  ],
+  "ma6x.k019": [
+   "近似数（四上、五上）"
+  ],
+  "ma6x.k020": [
+   "长方体体积（五下）",
+   "圆面积推导（六上）"
+  ],
+  "ma6x.k023": [
+   "容积单位（五下）"
+  ],
+  "ma6x.k025": [
+   "圆的认识（六上）"
+  ],
+  "ma6x.k029": [
+   "比的意义、求比值（六上）"
+  ],
+  "ma6x.k032": [
+   "解简易方程（五上）"
+  ],
+  "ma6x.k036": [
+   "长度单位换算（前册）"
+  ],
+  "ma6x.k044": [
+   "圆的周长（六上）"
+  ],
+  "ma6x.k045": [
+   "有余数的除法（二下）"
+  ],
+  "ma6x.k047": [
+   "分数、小数的意义（前册）"
+  ],
+  "ma6x.k048": [
+   "分数与小数互化（五下）",
+   "百分数与小数、分数互化（六上）"
+  ],
+  "ma6x.k049": [
+   "因数与倍数（五下）"
+  ],
+  "ma6x.k050": [
+   "积的变化规律（四上）",
+   "小数乘除法（五上）"
+  ],
+  "ma6x.k051": [
+   "运算律（四下）"
+  ],
+  "ma6x.k052": [
+   "估算（前册）"
+  ],
+  "ma6x.k053": [
+   "用字母表示数（五上）"
+  ],
+  "ma6x.k054": [
+   "解简易方程（五上）"
+  ],
+  "ma6x.k055": [
+   "比的应用（六上）"
+  ],
+  "ma6x.k056": [
+   "多边形面积（五上）",
+   "圆的面积（六上）"
+  ],
+  "ma6x.k057": [
+   "角、三角形（四上、四下）"
+  ],
+  "ma6x.k058": [
+   "长方体体积（五下）"
+  ],
+  "ma6x.k060": [
+   "平移、旋转、轴对称（前册）"
+  ],
+  "ma6x.k061.o": [
+   "轴对称（四下、五下）"
+  ],
+  "ma6x.k062": [
+   "位置与方向（三下、六上）"
+  ],
+  "ma6x.k063": [
+   "统计图（四上、五下、六上）"
+  ],
+  "ma6x.k064": [
+   "平均数（四下）"
+  ],
+  "ma6x.k065": [
+   "可能性（五上）"
+  ],
+  "ma6x.k066": [
+   "线段（四上）"
+  ],
+  "ma6x.k070": [
+   "多边形内角和（四下）"
+  ],
+  "ma6x.k068.o": [
+   "小数四则运算（四下、五上）"
+  ]
+ }
+}

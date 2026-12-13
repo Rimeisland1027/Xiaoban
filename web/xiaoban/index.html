@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page="catalog">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f2e6">
+<title>今天学了什么 · 小伴</title>
+
+<style>
+  .now {
+    padding: 20px 22px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    box-shadow: var(--paper-shadow);
+  }
+
+  .now-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .now-state {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--meta);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+
+  .now-state i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--meta);
+  }
+
+  .now-state[data-state="saved"] {
+    color: var(--accent);
+  }
+
+  .now-state[data-state="saved"] i {
+    background: var(--accent);
+  }
+
+  .now-value {
+    margin-top: 10px;
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: 500;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .now-value small {
+    margin-left: 8px;
+    color: var(--muted);
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  .now-hint {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.65;
+  }
+
+  .catalog {
+    margin-top: 8px;
+  }
+
+  .chapter {
+    margin-top: 36px;
+  }
+
+  .chapter-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+
+  .chapter-num {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.14em;
+  }
+
+  .chapter-title {
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+
+  .chapter-count {
+    margin-left: auto;
+    color: var(--meta);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+
+  .lesson {
+    margin-bottom: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line-soft);
+    border-radius: 8px;
+    background: var(--surface);
+    transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease);
+  }
+
+  .lesson:hover {
+    border-color: var(--line);
+    box-shadow: var(--paper-shadow);
+  }
+
+  .lesson-toggle {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 15px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .lesson-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+  }
+
+  .lesson-no {
+    flex: 0 0 auto;
+    min-width: 58px;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+
+  .lesson-main {
+    display: block;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .lesson-title {
+    display: block;
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .lesson-sub {
+    display: block;
+    margin-top: 3px;
+    color: var(--meta);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+  }
+
+  .chev {
+    flex: 0 0 auto;
+    width: 7px;
+    height: 7px;
+    margin-right: 4px;
+    border-right: 1.5px solid var(--meta);
+    border-bottom: 1.5px solid var(--meta);
+    transform: rotate(45deg);
+    transition: transform 180ms var(--ease), border-color 180ms var(--ease);
+  }
+
+  .lesson-toggle[aria-expanded="true"] .chev {
+    border-color: var(--accent);
+    transform: rotate(-135deg);
+  }
+
+  .periods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 16px 16px 88px;
+  }
+
+  .periods-empty {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .period {
+    min-height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--ink-2);
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 150ms var(--ease),
+      border-color 150ms var(--ease), color 150ms var(--ease);
+  }
+
+  .period:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .period[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--surface);
+  }
+
+  .period:focus-visible {
+    outline: 2px solid var(--accent-strong);
+    outline-offset: 2px;
+  }
+
+  .state-panel {
+    padding: 28px;
+    border: 1px solid var(--line-soft);
+    border-radius: 8px;
+    background: var(--surface);
+  }
+
+  .state-panel h2 {
+    font-family: var(--font-display);
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .state-panel p {
+    max-width: 46ch;
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.72;
+  }
+
+  .btn-outline {
+    min-height: 40px;
+    margin-top: 16px;
+    padding: 0 15px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--accent);
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 150ms var(--ease), color 150ms var(--ease);
+  }
+
+  .btn-outline:hover {
+    background: var(--accent);
+    color: var(--surface);
+  }
+
+  .skeleton {
+    padding: 18px 16px;
+    margin-bottom: 10px;
+    border: 1px solid var(--line-soft);
+    border-radius: 8px;
+    background: var(--surface);
+  }
+
+  .sk-line {
+    height: 10px;
+    margin-top: 9px;
+    border-radius: 2px;
+    background: var(--surface-2);
+    animation: sk-pulse 1.4s ease-in-out infinite;
+  }
+
+  .sk-line:first-child {
+    width: 38%;
+    margin-top: 0;
+  }
+
+  .sk-line.short {
+    width: 62%;
+  }
+
+  @keyframes sk-pulse {
+    0%,
+    100% {
+      opacity: 0.45;
+    }
+    50% {
+      opacity: 0.9;
+    }
+  }
+
+  .foot {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 56px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line-soft);
+    color: var(--meta);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.05em;
+  }
+
+  .foot a {
+    color: var(--muted);
+  }
+
+  .savebar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 70;
+    padding: 11px var(--gutter) calc(13px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line-soft);
+    background: var(--surface);
+    box-shadow: 0 -4px 24px rgba(20, 20, 19, 0.04);
+  }
+
+  .savebar-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  .savebar-hint {
+    flex: 1;
+    min-width: 0;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .savebar-hint[data-state="pending"] {
+    color: var(--accent);
+  }
+
+  .btn-save {
+    flex: 0 0 auto;
+    min-width: 236px;
+    min-height: 52px;
+    padding: 0 22px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--accent);
+    color: var(--surface);
+    font-size: 14.5px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: background-color 150ms var(--ease), opacity 150ms var(--ease);
+  }
+
+  .btn-save:hover:not(:disabled) {
+    background: var(--accent-strong);
+  }
+
+  .btn-save:focus-visible {
+    outline: 2px solid var(--accent-strong);
+    outline-offset: 3px;
+  }
+
+  .btn-save:disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+  }
+
+  .toast {
+    position: fixed;
+    top: 86px;
+    left: 50%;
+    z-index: 100;
+    max-width: calc(100vw - 32px);
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: var(--ink);
+    color: var(--bg);
+    font-size: 12.5px;
+    line-height: 1.5;
+    opacity: 0;
+    transform: translate(-50%, -6px);
+    pointer-events: none;
+    transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  @media (max-width: 680px) {
+    .page {
+      padding-bottom: 148px;
+    }
+
+    .now {
+      padding: 17px 18px;
+    }
+
+    .periods {
+      padding-left: 16px;
+    }
+
+    .period {
+      min-height: 44px;
+    }
+
+    .savebar-inner {
+      display: grid;
+      gap: 8px;
+    }
+
+    .savebar-hint {
+      width: 100%;
+    }
+
+    .btn-save {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .foot {
+      margin-top: 40px;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .lesson-toggle {
+      gap: 10px;
+      padding: 14px 12px;
+    }
+
+    .lesson-no {
+      min-width: 48px;
+      font-size: 9.5px;
+    }
+
+    .lesson-title {
+      font-size: 17px;
+    }
+
+    .periods {
+      padding: 0 12px 13px;
+    }
+  }
+</style>
+<link rel="stylesheet" href="./knowledge.css">
+<script src="./book-filter.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./index.html" aria-label="小伴 · 学习工作台">
+      <span class="brand-mark">小伴</span>
+    </a>
+    <nav class="nav" aria-label="主要导航">
+      <a href="./index.html" aria-current="page">家长选课</a>
+      <a href="./debug.html">单题练习</a>
+      <a href="./knowledge.html">知识星图</a>
+      <a href="./knowledge-tree.html" title="课程思维导图">知识树</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page"><div class="course-hero">
+  <div class="page-head">
+    <div class="page-head-copy">
+      <h1>今天学了什么</h1>
+    </div>
+  </div>
+
+  <section class="now" aria-labelledby="now-label">
+    <div class="now-top">
+      <span class="eyebrow" id="now-label">当前已选</span>
+      <span class="now-state" id="nowState" data-state="empty"><i aria-hidden="true"></i><span id="nowStateText">未选择</span></span>
+    </div>
+    <div class="companion-face" aria-hidden="true"><i></i><i></i><b></b></div>
+    <p class="now-value" id="nowVal">还没有选</p>
+    <p class="now-hint" id="nowHint"></p>
+  </section>
+
+  </div>
+  <div id="books" class="course-books" hidden></div>
+  <div id="list" class="catalog" aria-live="polite" aria-busy="true">
+    <div class="skeleton" aria-hidden="true">
+      <div class="sk-line"></div>
+      <div class="sk-line short"></div>
+    </div>
+    <div class="skeleton" aria-hidden="true">
+      <div class="sk-line"></div>
+      <div class="sk-line short"></div>
+    </div>
+    <div class="skeleton" aria-hidden="true">
+      <div class="sk-line"></div>
+      <div class="sk-line short"></div>
+    </div>
+  </div>
+
+
+</main>
+
+<div class="savebar" role="region" aria-label="保存今天的学习内容">
+  <div class="savebar-inner">
+    <p class="savebar-hint" id="saveHint" role="status" aria-live="polite">尚未选择课时</p>
+    <button class="btn-save" id="save" type="button" disabled>保存今天的学习内容</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var lessons = [];
+  var books = [];
+  var book = "";
+  var cur = null;
+  var pick = null;
+  var saving = false;
+  var openLessons = new Set();
+  var toastTimer = 0;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var listBox = $("list");
+  var saveButton = $("save");
+
+  function byPeriod(lesson) {
+    return lesson.subject === "数学";
+  }
+
+  function courseLabel(lesson) {
+    return [lesson.book, lesson.subject || "语文"].filter(Boolean).join(" · ");
+  }
+
+  function findLesson(id) {
+    for (var i = 0; i < lessons.length; i += 1) {
+      if (lessons[i].lesson_id === id) return lessons[i];
+    }
+    return null;
+  }
+
+  function samePick(a, b) {
+    return Boolean(a && b && a.lesson_id === b.lesson_id && Number(a.period_no) === Number(b.period_no));
+  }
+
+  function lessonCode(lesson) {
+    var no = lesson.lesson_no == null ? "" : String(lesson.lesson_no);
+    if (lesson.book === "六年级下册" && byPeriod(lesson)) return "单元 " + no;
+    if (byPeriod(lesson)) return no ? "第 " + no + " 课时" : "整课时";
+    return no ? "第 " + no + " 课" : "课文";
+  }
+
+  function periodLabel(lesson, period) {
+    if (byPeriod(lesson)) return "整课时";
+    return period.period_no == null ? "整课时" : "第 " + period.period_no + " 课时";
+  }
+
+  function shortPendingLabel() {
+    if (!pick) return "尚未选择课时";
+    var lesson = findLesson(pick.lesson_id);
+    var subject = lesson ? courseLabel(lesson) : "课时";
+    var no = lesson && lesson.lesson_no != null ? String(lesson.lesson_no) : "";
+    if (lesson && byPeriod(lesson)) {
+      if (lesson.book === "六年级下册") return "待保存 · " + subject + " " + lesson.title;
+      return "待保存 · " + subject + (no ? " 第 " + no + " 课时" : "");
+    }
+    return "待保存 · " + subject + (no ? " 第 " + no + " 课" : "") +
+      (pick.period_no == null ? "" : " · 第 " + pick.period_no + " 课时");
+  }
+
+  function updateNow() {
+    var value = $("nowVal");
+    var state = $("nowState");
+    var stateText = $("nowStateText");
+    var hint = $("nowHint");
+
+    value.replaceChildren();
+
+    if (!cur) {
+      value.textContent = "还没有选";
+      state.dataset.state = "empty";
+      stateText.textContent = "未选择";
+      hint.textContent = "";
+      return;
+    }
+
+    var lesson = findLesson(cur.lesson_id);
+    if (!lesson) {
+      value.textContent = "已选课时暂不在课程目录中";
+      state.dataset.state = "saved";
+      stateText.textContent = "已保存";
+      hint.textContent = "课程目录更新后，请重新选择并保存。";
+      return;
+    }
+
+    var subject = courseLabel(lesson);
+    if (byPeriod(lesson) || lesson.lesson_no == null) {
+      value.textContent = subject + " " + (lesson.title || "未命名课时");
+    } else {
+      value.textContent = subject + " 第 " + (lesson.lesson_no == null ? "—" : lesson.lesson_no) +
+        " 课 " + (lesson.title || "未命名课文");
+      var small = document.createElement("small");
+      small.textContent = cur.period_no == null ? "整课时" : "第 " + cur.period_no + " 课时";
+      value.appendChild(small);
+    }
+
+    state.dataset.state = "saved";
+    stateText.textContent = "已保存";
+    hint.textContent = "已保存";
+  }
+
+  function updateSaveBar() {
+    var hint = $("saveHint");
+    if (!pick) {
+      hint.textContent = "尚未选择课时";
+      hint.dataset.state = "empty";
+    } else if (samePick(pick, cur)) {
+      hint.textContent = shortPendingLabel().replace("待保存", "已保存");
+      hint.dataset.state = "saved";
+    } else {
+      hint.textContent = shortPendingLabel();
+      hint.dataset.state = "pending";
+    }
+    saveButton.disabled = saving || !pick;
+    saveButton.textContent = saving ? "保存中…" : "保存今天的学习内容";
+    saveButton.setAttribute("aria-busy", saving ? "true" : "false");
+  }
+
+  function syncPeriods() {
+    var buttons = listBox.querySelectorAll(".period");
+    for (var i = 0; i < buttons.length; i += 1) {
+      var button = buttons[i];
+      var on = Boolean(pick &&
+        button.dataset.lesson === pick.lesson_id &&
+        Number(button.dataset.period) === Number(pick.period_no));
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+  }
+
+  function selectPeriod(lesson, period) {
+    pick = { lesson_id: lesson.lesson_id, period_no: period.period_no };
+    openLessons.add(lesson.lesson_id);
+    syncPeriods();
+    updateSaveBar();
+  }
+
+  function createPeriod(lesson, period) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "period";
+    button.dataset.lesson = lesson.lesson_id;
+    button.dataset.period = String(period.period_no);
+    button.textContent = periodLabel(lesson, period);
+    button.setAttribute("aria-label",
+      (lesson.title || "课时") + "，" + periodLabel(lesson, period));
+    button.setAttribute("aria-pressed",
+      samePick(pick, { lesson_id: lesson.lesson_id, period_no: period.period_no }) ? "true" : "false");
+    button.addEventListener("click", function () {
+      selectPeriod(lesson, period);
+    });
+    return button;
+  }
+
+  function createLesson(lesson, uid) {
+    var card = document.createElement("article");
+    card.className = "lesson";
+
+    var toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "lesson-toggle";
+    var isOpen = openLessons.has(lesson.lesson_id);
+    toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    toggle.setAttribute("aria-controls", "periods-" + uid);
+
+    var no = document.createElement("span");
+    no.className = "lesson-no";
+    no.textContent = lessonCode(lesson);
+
+    var main = document.createElement("span");
+    main.className = "lesson-main";
+
+    var title = document.createElement("span");
+    title.className = "lesson-title";
+    title.textContent = lesson.title || "未命名内容";
+
+    var sub = document.createElement("span");
+    sub.className = "lesson-sub";
+    var parts = [];
+    if (lesson.unit_no != null) parts.push("第 " + lesson.unit_no + " 单元");
+    if (lesson.type) parts.push(lesson.type);
+    if (lesson.pages != null) parts.push("教材第 " + lesson.pages + " 页");
+    sub.textContent = parts.length ? parts.join(" · ") : "课程内容";
+
+    main.append(title, sub);
+
+    var chev = document.createElement("span");
+    chev.className = "chev";
+    chev.setAttribute("aria-hidden", "true");
+
+    toggle.append(no, main, chev);
+    toggle.addEventListener("click", function () {
+      var next = toggle.getAttribute("aria-expanded") !== "true";
+      toggle.setAttribute("aria-expanded", next ? "true" : "false");
+      section.classList.toggle("expanded", next);
+      periods.inert = !next;
+      if (next) openLessons.add(lesson.lesson_id);
+      else openLessons.delete(lesson.lesson_id);
+    });
+
+    var periods = document.createElement("div");
+    periods.className = "periods";
+    periods.id = "periods-" + uid;
+    periods.setAttribute("role", "group");
+    periods.setAttribute("aria-label", (lesson.title || "课程") + " 的课时");
+    periods.inert = !isOpen;
+    var section = document.createElement("div");
+    section.className = isOpen ? "period-drawer expanded" : "period-drawer";
+    section.append(periods);
+
+    var periodItems = Array.isArray(lesson.periods) ? lesson.periods : [];
+    if (periodItems.length) {
+      periodItems.forEach(function (period) {
+        periods.appendChild(createPeriod(lesson, period));
+      });
+    } else {
+      var empty = document.createElement("p");
+      empty.className = "periods-empty";
+      empty.textContent = "这节课还没有可选的课时信息。";
+      periods.appendChild(empty);
+    }
+
+    card.append(toggle, section);
+    return card;
+  }
+
+  function render() {
+    listBox.replaceChildren();
+    listBox.setAttribute("aria-busy", "false");
+
+    // 只列当前年级学期的课，不同册分开选。
+    var shown = lessons.filter(function (lesson) { return !book || lesson.book_id === book; });
+    if (!shown.length) {
+      renderEmpty();
+      return;
+    }
+
+    var groups = new Map();
+    shown.forEach(function (lesson) {
+      var subject = courseLabel(lesson);
+      if (!groups.has(subject)) groups.set(subject, []);
+      groups.get(subject).push(lesson);
+    });
+
+    var chapterIndex = 0;
+    groups.forEach(function (items, subject) {
+      chapterIndex += 1;
+      var chapter = document.createElement("section");
+      chapter.className = "chapter";
+      chapter.setAttribute("aria-label", subject + "课程");
+
+      var head = document.createElement("div");
+      head.className = "chapter-head";
+
+      var num = document.createElement("span");
+      num.className = "chapter-num";
+      num.textContent = String(chapterIndex).padStart(2, "0");
+
+      var heading = document.createElement("h2");
+      heading.className = "chapter-title";
+      heading.textContent = subject;
+
+      var count = document.createElement("span");
+      count.className = "chapter-count";
+      count.textContent = items.length + " 课";
+
+      head.append(num, heading, count);
+      chapter.appendChild(head);
+
+      items.forEach(function (lesson, index) {
+        chapter.appendChild(createLesson(lesson, chapterIndex + "-" + index));
+      });
+
+      listBox.appendChild(chapter);
+    });
+
+    syncPeriods();
+  }
+
+  function renderEmpty() {
+    var panel = document.createElement("div");
+    panel.className = "state-panel";
+
+    var title = document.createElement("h2");
+    title.textContent = lessons.length ? "这个年级学期还没有课" : "课程目录还是空的";
+
+    var body = document.createElement("p");
+    body.textContent = lessons.length ? "换一个年级或学期看看。" : "目前还没有可选的课。";
+
+    var retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "btn-outline";
+    retry.textContent = "再试一次";
+    retry.addEventListener("click", load);
+
+    panel.append(title, body, retry);
+    listBox.appendChild(panel);
+  }
+
+  function renderError() {
+    listBox.replaceChildren();
+    listBox.setAttribute("aria-busy", "false");
+
+    var panel = document.createElement("div");
+    panel.className = "state-panel";
+
+    var title = document.createElement("h2");
+    title.textContent = "课程目录暂时读不到";
+
+    var body = document.createElement("p");
+    body.textContent = "请启动小伴后再试。";
+
+    var retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "btn-outline";
+    retry.textContent = "再试一次";
+    retry.addEventListener("click", load);
+
+    panel.append(title, body, retry);
+    listBox.appendChild(panel);
+  }
+
+  function showToast(message) {
+    var toast = $("toast");
+    toast.textContent = message;
+    toast.classList.add("show");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  async function getJSON(url) {
+    var response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  }
+
+  async function load() {
+    listBox.setAttribute("aria-busy", "true");
+    listBox.replaceChildren();
+    var skeletons = [];
+    for (var i = 0; i < 3; i += 1) {
+      var skeleton = document.createElement("div");
+      skeleton.className = "skeleton";
+      skeleton.setAttribute("aria-hidden", "true");
+      var line = document.createElement("div");
+      line.className = "sk-line";
+      var short = document.createElement("div");
+      short.className = "sk-line short";
+      skeleton.append(line, short);
+      skeletons.push(skeleton);
+    }
+    listBox.append.apply(listBox, skeletons);
+
+    try {
+      var data = await getJSON("api/lessons");
+      lessons = Array.isArray(data.lessons) ? data.lessons : [];
+
+      var selection = null;
+      try {
+        var selected = await getJSON("api/selection");
+        if (selected && selected.selected) {
+          selection = { lesson_id: selected.lesson_id, period_no: selected.period_no };
+        }
+      } catch (selectionError) {
+        selection = null;
+      }
+
+      cur = selection;
+      pick = selection;
+      if (cur) openLessons.add(cur.lesson_id);
+
+      books = Array.isArray(data.books) ? data.books : [];
+      var chosen = selection ? findLesson(selection.lesson_id) : null;
+      book = window.XiaobanBook ? XiaobanBook.pick(books, chosen && chosen.book_id) : "";
+      if (window.XiaobanBook && books.length) {
+        XiaobanBook.mount($("books"), books, book, function (id) {
+          book = id;
+          render();
+        });
+      }
+
+      render();
+      updateNow();
+      updateSaveBar();
+    } catch (error) {
+      renderError();
+      updateNow();
+      updateSaveBar();
+    }
+  }
+
+  async function save() {
+    if (!pick || saving) return;
+    var saved = { lesson_id: pick.lesson_id, period_no: pick.period_no };
+    saving = true;
+    updateSaveBar();
+
+    try {
+      var response = await fetch("api/select", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(saved)
+      });
+      var data = await response.json().catch(function () { return {}; });
+      if (!response.ok || !data.ok) throw new Error(data.error || "save failed");
+      cur = saved;
+      showToast("已保存，说“开始复习”即可开始");
+    } catch (error) {
+      showToast("保存失败，请重试");
+    } finally {
+      saving = false;
+      updateNow();
+      updateSaveBar();
+    }
+  }
+
+  saveButton.addEventListener("click", save);
+  load();
+})();
+</script>
+</body>
+</html>

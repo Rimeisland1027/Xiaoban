@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "mapping_version": "ma-g3s-u1-l02-p1-v1",
+  "lesson_id": "MA-G3S-U1-L02",
+  "period_no": 1,
+  "points": [
+    {
+      "kp_id": "math.g3s.u1.l02.m1",
+      "title": "时与分的换算",
+      "subject": "math",
+      "category": "单位换算",
+      "kind": "skill",
+      "summary": "1 小时等于 60 分钟，可以按 60 进制换算整时与分钟。"
+    },
+    {
+      "kp_id": "math.g3s.u1.l02.m2",
+      "title": "分与秒的换算及复合单位",
+      "subject": "math",
+      "category": "单位换算",
+      "kind": "skill",
+      "summary": "1 分钟等于 60 秒，可把分钟和剩余秒数换成同一单位。"
+    }
+  ],
+  "edges": [],
+  "questions": [
+    {
+      "qid": "MA-G3S-U1-L02-P1-M1-Q1",
+      "evidence": "归入原题所属能力模块：时与分的换算",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M1-Q2",
+      "evidence": "归入原题所属能力模块：时与分的换算",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M1-Q3",
+      "evidence": "归入原题所属能力模块：时与分的换算",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M1-Q4",
+      "evidence": "归入原题所属能力模块：时与分的换算",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M1-Q5",
+      "evidence": "归入原题所属能力模块：时与分的换算",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M2-Q1",
+      "evidence": "归入原题所属能力模块：分与秒的换算及复合单位",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M2-Q2",
+      "evidence": "归入原题所属能力模块：分与秒的换算及复合单位",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M2-Q3",
+      "evidence": "归入原题所属能力模块：分与秒的换算及复合单位",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M2-Q4",
+      "evidence": "归入原题所属能力模块：分与秒的换算及复合单位",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L02-P1-M2-Q5",
+      "evidence": "归入原题所属能力模块：分与秒的换算及复合单位",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l02.m2",
+          "weight_bp": 10000
+        }
+      ]
+    }
+  ]
+}

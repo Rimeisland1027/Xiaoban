@@ -1,0 +1,45 @@
+--- a/core/handle/textHandler/listenMessageHandler.py
++++ b/core/handle/textHandler/listenMessageHandler.py
+@@ -66,6 +66,11 @@
+             if "text" in msg_json:
+                 conn.last_activity_time = time.time() * 1000
+                 original_text = msg_json["text"]  # 保留原始文本
++                from core.handle.tutorFlow import DEBUG_PREFIX, tutor_debug_wake
++
++                if original_text.startswith(DEBUG_PREFIX):
++                    await tutor_debug_wake(conn, original_text)
++                    return
+                 filtered_len, filtered_text = remove_punctuation_and_length(
+                     original_text
+                 )
+--- a/core/providers/vad/silero.py
++++ b/core/providers/vad/silero.py
+@@ -87,7 +87,7 @@
+             )
+             if batch_auto:
+                 reading = (
+-                    getattr(conn, "tutor_stage", None) == "review"
++                    getattr(conn, "tutor_stage", None) in ("review", "debug")
+                     and getattr(conn, "tutor_answer_mode", None) == "reading"
+                 )
+                 quiet_ms = self.reading_silence_ms if reading else self.auto_silence_ms
+--- a/core/providers/asr/base.py
++++ b/core/providers/asr/base.py
+@@ -100,7 +100,7 @@
+ 
+             # 生字读音题和汉字选项题使用本轮中文提示，不修改共享识别器配置。
+             chinese_character_answer = (
+-                getattr(conn, "tutor_stage", None) == "review"
++                getattr(conn, "tutor_stage", None) in ("review", "debug")
+                 and getattr(conn, "tutor_answer_mode", None) in ("reading", "chinese_character_choice")
+             )
+             asr_task = self.speech_to_text_wrapper(
+@@ -171,7 +171,7 @@
+             text_len, _ = remove_punctuation_and_length(content_for_length_check or "")
+             self.stop_ws_connection()
+ 
+-            if not text_len and getattr(conn, "tutor_stage", None) == "review":
++            if not text_len and getattr(conn, "tutor_stage", None) in ("review", "debug"):
+                 from core.handle.tutorFlow import tutor_handle
+ 
+                 await tutor_handle(conn, "")

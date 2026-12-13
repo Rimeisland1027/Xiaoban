@@ -1,0 +1,1470 @@
+{
+  "schema_version": "1.1-voice",
+  "meta": {
+    "difficulty_labels": {
+      "1": "识记入门",
+      "2": "基础巩固",
+      "3": "理解运用",
+      "4": "分析综合",
+      "5": "迁移表达"
+    },
+    "tutor_level_map": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 3
+    },
+    "question_types": {
+      "oral": "口头问答",
+      "choice": "口播选择",
+      "judge": "口头判断",
+      "complete": "口头补全",
+      "action": "说做结合"
+    },
+    "voice_mode": "语音为主、屏显辅助",
+    "voice_rules": [
+      "题干即口播稿：所有 stem 可直接朗读，中文指令+英文内容，不依赖屏幕即可听懂作答。",
+      "屏显仅辅助：screen_assist 为可选提示（单词卡/图片/课文页），不看也能答。",
+      "答案可口述：无书写、连线、圈画类笔头任务；答案为单词/短句/字母/数字/中文。",
+      "选择题选项已读进题干（A/B/C），说字母或选项内容均可判对。",
+      "英文答案不收中文谐音；谐音作答判模糊，提示孩子用英文再说一遍。",
+      "动作题（Let’s do）判分只看口述英文指令，动作为附加活动，可由家长或摄像头观察。",
+      "开放题（oral/answer 含“开放”）需 AI 按答案要点评判，accept 仅作关键词兜底。"
+    ],
+    "usage": {
+      "lookup": "家长输入课/课时 → 按 lesson_no+period_no 或 aliases 定位模块；SQLite 查 v_review 视图。",
+      "difficulty": "每模块 5 题难度 1→5；tutor_level 映射现有引擎 1识记/2理解/3应用。",
+      "grading": "客观题用 accept 归一化匹配（大小写/空格/标点不敏感）；开放题 AI 按 answer 要点评判。",
+      "voice": "直接朗读 stem；choice 选项已口播；screen_assist 仅作屏显辅助；voice_note 为语音判分提示。",
+      "mastery": "答对 good 升间隔，模糊 fuzzy 降间隔，错误 weak 归零，艾宾浩斯 [0,1,2,4,7,15,30] 天。",
+      "weak_loop": "weak_tag 标记薄弱点 → remediation 巩固建议 → 同模块低难度题重练。",
+      "tutor_bridge": "import_to_tutor.py --json yingyu_pep_g3s_unit1.json --subject 英语 --prefix 三上英语U1·"
+    }
+  },
+  "unit": {
+    "subject": "英语",
+    "edition": "人教PEP 2012年版（三年级起点，2012年审查通过）",
+    "grade": "三年级上册",
+    "unit_no": 1,
+    "title": "Unit 1 Hello!",
+    "theme": "问候、自我介绍、询问姓名、道别；学习用品词汇；26个字母",
+    "textbook_pages": "2-11",
+    "pdf_pages": "7-16",
+    "source_pdf": "C:\\Users\\Administrator\\Desktop\\义务教育教科书·英语（PEP）（三年级起点）三年级上册.pdf",
+    "period_plan": "主流教案6课时：A talk / A learn / A sing / B talk / B learn / B read+check+Story time",
+    "stats": {
+      "lessons": 6,
+      "periods": 6,
+      "modules": 11,
+      "questions": 55
+    },
+    "lessons": [
+      {
+        "lesson_no": 1,
+        "part": "A",
+        "pages": "4",
+        "title": "A Let’s talk & Let’s play：问候与自我介绍",
+        "aliases": [
+          "A部分对话",
+          "第一课时",
+          "Let’s talk",
+          "打招呼",
+          "Hello",
+          "Hi",
+          "自我介绍",
+          "I'm"
+        ],
+        "periods": [
+          {
+            "period_no": 1,
+            "title": "第1课时：问候与自我介绍",
+            "modules": [
+              {
+                "name": "打招呼 Hello / Hi",
+                "knowledge": [
+                  "Hello! / Hi! 用于见面打招呼，相当于“你好”。",
+                  "Hi 比 Hello 更随意，朋友之间常用。",
+                  "别人对你说 Hello/Hi，回应也用 Hello/Hi。",
+                  "Goodbye/Bye 是分别时说的，不能用来打招呼。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "跟我读一遍：Hello!",
+                    "answer": "Hello",
+                    "accept": [
+                      "hello"
+                    ],
+                    "explanation": "Hello 是最常用的打招呼用语，意思是“你好”。",
+                    "hint": "听清楚，大声说：Hello!",
+                    "weak_tag": "问候语跟读",
+                    "remediation": "再听一遍录音，模仿语音语调跟读 Hello 三遍。",
+                    "screen_assist": "屏显 Hello 单词卡与笑脸图（可不看）。",
+                    "voice_note": "语音转写应为 hello；说 hi 判模糊并肯定其也是问候语。",
+                    "id": "EN-G3S-U1-L01-P1-M1-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "见到好朋友想打招呼，除了 Hello，还可以说哪个更随意的词？",
+                    "answer": "Hi",
+                    "accept": [
+                      "hi"
+                    ],
+                    "explanation": "Hi 比 Hello 更随意，好朋友之间常说 Hi!",
+                    "hint": "想一想，比 Hello 短一点的那个词。",
+                    "weak_tag": "问候语辨析",
+                    "remediation": "对比读 Hello / Hi，说说分别什么时候用。",
+                    "screen_assist": "屏显 Hello 与 Hi 两张单词卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L01-P1-M1-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "早上在校门口遇到同学，想打招呼应该说什么？A. Goodbye! B. Thank you! C. Hello!",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "Hello!"
+                    ],
+                    "explanation": "见面打招呼用 Hello 或 Hi；Goodbye 是分别时说的，Thank you 是谢谢。",
+                    "hint": "打招呼是见面还是分别的时候？",
+                    "weak_tag": "情景问候",
+                    "remediation": "用 Hello / Hi / Goodbye 各说一个情景句。",
+                    "screen_assist": "屏显校门口情景图（可不看，选项已口播）。",
+                    "voice_note": "说字母 C 或 Hello 都算对。",
+                    "options": {
+                      "A": "Goodbye!",
+                      "B": "Thank you!",
+                      "C": "Hello!"
+                    },
+                    "id": "EN-G3S-U1-L01-P1-M1-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "judge",
+                    "stem": "判断对错：和好朋友分别的时候，我们说“Hello!”。",
+                    "answer": "错",
+                    "accept": [
+                      "错",
+                      "不对",
+                      "错误",
+                      "false",
+                      "no"
+                    ],
+                    "explanation": "分别时要说 Goodbye 或 Bye，Hello 是见面打招呼用的。",
+                    "hint": "分别的时候挥挥手说什么？",
+                    "weak_tag": "问候与道别混淆",
+                    "remediation": "把 Hello / Goodbye 分别配到“见面”“分别”两个情景里说一说。",
+                    "screen_assist": "屏显见面与分别两幅小图（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L01-P1-M1-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "现在假装我是你的新同学，我对你说“Hello!”，请你回应我，再用英文说说你的名字。",
+                    "answer": "开放：Hello/Hi + I’m …（名字）",
+                    "accept": [
+                      "hello",
+                      "hi",
+                      "i'm",
+                      "my name"
+                    ],
+                    "explanation": "示例：Hello! I’m Chen Jie. 先回应问候，再介绍自己。",
+                    "hint": "先说 Hello，再说 I’m 加你的名字。",
+                    "weak_tag": "问候+自我介绍连用",
+                    "remediation": "和家长玩“新朋友见面”游戏，完整说一轮。",
+                    "screen_assist": "屏显对话气泡 Hello! → I’m …（可不看）。",
+                    "voice_note": "开放题：需听到问候语和 I’m/My name’s 自我介绍两个要点。",
+                    "id": "EN-G3S-U1-L01-P1-M1-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 1,
+                "id": "EN-G3S-U1-L01-P1-M1"
+              },
+              {
+                "name": "自我介绍 I’m …",
+                "knowledge": [
+                  "I’m = I am，意思是“我是”。",
+                  "I’m + 名字，用来介绍自己：I’m Mike. / I’m Wu Binbin.",
+                  "也可以用 My name’s + 名字。",
+                  "课本人物：Mike、Wu Binbin、Chen Jie、Sarah、John、Liu Xin、Miss White（老师）、Zoom（熊）、Zip（松鼠）。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "跟我读一遍：I’m Mike.",
+                    "answer": "I'm Mike",
+                    "accept": [
+                      "i'm mike",
+                      "im mike"
+                    ],
+                    "explanation": "I’m Mike 意思是“我是迈克”，I’m 是 I am 的缩写。",
+                    "hint": "注意 I’m 的发音，跟读一遍。",
+                    "weak_tag": "自我介绍跟读",
+                    "remediation": "跟读 I’m Mike / I’m Sarah 各两遍。",
+                    "screen_assist": "屏显 Mike 头像与句子卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L01-P1-M2-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "complete",
+                    "stem": "口头补全句子：你叫陈杰，用英文说“我是陈杰”——I’m ___.",
+                    "answer": "Chen Jie",
+                    "accept": [
+                      "chen jie",
+                      "chenjie"
+                    ],
+                    "explanation": "I’m 后面直接加名字：I’m Chen Jie.",
+                    "hint": "I’m 后面说你的名字。",
+                    "weak_tag": "I’m 句型",
+                    "remediation": "用 I’m 说说自己和其他家人的名字。",
+                    "screen_assist": "屏显句子卡 I’m ___.（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L01-P1-M2-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "oral",
+                    "stem": "你想告诉新朋友你叫吴斌斌，用英文完整怎么说？",
+                    "answer": "I'm Wu Binbin.",
+                    "accept": [
+                      "i'm wu binbin",
+                      "im wu binbin",
+                      "my name's wu binbin",
+                      "my names wu binbin"
+                    ],
+                    "explanation": "可以说 I’m Wu Binbin. 也可以说 My name’s Wu Binbin.",
+                    "hint": "用 I’m 开头试试。",
+                    "weak_tag": "自我介绍表达",
+                    "remediation": "把 I’m … 和 My name’s … 两种说法各说一遍。",
+                    "screen_assist": "屏显 Wu Binbin 头像（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L01-P1-M2-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "choice",
+                    "stem": "听句子说意思：“Hi, I’m Sarah.” 是什么意思？A. 你好，我是萨拉。 B. 再见，萨拉。 C. 你叫什么名字？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "你好，我是萨拉。"
+                    ],
+                    "explanation": "Hi 是你好，I’m Sarah 是我是萨拉，合起来是“你好，我是萨拉”。",
+                    "hint": "I’m 是“我是”还是“你是”？",
+                    "weak_tag": "句子理解",
+                    "remediation": "听 I’m … 句子说中文意思，练三句。",
+                    "screen_assist": "屏显 Sarah 头像（可不看，选项已口播）。",
+                    "voice_note": "说字母 A 或“你好，我是萨拉”都算对。",
+                    "options": {
+                      "A": "你好，我是萨拉。",
+                      "B": "再见，萨拉。",
+                      "C": "你叫什么名字？"
+                    },
+                    "id": "EN-G3S-U1-L01-P1-M2-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "用英文完整介绍自己：先打招呼，再说自己的名字，最后问问对方的名字。",
+                    "answer": "开放：Hello! I’m …. What’s your name?",
+                    "accept": [
+                      "hello",
+                      "hi",
+                      "i'm",
+                      "what's your name",
+                      "whats your name"
+                    ],
+                    "explanation": "示例：Hello! I’m Li Ming. What’s your name? 三步：问候→介绍→询问。",
+                    "hint": "一步一步来：Hello → I’m … → What’s your name?",
+                    "weak_tag": "完整交际",
+                    "remediation": "和家长完整演一遍“认识新朋友”对话。",
+                    "screen_assist": "屏显三步流程图（可不看）。",
+                    "voice_note": "开放题：问候、自我介绍、询问姓名三个要点齐全才算熟练。",
+                    "id": "EN-G3S-U1-L01-P1-M2-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 2,
+                "id": "EN-G3S-U1-L01-P1-M2"
+              }
+            ],
+            "id": "EN-G3S-U1-L01-P1"
+          }
+        ],
+        "id": "EN-G3S-U1-L01"
+      },
+      {
+        "lesson_no": 2,
+        "part": "A",
+        "pages": "5",
+        "title": "A Let’s learn & Let’s chant：文具词汇（一）",
+        "aliases": [
+          "第二课时",
+          "文具单词",
+          "ruler",
+          "pencil",
+          "eraser",
+          "crayon",
+          "I have",
+          "Let’s learn"
+        ],
+        "periods": [
+          {
+            "period_no": 1,
+            "title": "第2课时：文具词汇与 I have 句型",
+            "modules": [
+              {
+                "name": "文具词 ruler / pencil / eraser / crayon",
+                "knowledge": [
+                  "ruler 尺子；pencil 铅笔；eraser 橡皮；crayon 蜡笔。",
+                  "四个词都要求听、说、认读。",
+                  "eraser 以元音音素开头，前面用 an：an eraser。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "听我说单词，说中文意思：ruler.",
+                    "answer": "尺子",
+                    "accept": [
+                      "尺子",
+                      "直尺"
+                    ],
+                    "explanation": "ruler 是尺子，用来画直线、量长度。",
+                    "hint": "想想文具盒里直直的、能量长度的东西。",
+                    "weak_tag": "词义识记",
+                    "remediation": "拿出实物尺子，边指边说 ruler 三遍。",
+                    "screen_assist": "屏显尺子图片与单词卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L02-P1-M1-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "“铅笔”用英文怎么说？",
+                    "answer": "pencil",
+                    "accept": [
+                      "pencil"
+                    ],
+                    "explanation": "pencil 是铅笔，写字画画用的。",
+                    "hint": "注意 pen 是钢笔，铅笔多一个音节。",
+                    "weak_tag": "中英互译",
+                    "remediation": "pencil / pen 对比读，说说区别。",
+                    "screen_assist": "屏显铅笔图片（可不看）。",
+                    "voice_note": "语音转写应为 pencil；说 pen 判模糊并提示区别。",
+                    "id": "EN-G3S-U1-L02-P1-M1-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "我说一个词，选出它的中文意思：eraser. A. 蜡笔 B. 橡皮 C. 尺子",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "橡皮"
+                    ],
+                    "explanation": "eraser 是橡皮，擦铅笔字用的。",
+                    "hint": "写错字用什么擦？",
+                    "weak_tag": "词义辨析",
+                    "remediation": "eraser / crayon 卡片配对游戏。",
+                    "screen_assist": "屏显橡皮图片（可不看，选项已口播）。",
+                    "voice_note": "说字母 B 或“橡皮”都算对。",
+                    "options": {
+                      "A": "蜡笔",
+                      "B": "橡皮",
+                      "C": "尺子"
+                    },
+                    "id": "EN-G3S-U1-L02-P1-M1-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "oral",
+                    "stem": "我说中文你快速说英文，两个词：蜡笔、橡皮。",
+                    "answer": "crayon, eraser",
+                    "accept": [
+                      "crayon",
+                      "eraser"
+                    ],
+                    "explanation": "蜡笔是 crayon，橡皮是 eraser。",
+                    "hint": "蜡笔画画，橡皮擦字。",
+                    "weak_tag": "词汇快速提取",
+                    "remediation": "家长说中文孩子抢答英文，四个文具词轮流练。",
+                    "screen_assist": "屏显四张文具单词卡（可不看）。",
+                    "voice_note": "两个词都说对才算熟练；只对一个判模糊。",
+                    "id": "EN-G3S-U1-L02-P1-M1-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "打开你的文具盒，拿出一件文具，用英文说“我有一……”。",
+                    "answer": "开放：I have a pencil/ruler/crayon. 或 I have an eraser.",
+                    "accept": [
+                      "i have a",
+                      "i have an"
+                    ],
+                    "explanation": "示例：I have a pencil. / I have an eraser. 注意 eraser 前用 an。",
+                    "hint": "用 I have 开头，后面加文具的英文。",
+                    "weak_tag": "句型运用",
+                    "remediation": "把文具盒里的东西逐件用 I have … 介绍。",
+                    "screen_assist": "屏显 I have a/an … 句子卡（可不看）。",
+                    "voice_note": "开放题：I have 句型正确且文具词与实物一致；eraser 前用 an 是加分点。",
+                    "id": "EN-G3S-U1-L02-P1-M1-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 1,
+                "id": "EN-G3S-U1-L02-P1-M1"
+              },
+              {
+                "name": "I have a/an … 与 Me too!",
+                "knowledge": [
+                  "I have a + 文具：I have a ruler. 我有一把尺子。",
+                  "I have an + 元音音素开头的词：I have an eraser.",
+                  "Me too! 意思是“我也是/我也有”，表示和别人一样。",
+                  "Let’s chant 节奏：I have a ruler. Me too!"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "跟我读一遍：I have a ruler.",
+                    "answer": "I have a ruler.",
+                    "accept": [
+                      "i have a ruler"
+                    ],
+                    "explanation": "I have a ruler 意思是“我有一把尺子”。",
+                    "hint": "have 是“有”，跟读整句。",
+                    "weak_tag": "句型跟读",
+                    "remediation": "跟读 I have a ruler / I have a pencil 各两遍。",
+                    "screen_assist": "屏显句子卡与尺子图（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L02-P1-M2-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "complete",
+                    "stem": "口头补全句子：我有一块橡皮——I have ___ eraser.",
+                    "answer": "an",
+                    "accept": [
+                      "an"
+                    ],
+                    "explanation": "eraser 以元音音素开头，前面要用 an，不用 a。",
+                    "hint": "橡皮 eraser 开头是元音，用 a 还是 an？",
+                    "weak_tag": "a/an 辨析",
+                    "remediation": "对比说 a ruler / an eraser，体会区别。",
+                    "screen_assist": "屏显 a / an 两张卡片（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L02-P1-M2-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "“我有一支蜡笔”英文怎么说？A. I have a crayon. B. I have an crayon. C. I have crayon.",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "I have a crayon."
+                    ],
+                    "explanation": "crayon 以辅音音素开头，用 a：I have a crayon.",
+                    "hint": "蜡笔 crayon 开头是辅音还是元音？",
+                    "weak_tag": "a/an 运用",
+                    "remediation": "把四个文具词分别放进 I have a/an … 说一遍。",
+                    "screen_assist": "屏显三个选项句子卡（可不看，选项已口播）。",
+                    "voice_note": "说字母 A 或完整句子都算对。",
+                    "options": {
+                      "A": "I have a crayon.",
+                      "B": "I have an crayon.",
+                      "C": "I have crayon."
+                    },
+                    "id": "EN-G3S-U1-L02-P1-M2-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "oral",
+                    "stem": "我说“I have a pencil.”，你也有铅笔，用英文说“我也有！”",
+                    "answer": "Me too!",
+                    "accept": [
+                      "me too"
+                    ],
+                    "explanation": "Me too! 表示“我也是/我也有”，是歌谣里的固定回应。",
+                    "hint": "两个字，表示“我也是”。",
+                    "weak_tag": "交际回应",
+                    "remediation": "和家长玩 I have … / Me too! 接龙。",
+                    "screen_assist": "屏显 Me too! 句子卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L02-P1-M2-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "用英文说两句话：你有一把尺子，我有一块橡皮。",
+                    "answer": "I have a ruler. I have an eraser.",
+                    "accept": [
+                      "i have a ruler",
+                      "i have an eraser"
+                    ],
+                    "explanation": "I have a ruler. I have an eraser. 注意 ruler 前用 a，eraser 前用 an。",
+                    "hint": "先说尺子，再说橡皮，注意 a 和 an。",
+                    "weak_tag": "句型综合",
+                    "remediation": "换不同文具再编两组句子说一说。",
+                    "screen_assist": "屏显两句示范（可不看）。",
+                    "voice_note": "两句齐全且 a/an 正确才算熟练。",
+                    "id": "EN-G3S-U1-L02-P1-M2-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 2,
+                "id": "EN-G3S-U1-L02-P1-M2"
+              }
+            ],
+            "id": "EN-G3S-U1-L02-P1"
+          }
+        ],
+        "id": "EN-G3S-U1-L02"
+      },
+      {
+        "lesson_no": 3,
+        "part": "A",
+        "pages": "6",
+        "title": "A Let’s sing & Let’s find out：字母与字母歌",
+        "aliases": [
+          "第三课时",
+          "字母",
+          "ABC song",
+          "字母歌",
+          "Let’s sing",
+          "26个字母"
+        ],
+        "periods": [
+          {
+            "period_no": 1,
+            "title": "第3课时：26个字母与字母歌",
+            "modules": [
+              {
+                "name": "26 个字母与 ABC song",
+                "knowledge": [
+                  "英语字母表共 26 个字母，从 A 到 Z。",
+                  "每个字母有大写和小写两种形式，如 Aa、Bb、Cc。",
+                  "本单元 Let’s sing 学唱 ABC song（字母歌）。",
+                  "Let’s find out：在生活里找字母（如衣服尺码、标志）。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "英语字母表一共有多少个字母？",
+                    "answer": "26",
+                    "accept": [
+                      "26",
+                      "二十六"
+                    ],
+                    "explanation": "英语字母表一共 26 个字母，从 A 到 Z。",
+                    "hint": "跟着字母歌数一数。",
+                    "weak_tag": "字母常识",
+                    "remediation": "唱一遍字母歌，边唱边数。",
+                    "screen_assist": "屏显 26 个字母表（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L03-P1-M1-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "本单元学的字母歌，英文名字叫什么？",
+                    "answer": "ABC song",
+                    "accept": [
+                      "abc song",
+                      "abc"
+                    ],
+                    "explanation": "字母歌叫 ABC song，唱的就是 26 个字母。",
+                    "hint": "歌名就是开头三个字母加 song。",
+                    "weak_tag": "字母歌",
+                    "remediation": "完整唱一遍 ABC song。",
+                    "screen_assist": "屏显 ABC song 歌名卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L03-P1-M1-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "complete",
+                    "stem": "按顺序接着说：A B C D E F ___",
+                    "answer": "G",
+                    "accept": [
+                      "g"
+                    ],
+                    "explanation": "字母顺序 A B C D E F G，F 后面是 G。",
+                    "hint": "唱字母歌，F 后面唱什么？",
+                    "weak_tag": "字母顺序",
+                    "remediation": "从 A 说到 G，再从 G 倒着说回 A。",
+                    "screen_assist": "屏显字母条 A–G（可不看）。",
+                    "voice_note": "语音转写应为 g；说中文“居”判模糊并提示说字母。",
+                    "id": "EN-G3S-U1-L03-P1-M1-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "choice",
+                    "stem": "小写字母 b 对应的大写字母是哪个？A. D B. B C. P",
+                    "answer": "B",
+                    "accept": [
+                      "B"
+                    ],
+                    "explanation": "b 的大写是 B。注意 b 和 d、p 形状容易混。",
+                    "hint": "b 的大写和它长得像不像？",
+                    "weak_tag": "大小写配对",
+                    "remediation": "把 b d p q 四个易混字母的大写小写配一配、读一读。",
+                    "screen_assist": "屏显 b/d/p 字母卡（可不看，选项已口播）。",
+                    "voice_note": "说字母 B 或“大写B”都算对。",
+                    "options": {
+                      "A": "D",
+                      "B": "B",
+                      "C": "P"
+                    },
+                    "id": "EN-G3S-U1-L03-P1-M1-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "从 A 开始，按顺序说出前 10 个字母。",
+                    "answer": "A B C D E F G H I J",
+                    "accept": [
+                      "abcdefghij",
+                      "a b c d e f g h i j"
+                    ],
+                    "explanation": "前 10 个字母：A B C D E F G H I J。",
+                    "hint": "慢慢来，跟着字母歌的调子说。",
+                    "weak_tag": "字母顺序输出",
+                    "remediation": "计时挑战：10 秒内说完前 10 个字母。",
+                    "screen_assist": "屏显字母表前 10 个（可不看）。",
+                    "voice_note": "顺序正确且 10 个齐全才算熟练；漏一个判模糊。",
+                    "id": "EN-G3S-U1-L03-P1-M1-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 1,
+                "id": "EN-G3S-U1-L03-P1-M1"
+              }
+            ],
+            "id": "EN-G3S-U1-L03-P1"
+          }
+        ],
+        "id": "EN-G3S-U1-L03"
+      },
+      {
+        "lesson_no": 4,
+        "part": "B",
+        "pages": "7",
+        "title": "B Let’s talk & Let’s play：询问姓名与道别",
+        "aliases": [
+          "第四课时",
+          "B部分对话",
+          "What’s your name",
+          "询问姓名",
+          "Goodbye",
+          "Bye",
+          "道别"
+        ],
+        "periods": [
+          {
+            "period_no": 1,
+            "title": "第4课时：询问姓名与道别",
+            "modules": [
+              {
+                "name": "询问姓名 What’s your name?",
+                "knowledge": [
+                  "What’s your name? 意思是“你叫什么名字？”。",
+                  "回答：My name’s + 名字，或 I’m + 名字。",
+                  "对话示例：—What’s your name? —My name’s John.",
+                  "your 意思是“你（们）的”，只要求听、说。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "跟我读一遍：What’s your name?",
+                    "answer": "What's your name?",
+                    "accept": [
+                      "what's your name",
+                      "whats your name"
+                    ],
+                    "explanation": "What’s your name? 是问对方名字的常用句。",
+                    "hint": "注意 what’s 和 your 的发音，跟读整句。",
+                    "weak_tag": "问句跟读",
+                    "remediation": "跟读三遍，再对着玩具娃娃问一问。",
+                    "screen_assist": "屏显句子卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L04-P1-M1-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "“What’s your name?”是什么意思？",
+                    "answer": "你叫什么名字",
+                    "accept": [
+                      "你叫什么名字",
+                      "你的名字是什么",
+                      "你叫什么"
+                    ],
+                    "explanation": "这句话用来询问对方的名字。",
+                    "hint": "name 是名字，your 是你的。",
+                    "weak_tag": "句义理解",
+                    "remediation": "听句子说中文，练 What’s your name / I’m … 两句。",
+                    "screen_assist": "屏显中文句卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L04-P1-M1-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "complete",
+                    "stem": "我问你答：What’s your name? 你叫 Lily，用英文回答——My name’s ___.",
+                    "answer": "Lily",
+                    "accept": [
+                      "lily",
+                      "i'm lily",
+                      "im lily"
+                    ],
+                    "explanation": "回答 My name’s Lily. 或 I’m Lily. 都可以。",
+                    "hint": "My name’s 后面说名字。",
+                    "weak_tag": "问答配对",
+                    "remediation": "和家长互换角色问答三遍。",
+                    "screen_assist": "屏显 Lily 头像与答句卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L04-P1-M1-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "choice",
+                    "stem": "别人问“What’s your name?”，合适的回答是？A. Goodbye! B. I have a pen. C. My name’s John.",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "My name’s John."
+                    ],
+                    "explanation": "问名字就答名字：My name’s John. Goodbye 是道别，I have a pen 是说有钢笔。",
+                    "hint": "问什么答什么，名字怎么答？",
+                    "weak_tag": "情景应答",
+                    "remediation": "把问句和三个答句配一配，说说为什么。",
+                    "screen_assist": "屏显三个答句卡（可不看，选项已口播）。",
+                    "voice_note": "说字母 C 或完整答句都算对。",
+                    "options": {
+                      "A": "Goodbye!",
+                      "B": "I have a pen.",
+                      "C": "My name’s John."
+                    },
+                    "id": "EN-G3S-U1-L04-P1-M1-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "完整对话：我先问“What’s your name?”，你回答自己的名字，再反过来问我。",
+                    "answer": "开放：My name’s …. What’s your name? / And you?",
+                    "accept": [
+                      "my name",
+                      "i'm",
+                      "what's your name",
+                      "whats your name",
+                      "and you"
+                    ],
+                    "explanation": "示例：My name’s Chen Jie. What’s your name? 先答再问，交际才完整。",
+                    "hint": "答完名字，别忘了把问题抛回来。",
+                    "weak_tag": "双向交际",
+                    "remediation": "和家长完整演一轮互相认识。",
+                    "screen_assist": "屏显对话流程图（可不看）。",
+                    "voice_note": "开放题：回答名字+反问对方两个要点齐全才算熟练。",
+                    "id": "EN-G3S-U1-L04-P1-M1-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 1,
+                "id": "EN-G3S-U1-L04-P1-M1"
+              },
+              {
+                "name": "道别 Goodbye / Bye",
+                "knowledge": [
+                  "Goodbye! / Bye! 用于分别，意思是“再见”。",
+                  "Bye 更短更随意，可以说 Bye, Miss White!",
+                  "Miss White 是老师；称呼放在道别语后面。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "跟我读一遍：Goodbye!",
+                    "answer": "Goodbye",
+                    "accept": [
+                      "goodbye"
+                    ],
+                    "explanation": "Goodbye 是“再见”，分别时说。",
+                    "hint": "good 加 bye，跟读一遍。",
+                    "weak_tag": "道别语跟读",
+                    "remediation": "跟读 Goodbye / Bye 各两遍。",
+                    "screen_assist": "屏显 Goodbye 单词卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L04-P1-M2-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "放学和老师说再见，除了 Goodbye，还可以说哪个更短的词？",
+                    "answer": "Bye",
+                    "accept": [
+                      "bye",
+                      "bye-bye",
+                      "byebye"
+                    ],
+                    "explanation": "Bye 更短更随意，Bye, Miss White! 就是和怀特老师说再见。",
+                    "hint": "比 Goodbye 短，bye 开头。",
+                    "weak_tag": "道别语辨析",
+                    "remediation": "Goodbye / Bye 各配一个情景说一说。",
+                    "screen_assist": "屏显 Bye 单词卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L04-P1-M2-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "放学离开学校时应该说什么？A. Hello! B. Goodbye! C. What’s your name?",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "Goodbye!"
+                    ],
+                    "explanation": "离开时道别说 Goodbye 或 Bye；Hello 是见面打招呼。",
+                    "hint": "离开学校是见面还是分别？",
+                    "weak_tag": "情景道别",
+                    "remediation": "把 Hello / Goodbye / What’s your name 配到正确情景。",
+                    "screen_assist": "屏显放学情景图（可不看，选项已口播）。",
+                    "voice_note": "说字母 B 或 Goodbye 都算对。",
+                    "options": {
+                      "A": "Hello!",
+                      "B": "Goodbye!",
+                      "C": "What’s your name?"
+                    },
+                    "id": "EN-G3S-U1-L04-P1-M2-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "judge",
+                    "stem": "判断对错：Miss White 是老师，和她说再见可以说“Bye, Miss White!”",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "是的",
+                      "true",
+                      "yes"
+                    ],
+                    "explanation": "Bye, Miss White! 是教材里的原句，道别语+称呼，正确。",
+                    "hint": "教材里 Zoom 他们就是这么说的。",
+                    "weak_tag": "道别语运用",
+                    "remediation": "用 Bye, … 和不同人物（妈妈/老师/同学）道别说一说。",
+                    "screen_assist": "屏显 Miss White 头像（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L04-P1-M2-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "情景表演：放学了，先跟老师说再见，再跟同学说再见，用英文说两句。",
+                    "answer": "开放：Goodbye, Miss White! Bye!",
+                    "accept": [
+                      "goodbye",
+                      "bye"
+                    ],
+                    "explanation": "示例：Goodbye, Miss White! Bye, Wu Binbin! 两句道别，称呼可换。",
+                    "hint": "一句给老师，一句给同学。",
+                    "weak_tag": "连续交际",
+                    "remediation": "演一演放学道别，加上挥手动作。",
+                    "screen_assist": "屏显放学情景图（可不看）。",
+                    "voice_note": "开放题：两句道别语齐全、对象清楚才算熟练。",
+                    "id": "EN-G3S-U1-L04-P1-M2-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 2,
+                "id": "EN-G3S-U1-L04-P1-M2"
+              }
+            ],
+            "id": "EN-G3S-U1-L04-P1"
+          }
+        ],
+        "id": "EN-G3S-U1-L04"
+      },
+      {
+        "lesson_no": 5,
+        "part": "B",
+        "pages": "8",
+        "title": "B Let’s learn & Let’s do：文具词汇（二）与课堂指令",
+        "aliases": [
+          "第五课时",
+          "bag",
+          "pen",
+          "pencil box",
+          "book",
+          "Let’s do",
+          "课堂指令",
+          "Open your book"
+        ],
+        "periods": [
+          {
+            "period_no": 1,
+            "title": "第5课时：文具词汇与听做指令",
+            "modules": [
+              {
+                "name": "文具词 bag / pen / pencil box / book",
+                "knowledge": [
+                  "bag 包；pen 钢笔；pencil box 铅笔盒；book 书。",
+                  "加上 A 部分的 ruler / pencil / eraser / crayon，共 8 个文具词，都要求听、说、认读。",
+                  "pencil box 是两个词合起来的复合词。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "听我说单词，说中文意思：book.",
+                    "answer": "书",
+                    "accept": [
+                      "书",
+                      "书本"
+                    ],
+                    "explanation": "book 是书，open your book 就是打开你的书。",
+                    "hint": "课堂上天天都要打开它。",
+                    "weak_tag": "词义识记",
+                    "remediation": "拿起书边指边说 book 三遍。",
+                    "screen_assist": "屏显书本图片（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L05-P1-M1-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "“钢笔”用英文怎么说？",
+                    "answer": "pen",
+                    "accept": [
+                      "pen"
+                    ],
+                    "explanation": "pen 是钢笔。注意和铅笔 pencil 区分。",
+                    "hint": "比 pencil 短的那个词。",
+                    "weak_tag": "中英互译",
+                    "remediation": "pen / pencil 对比读并说中文。",
+                    "screen_assist": "屏显钢笔图片（可不看）。",
+                    "voice_note": "说 pencil 判模糊并提示：pencil 是铅笔。",
+                    "id": "EN-G3S-U1-L05-P1-M1-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "pencil box 是什么意思？A. 铅笔盒 B. 书包 C. 蜡笔",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "铅笔盒"
+                    ],
+                    "explanation": "pencil 是铅笔，box 是盒子，pencil box 就是铅笔盒。",
+                    "hint": "pencil 加 box，装铅笔的盒子。",
+                    "weak_tag": "复合词理解",
+                    "remediation": "说说 pencil box 里能装哪些文具（用英文）。",
+                    "screen_assist": "屏显铅笔盒图片（可不看，选项已口播）。",
+                    "voice_note": "说字母 A 或“铅笔盒”都算对。",
+                    "options": {
+                      "A": "铅笔盒",
+                      "B": "书包",
+                      "C": "蜡笔"
+                    },
+                    "id": "EN-G3S-U1-L05-P1-M1-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "oral",
+                    "stem": "我说中文你快速说英文，两个词：书包、书。",
+                    "answer": "bag, book",
+                    "accept": [
+                      "bag",
+                      "book"
+                    ],
+                    "explanation": "书包是 bag，书是 book。",
+                    "hint": "背在肩上的是 bag，捧在手里的是 book。",
+                    "weak_tag": "词汇快速提取",
+                    "remediation": "8 个文具词中英抢答游戏。",
+                    "screen_assist": "屏显单词卡（可不看）。",
+                    "voice_note": "两个词都说对才算熟练；只对一个判模糊。",
+                    "id": "EN-G3S-U1-L05-P1-M1-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "用英文说说你的书包里有什么，至少说出两样文具。",
+                    "answer": "开放：I have a book. I have a pen. 等",
+                    "accept": [
+                      "i have a",
+                      "i have an"
+                    ],
+                    "explanation": "示例：I have a book. I have a pencil box. 用 I have … 连说两样。",
+                    "hint": "用 I have 开头，一样一样说。",
+                    "weak_tag": "真实表达",
+                    "remediation": "整理书包，边拿边用英文介绍。",
+                    "screen_assist": "屏显书包透视图（可不看）。",
+                    "voice_note": "开放题：两样文具词正确、句型正确才算熟练。",
+                    "id": "EN-G3S-U1-L05-P1-M1-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 1,
+                "id": "EN-G3S-U1-L05-P1-M1"
+              },
+              {
+                "name": "课堂指令 Open / Show / Close / Carry",
+                "knowledge": [
+                  "Open your pencil box. 打开你的铅笔盒。",
+                  "Show me your pen. 给我看看你的钢笔。",
+                  "Close your book. 合上你的书。",
+                  "Carry your bag. 背上你的包。",
+                  "Let’s do：听指令做动作；no 和 your 只要求听、说。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "听指令说中文意思：Open your book.",
+                    "answer": "打开你的书",
+                    "accept": [
+                      "打开你的书",
+                      "打开书"
+                    ],
+                    "explanation": "Open 是打开，Open your book 就是打开你的书。",
+                    "hint": "open 是开还是关？",
+                    "weak_tag": "指令理解",
+                    "remediation": "听 Open / Close 指令说中文并做动作。",
+                    "screen_assist": "屏显打开的书图片（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L05-P1-M2-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "“合上你的书”用英文怎么说？",
+                    "answer": "Close your book.",
+                    "accept": [
+                      "close your book"
+                    ],
+                    "explanation": "Close 是合上、关上，Close your book 是合上你的书。",
+                    "hint": "合上 close，和 open 相反。",
+                    "weak_tag": "指令表达",
+                    "remediation": "Open / Close your book 边说边做。",
+                    "screen_assist": "屏显合上的书图片（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L05-P1-M2-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "我说“Show me your pen.”，你应该做什么？A. 背上书包 B. 打开铅笔盒 C. 给我看你的钢笔",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "给我看你的钢笔"
+                    ],
+                    "explanation": "Show me … 是“给我看看……”，Show me your pen 就是把钢笔给我看。",
+                    "hint": "show 是展示、给别人看。",
+                    "weak_tag": "指令辨析",
+                    "remediation": "四个指令连起来听做一遍。",
+                    "screen_assist": "屏显三幅动作图（可不看，选项已口播）。",
+                    "voice_note": "说字母 C 或“给我看你的钢笔”都算对。",
+                    "options": {
+                      "A": "背上书包",
+                      "B": "打开铅笔盒",
+                      "C": "给我看你的钢笔"
+                    },
+                    "id": "EN-G3S-U1-L05-P1-M2-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "action",
+                    "stem": "我说中文，你说英文指令并做动作：“打开你的铅笔盒”。",
+                    "answer": "Open your pencil box.",
+                    "accept": [
+                      "open your pencil box"
+                    ],
+                    "explanation": "Open your pencil box. 打开你的铅笔盒。说对指令并做出动作。",
+                    "hint": "打开 open，铅笔盒 pencil box。",
+                    "weak_tag": "说做结合",
+                    "remediation": "四个指令各说一遍并做动作，家长检查。",
+                    "screen_assist": "屏显铅笔盒图片（可不看）。",
+                    "voice_note": "判分只看口述英文指令；动作由家长或摄像头观察，作为附加反馈。",
+                    "id": "EN-G3S-U1-L05-P1-M2-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "你来当小老师：用英文发出两个课堂指令，让家长或机器人做动作。",
+                    "answer": "开放：Open your book. Show me your pen. 等",
+                    "accept": [
+                      "open your",
+                      "show me your",
+                      "close your",
+                      "carry your"
+                    ],
+                    "explanation": "示例：Open your book. Close your book. 指令说清楚，对方才能做对。",
+                    "hint": "从 Open / Show / Close / Carry 里挑两个。",
+                    "weak_tag": "指令输出",
+                    "remediation": "当小老师发令，家长做动作，互换角色。",
+                    "screen_assist": "屏显四个指令卡（可不看）。",
+                    "voice_note": "开放题：两个指令结构正确（动词+your/me+文具）才算熟练。",
+                    "id": "EN-G3S-U1-L05-P1-M2-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 2,
+                "id": "EN-G3S-U1-L05-P1-M2"
+              }
+            ],
+            "id": "EN-G3S-U1-L05-P1"
+          }
+        ],
+        "id": "EN-G3S-U1-L05"
+      },
+      {
+        "lesson_no": 6,
+        "part": "B+C",
+        "pages": "9-11",
+        "title": "B Start to read · Let’s check · C Story time：认读检测与故事",
+        "aliases": [
+          "第六课时",
+          "Start to read",
+          "Let’s check",
+          "Story time",
+          "故事",
+          "Zoom",
+          "Zip",
+          "认读"
+        ],
+        "periods": [
+          {
+            "period_no": 1,
+            "title": "第6课时：认读检测与故事时间",
+            "modules": [
+              {
+                "name": "单词认读与检测任务",
+                "knowledge": [
+                  "Start to read：Read and count 数单词出现次数；Circle the same letters 找相同字母。",
+                  "Let’s check：Look and match 看图配对；Listen and number 听音标序号。",
+                  "8 个文具词要能听、说、认读；注意单词的首字母。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "单词 pen 的第一个字母是什么？",
+                    "answer": "p",
+                    "accept": [
+                      "p"
+                    ],
+                    "explanation": "pen 以字母 p 开头。",
+                    "hint": "拼一拼：p-e-n。",
+                    "weak_tag": "首字母",
+                    "remediation": "说说 pencil / bag / book 的首字母。",
+                    "screen_assist": "屏显 pen 单词卡（可不看）。",
+                    "voice_note": "语音转写应为字母 p；说中文“匹”判模糊并提示说字母。",
+                    "id": "EN-G3S-U1-L06-P1-M1-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "我说单词，你按顺序说出它的前两个字母：book.",
+                    "answer": "b, o",
+                    "accept": [
+                      "bo",
+                      "b o"
+                    ],
+                    "explanation": "book 拼作 b-o-o-k，前两个字母是 b 和 o。",
+                    "hint": "慢慢拼：b…o…o…k。",
+                    "weak_tag": "字母辨认",
+                    "remediation": "口头拼读 bag / pen / book 三个词。",
+                    "screen_assist": "屏显 book 单词卡（可不看）。",
+                    "voice_note": "字母连读转写可能为 bo，算对。",
+                    "id": "EN-G3S-U1-L06-P1-M1-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "哪个单词以字母 p 开头？A. bag B. pen C. book",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "pen"
+                    ],
+                    "explanation": "pen 以 p 开头；bag 以 b 开头，book 也以 b 开头。",
+                    "hint": "拼一拼每个词的开头。",
+                    "weak_tag": "首字母辨析",
+                    "remediation": "把 8 个文具词按首字母 b / p / r / e / c 分类说一说。",
+                    "screen_assist": "屏显三个单词卡（可不看，选项已口播）。",
+                    "voice_note": "说字母 B 或 pen 都算对。",
+                    "options": {
+                      "A": "bag",
+                      "B": "pen",
+                      "C": "book"
+                    },
+                    "id": "EN-G3S-U1-L06-P1-M1-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "oral",
+                    "stem": "Let’s check 里的“Listen and number”是要我们做什么？用中文说。",
+                    "answer": "听录音给图片标序号",
+                    "accept": [
+                      "听录音标序号",
+                      "听音标号",
+                      "听录音给图片编号",
+                      "听录音编号"
+                    ],
+                    "explanation": "Listen 是听，number 是编号：听录音，按顺序给图片标序号。",
+                    "hint": "listen 听，number 号码。",
+                    "weak_tag": "检测任务理解",
+                    "remediation": "说说 Look and match 又是做什么（看图配对）。",
+                    "screen_assist": "屏显检测页截图（可不看）。",
+                    "voice_note": "开放要点：听到“听录音/听音”和“标号/编号/排序”即算对。",
+                    "id": "EN-G3S-U1-L06-P1-M1-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "把 8 个文具词分分类：哪些是“用来写字画画的笔”？用英文说出来。",
+                    "answer": "pencil, pen, crayon",
+                    "accept": [
+                      "pencil",
+                      "pen",
+                      "crayon"
+                    ],
+                    "explanation": "pencil 铅笔、pen 钢笔、crayon 蜡笔是笔；ruler 尺子、eraser 橡皮、bag 包、pencil box 铅笔盒、book 书不是。",
+                    "hint": "想一想，哪些能写出字、画出画？",
+                    "weak_tag": "词汇分类",
+                    "remediation": "再按“装东西的”和“不是装东西的”分一次类。",
+                    "screen_assist": "屏显 8 张单词卡（可不看）。",
+                    "voice_note": "三个笔类词齐全才算熟练；少一个判模糊。",
+                    "id": "EN-G3S-U1-L06-P1-M1-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 1,
+                "id": "EN-G3S-U1-L06-P1-M1"
+              },
+              {
+                "name": "Story time：Zoom 和 Zip",
+                "knowledge": [
+                  "故事人物：Zoom（熊）、Zip（松鼠）、Tutu（被猜到的名字）。",
+                  "关键句：Who’s there? 谁在那儿？/ Are you Tutu? 你是图图吗？/ No! 不是！/ Guess! 猜猜看！/ I’m Zip! 我是 Zip！",
+                  "Let’s play! 我们一起玩吧！/ Great! 太好了！",
+                  "故事用上了本单元的问候、自我介绍和询问句型。"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "qtype": "oral",
+                    "stem": "故事里和 Zoom 说话的小松鼠叫什么名字？",
+                    "answer": "Zip",
+                    "accept": [
+                      "zip"
+                    ],
+                    "explanation": "小松鼠叫 Zip，大熊叫 Zoom。",
+                    "hint": "名字和 Zoom 一样是 Z 开头。",
+                    "weak_tag": "故事人物",
+                    "remediation": "说说 Zoom 和 Zip 分别是什么动物。",
+                    "screen_assist": "屏显 Zip 与 Zoom 头像（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L06-P1-M2-Q1",
+                    "tutor_level": 1,
+                    "difficulty_label": "识记入门"
+                  },
+                  {
+                    "difficulty": 2,
+                    "qtype": "oral",
+                    "stem": "故事里“Who’s there?”是什么意思？",
+                    "answer": "谁在那儿",
+                    "accept": [
+                      "谁在那儿",
+                      "谁在那里",
+                      "是谁在那",
+                      "是谁"
+                    ],
+                    "explanation": "Who’s there? 是问“谁在那儿？”，听到声音不知道是谁时用。",
+                    "hint": "who 是谁，there 是那儿。",
+                    "weak_tag": "故事句理解",
+                    "remediation": "用 Who’s there? 和家长玩敲门猜人游戏。",
+                    "screen_assist": "屏显故事第一幅图（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L06-P1-M2-Q2",
+                    "tutor_level": 1,
+                    "difficulty_label": "基础巩固"
+                  },
+                  {
+                    "difficulty": 3,
+                    "qtype": "choice",
+                    "stem": "Zoom 问“Are you Tutu?”，对方怎么回答？A. No! B. Great! C. OK!",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "No!"
+                    ],
+                    "explanation": "对方说 No! 不是，然后让 Zoom 猜 Guess!，最后揭晓 I’m Zip!",
+                    "hint": "对方不是 Tutu，先说“不是”。",
+                    "weak_tag": "故事细节",
+                    "remediation": "按顺序说说故事里猜名字的过程。",
+                    "screen_assist": "屏显故事对话图（可不看，选项已口播）。",
+                    "voice_note": "说字母 A 或 No 都算对。",
+                    "options": {
+                      "A": "No!",
+                      "B": "Great!",
+                      "C": "OK!"
+                    },
+                    "id": "EN-G3S-U1-L06-P1-M2-Q3",
+                    "tutor_level": 2,
+                    "difficulty_label": "理解运用"
+                  },
+                  {
+                    "difficulty": 4,
+                    "qtype": "oral",
+                    "stem": "故事里知道是 Zip 后大家都很开心，“太好了/好极了”用的是故事里哪个词？",
+                    "answer": "Great",
+                    "accept": [
+                      "great"
+                    ],
+                    "explanation": "Great! 表示“太好了”，提议一起玩时说 Let’s play!，回应可以用 Great!",
+                    "hint": "G 开头，表示特别棒。",
+                    "weak_tag": "故事语言",
+                    "remediation": "用 Great! 回应别人的好提议，练两组对话。",
+                    "screen_assist": "屏显 Great! 句子卡（可不看）。",
+                    "voice_note": "",
+                    "id": "EN-G3S-U1-L06-P1-M2-Q4",
+                    "tutor_level": 2,
+                    "difficulty_label": "分析综合"
+                  },
+                  {
+                    "difficulty": 5,
+                    "qtype": "oral",
+                    "stem": "演一演这个故事：你当 Zoom，先问“谁在那儿”，再猜对方是不是 Tutu，用英文说两句。",
+                    "answer": "Who's there? Are you Tutu?",
+                    "accept": [
+                      "who's there",
+                      "whos there",
+                      "are you tutu"
+                    ],
+                    "explanation": "Who’s there? Are you Tutu? 先问再猜，就是故事里 Zoom 的做法。",
+                    "hint": "第一句 who 开头，第二句 Are you 开头。",
+                    "weak_tag": "故事表演",
+                    "remediation": "和家长分角色演完整故事，加上表情动作。",
+                    "screen_assist": "屏显故事四幅图（可不看）。",
+                    "voice_note": "两句齐全、顺序正确才算熟练。",
+                    "id": "EN-G3S-U1-L06-P1-M2-Q5",
+                    "tutor_level": 3,
+                    "difficulty_label": "迁移表达"
+                  }
+                ],
+                "module_no": 2,
+                "id": "EN-G3S-U1-L06-P1-M2"
+              }
+            ],
+            "id": "EN-G3S-U1-L06-P1"
+          }
+        ],
+        "id": "EN-G3S-U1-L06"
+      }
+    ]
+  }
+}

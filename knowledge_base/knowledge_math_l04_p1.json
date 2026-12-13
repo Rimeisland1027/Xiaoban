@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "mapping_version": "ma-g3s-u1-l04-p1-v1",
+  "lesson_id": "MA-G3S-U1-L04",
+  "period_no": 1,
+  "points": [
+    {
+      "kp_id": "math.g3s.u1.l04.m1",
+      "title": "时间单位的选择与估测",
+      "subject": "math",
+      "category": "时间单位",
+      "kind": "skill",
+      "summary": "根据事件长短选择时、分或秒，也可用熟悉的活动估计时长。"
+    },
+    {
+      "kp_id": "math.g3s.u1.l04.m2",
+      "title": "时间大小比较",
+      "subject": "math",
+      "category": "单位换算",
+      "kind": "skill",
+      "summary": "先统一时间单位，再比较时长。"
+    }
+  ],
+  "edges": [],
+  "questions": [
+    {
+      "qid": "MA-G3S-U1-L04-P1-M1-Q1",
+      "evidence": "归入原题所属能力模块：时间单位的选择与估测",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M1-Q2",
+      "evidence": "归入原题所属能力模块：时间单位的选择与估测",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M1-Q3",
+      "evidence": "归入原题所属能力模块：时间单位的选择与估测",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M1-Q4",
+      "evidence": "归入原题所属能力模块：时间单位的选择与估测",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M1-Q5",
+      "evidence": "归入原题所属能力模块：时间单位的选择与估测",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M2-Q1",
+      "evidence": "归入原题所属能力模块：时间大小比较",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M2-Q2",
+      "evidence": "归入原题所属能力模块：时间大小比较",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M2-Q3",
+      "evidence": "归入原题所属能力模块：时间大小比较",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M2-Q4",
+      "evidence": "归入原题所属能力模块：时间大小比较",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L04-P1-M2-Q5",
+      "evidence": "归入原题所属能力模块：时间大小比较",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l04.m2",
+          "weight_bp": 10000
+        }
+      ]
+    }
+  ]
+}

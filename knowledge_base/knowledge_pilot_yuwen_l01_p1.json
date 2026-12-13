@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "mapping_version": "zh-g3s-u1-l01-p1-v1",
+  "lesson_id": "YW-G3S-U1-L01",
+  "period_no": 1,
+  "points": [
+    {
+      "kp_id": "zh.g3s.u1.l01.ba",
+      "title": "“坝”的认读",
+      "subject": "chinese",
+      "category": "拼音",
+      "kind": "pronunciation",
+      "summary": "“坝”读 bà，第四声。“坪坝”的“坝”也读 bà。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.retroflex",
+      "title": "翘舌声母与“摔”",
+      "subject": "chinese",
+      "category": "拼音",
+      "kind": "pronunciation",
+      "summary": "zh、ch、sh、r 是翘舌声母。“摔”读 shuāi，声母是 sh。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.jiao",
+      "title": "“跤”的认读",
+      "subject": "chinese",
+      "category": "拼音",
+      "kind": "pronunciation",
+      "summary": "“跤”读 jiāo，第一声。“摔跤”读 shuāi jiāo。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.feng",
+      "title": "“凤”的认读",
+      "subject": "chinese",
+      "category": "拼音",
+      "kind": "pronunciation",
+      "summary": "“凤”读 fèng，第四声。“凤尾竹”的“凤”也是第四声。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.jie",
+      "title": "“洁”的认读",
+      "subject": "chinese",
+      "category": "拼音",
+      "kind": "pronunciation",
+      "summary": "“洁”读 jié，第二声。“洁白”指很白、很干净。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.ban",
+      "title": "“扮”的认读",
+      "subject": "chinese",
+      "category": "拼音",
+      "kind": "pronunciation",
+      "summary": "“扮”读 bàn，第四声。“打扮”里的“扮”也读 bàn。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.chen-word",
+      "title": "用“晨”组词",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "skill",
+      "summary": "“晨”表示早上的时候，可以组成“早晨”“清晨”。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.rong-form",
+      "title": "“绒”的字形",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "fact",
+      "summary": "“绒”左边是绞丝旁，右边是“戎”。“绒球花”的“绒”按这个字形书写。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.jing-form",
+      "title": "“静”的字形",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "fact",
+      "summary": "“静”左边是“青”，右边是“争”。“安静”和“平静”都用这个字。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.word-spelling",
+      "title": "课文词语的规范用字",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "skill",
+      "summary": "“服装”用“装”，“孔雀”用“雀”，“粗壮”用“壮”。读音相同或相近的字，写在词里要按词义区分。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.word-to-sentence",
+      "title": "在情境中用词造句",
+      "subject": "chinese",
+      "category": "表达",
+      "kind": "application",
+      "summary": "先弄清词语的意思，再把它放在合适的情境里，说清谁或什么怎么样。比如“上课时，教室里十分安静”。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.antonym",
+      "title": "“安静”与“热闹”",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "concept",
+      "summary": "“安静”形容声音少，“热闹”可以形容人多、气氛活跃。在描述教室或校园的情境时，它们常是一对反义词。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.color-words",
+      "title": "表示色彩的词语",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "application",
+      "summary": "“鲜艳”表示颜色鲜明，可搭配服装、花朵等。“绚丽多彩”强调色彩多而美，课文用它写鲜艳的服装给校园带来的变化。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.zhaoyin",
+      "title": "“招引”的意思",
+      "subject": "chinese",
+      "category": "字词",
+      "kind": "concept",
+      "summary": "“招引”指吸引、引来。“招引来许多小鸟”就是说把许多小鸟吸引过来。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.school-scene",
+      "title": "第一自然段的上学场景",
+      "subject": "chinese",
+      "category": "阅读",
+      "kind": "application",
+      "summary": "第一自然段写早晨上学时的情景。山坡、坪坝、小路和鲜艳的服装是帮助想象画面的线索。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.classmates",
+      "title": "不同民族的同学",
+      "subject": "chinese",
+      "category": "阅读",
+      "kind": "fact",
+      "summary": "文中写到汉族、傣族、景颇族、阿昌族和德昂族的小学生。大家穿戴不同，来到学校都成了好朋友。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.parallel-actions",
+      "title": "从连续动作读懂人物",
+      "subject": "chinese",
+      "category": "阅读",
+      "kind": "application",
+      "summary": "第一自然段连续写向小鸟打招呼、向老师问好、向国旗敬礼。把这些动作放在一起，可以体会同学们的活泼和有礼貌。"
+    },
+    {
+      "kp_id": "zh.g3s.u1.l01.describe-scene",
+      "title": "用自己的话描绘场景",
+      "subject": "chinese",
+      "category": "表达",
+      "kind": "application",
+      "summary": "想象画面时可以从课文抓住地点、人物、服装和动作，再选几个细节连成自己的话。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "zh.g3s.u1.l01.color-words",
+      "target": "zh.g3s.u1.l01.school-scene",
+      "relation": "related"
+    },
+    {
+      "source": "zh.g3s.u1.l01.classmates",
+      "target": "zh.g3s.u1.l01.school-scene",
+      "relation": "part_of"
+    },
+    {
+      "source": "zh.g3s.u1.l01.parallel-actions",
+      "target": "zh.g3s.u1.l01.school-scene",
+      "relation": "part_of"
+    },
+    {
+      "source": "zh.g3s.u1.l01.describe-scene",
+      "target": "zh.g3s.u1.l01.school-scene",
+      "relation": "related"
+    },
+    {
+      "source": "zh.g3s.u1.l01.describe-scene",
+      "target": "zh.g3s.u1.l01.word-to-sentence",
+      "relation": "related"
+    }
+  ],
+  "questions": [
+    {
+      "qid": "YW-G3S-U1-L01-P1-M1-Q1",
+      "evidence": "真机呈现单字“坝”，认读 bà。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.ba",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M1-Q2",
+      "evidence": "从四个汉字中识别翘舌音“摔”。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.retroflex",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M1-Q3",
+      "evidence": "题面填拼音，真机认读“跤”。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.jiao",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M1-Q4",
+      "evidence": "一题评估坝、凤、洁，设备逐项要求认读。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.ba",
+          "weight_bp": 3334
+        },
+        {
+          "kp_id": "zh.g3s.u1.l01.feng",
+          "weight_bp": 3333
+        },
+        {
+          "kp_id": "zh.g3s.u1.l01.jie",
+          "weight_bp": 3333
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M1-Q5",
+      "evidence": "纸面题还提到记字方法，设备只判“扮”的读音。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.ban",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M2-Q1",
+      "evidence": "选出由“晨”构成的“早晨”。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.chen-word",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M2-Q2",
+      "evidence": "判断“绒”的右部是否为“戎”。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.rong-form",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M2-Q3",
+      "evidence": "说出“静”的左右部件青、争。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.jing-form",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M2-Q4",
+      "evidence": "辨析服装、孔雀、粗壮的正确用字。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.word-spelling",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M2-Q5",
+      "evidence": "用艳、装组词并用其中一词造句。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.word-to-sentence",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M3-Q1",
+      "evidence": "在备选词中判断安静的反义词。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.antonym",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M3-Q2",
+      "evidence": "为“鲜艳的”补充合适的名词。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.color-words",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M3-Q3",
+      "evidence": "结合小鸟被吸引的语境解释“招引”。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.zhaoyin",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M3-Q4",
+      "evidence": "从鲜艳的服装理解校园画面的色彩。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.color-words",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M3-Q5",
+      "evidence": "自选词造句，三个候选词任选其一，记共通证据。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.word-to-sentence",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M4-Q1",
+      "evidence": "定位第一自然段发生的时间。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.school-scene",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M4-Q2",
+      "evidence": "从民族名称中补出傣族、德昂族。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.classmates",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M4-Q3",
+      "evidence": "从连续三个“向……”推断人物特点。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.parallel-actions",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M4-Q4",
+      "evidence": "用课文的话复述不同穿戴的小学生成为好朋友。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.classmates",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "YW-G3S-U1-L01-P1-M4-Q5",
+      "evidence": "结合课文场景线索，用自己的话想象小学生的样子。",
+      "points": [
+        {
+          "kp_id": "zh.g3s.u1.l01.school-scene",
+          "weight_bp": 4000
+        },
+        {
+          "kp_id": "zh.g3s.u1.l01.describe-scene",
+          "weight_bp": 6000
+        }
+      ]
+    }
+  ]
+}

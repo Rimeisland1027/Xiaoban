@@ -1,0 +1,1765 @@
+{
+  "学科": "英语",
+  "册次": "六年级下册",
+  "版本": "v1.3-Codex",
+  "覆盖": {
+    "strong": 31,
+    "weak": 19,
+    "none": 0,
+    "out": 1,
+    "questions": 169,
+    "valid_questions": 164,
+    "denominator": 50,
+    "units": {
+      "U1": {
+        "strong": 7,
+        "questions": 36,
+        "valid_questions": 36,
+        "weak": 3
+      },
+      "U2": {
+        "strong": 7,
+        "questions": 35,
+        "valid_questions": 35,
+        "weak": 3
+      },
+      "U3": {
+        "strong": 6,
+        "questions": 32,
+        "valid_questions": 32,
+        "weak": 3
+      },
+      "U4": {
+        "strong": 5,
+        "questions": 27,
+        "valid_questions": 27,
+        "weak": 3
+      },
+      "RC": {
+        "strong": 6,
+        "questions": 39,
+        "valid_questions": 34,
+        "weak": 7,
+        "out": 1
+      }
+    },
+    "rule": "D1 对位、D2 可作答、D3 判据可用才计；D4 单列。全量结构重算，内容采用人工抽验并按发现纠正。"
+  },
+  "知识点": [
+    {
+      "kp_id": "EN6X-U1-01",
+      "unit": "U1",
+      "section": "A Let's talk",
+      "name": "问答身高：How tall are you/is it? — I'm/It's … metres (tall).",
+      "items": [
+        "How tall …?",
+        "I'm/It's … metres (tall)."
+      ],
+      "sub_goals": [
+        "问身高",
+        "答身高"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p4–5",
+      "stds": [
+        "G11-3",
+        "E16-1",
+        "Q23-2-8"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-01-1",
+        "EN6X-U1-01-2",
+        "EN6X-U1-01-3",
+        "EN6X-U1-01-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-02",
+      "unit": "U1",
+      "section": "A Let's talk / Let's learn",
+      "name": "用比较级比较两人：A is/I'm taller/older … than B.",
+      "items": [
+        "… taller than …",
+        "… older/younger than …"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p4–5",
+      "stds": [
+        "G11-2b",
+        "G11-3",
+        "E16-3"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-02-1",
+        "EN6X-U1-02-2",
+        "EN6X-U1-02-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-03",
+      "unit": "U1",
+      "section": "A Let's learn",
+      "name": "A 词汇：taller, shorter, longer, younger, older",
+      "items": [
+        "taller",
+        "shorter",
+        "longer",
+        "younger",
+        "older"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p5",
+      "stds": [
+        "V10-1",
+        "U16-2"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-03-1",
+        "EN6X-U1-03-2",
+        "EN6X-U1-03-3",
+        "EN6X-U1-03-4",
+        "EN6X-U1-03-5",
+        "EN6X-U1-03-6"
+      ],
+      "valid": 6,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-04",
+      "unit": "U1",
+      "section": "B Let's talk",
+      "name": "问答体重：How heavy are you? — I'm … kilograms.",
+      "items": [
+        "How heavy …?",
+        "I'm … kilograms."
+      ],
+      "sub_goals": [
+        "问体重",
+        "答体重"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p6–7",
+      "stds": [
+        "G11-3",
+        "E16-1"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-04-1",
+        "EN6X-U1-04-2",
+        "EN6X-U1-04-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-05",
+      "unit": "U1",
+      "section": "B Let's talk",
+      "name": "问答鞋码：What size are your shoes? — (My shoes are) size ….",
+      "items": [
+        "What size are your shoes?",
+        "size …"
+      ],
+      "sub_goals": [
+        "问鞋码",
+        "答鞋码"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p6",
+      "stds": [
+        "E16-1",
+        "Q23-2-8"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-05-1",
+        "EN6X-U1-05-2",
+        "EN6X-U1-05-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-06",
+      "unit": "U1",
+      "section": "B Let's learn",
+      "name": "B 词汇：heavier, thinner, bigger, smaller, stronger",
+      "items": [
+        "heavier",
+        "thinner",
+        "bigger",
+        "smaller",
+        "stronger"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p7",
+      "stds": [
+        "V10-1",
+        "G11-2b"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-06-1",
+        "EN6X-U1-06-2",
+        "EN6X-U1-06-3",
+        "EN6X-U1-06-4",
+        "EN6X-U1-06-5"
+      ],
+      "valid": 5,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-07",
+      "unit": "U1",
+      "section": "B Read and write",
+      "name": "阅读 Little Duck's shadow：提取信息",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息"
+      ],
+      "pages": "p8–9",
+      "stds": [
+        "U16-2",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U1-07-1",
+        "EN6X-U1-07-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-08",
+      "unit": "U1",
+      "section": "B Read and write",
+      "name": "阅读 Little Duck's shadow：推断",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.推断"
+      ],
+      "pages": "p8–9",
+      "stds": [
+        "U16-3",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U1-08-1",
+        "EN6X-U1-08-2",
+        "EN6X-U1-08-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-09",
+      "unit": "U1",
+      "section": "C Let's wrap it up",
+      "name": "口头说出形容词比较级（含双写、y 变 i）",
+      "items": [
+        "bigger",
+        "hotter",
+        "happier",
+        "stronger"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p10",
+      "stds": [
+        "G11-2b"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U1-09-1",
+        "EN6X-U1-09-2",
+        "EN6X-U1-09-3",
+        "EN6X-U1-09-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U1-10",
+      "unit": "U1",
+      "section": "C Story time",
+      "name": "故事 Zip、Zoom 选守门员：提取信息与推断",
+      "items": [],
+      "sub_goals": [
+        "提取信息",
+        "推断"
+      ],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p11",
+      "stds": [
+        "U16-2",
+        "U16-3",
+        "U16-4"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U1-10-1",
+        "EN6X-U1-10-2",
+        "EN6X-U1-10-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-01",
+      "unit": "U2",
+      "section": "A Let's talk",
+      "name": "问答周末情况：How was your weekend? — It was good/fine/OK.",
+      "items": [
+        "How was your weekend?",
+        "It was …"
+      ],
+      "sub_goals": [
+        "问周末",
+        "答周末"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p14",
+      "stds": [
+        "G11-2a",
+        "E16-1"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-01-1",
+        "EN6X-U2-01-2",
+        "EN6X-U2-01-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-02",
+      "unit": "U2",
+      "section": "A/B Let's talk",
+      "name": "问答做过的事：What did you do …? — I + 动词过去式 ….",
+      "items": [
+        "What did you do …?",
+        "I + 过去式 …"
+      ],
+      "sub_goals": [
+        "问做了什么",
+        "答做了什么"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p14–17",
+      "stds": [
+        "G11-2a",
+        "E16-3",
+        "Q23-2-8"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-02-1",
+        "EN6X-U2-02-2",
+        "EN6X-U2-02-3",
+        "EN6X-U2-02-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-03",
+      "unit": "U2",
+      "section": "B Let's talk / Let's learn",
+      "name": "一般疑问句：Did you …? — Yes, I did. / No, I didn't.",
+      "items": [
+        "Did you …?",
+        "Yes, I did.",
+        "No, I didn't."
+      ],
+      "sub_goals": [
+        "问是否做过",
+        "肯定/否定回答"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p16–17",
+      "stds": [
+        "G11-2a",
+        "E16-1"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-03-1",
+        "EN6X-U2-03-2",
+        "EN6X-U2-03-3",
+        "EN6X-U2-03-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-04",
+      "unit": "U2",
+      "section": "A Let's learn",
+      "name": "A 短语：cleaned my room, washed my clothes, stayed at home, watched TV",
+      "items": [
+        "cleaned my room",
+        "washed my clothes",
+        "stayed at home",
+        "watched TV"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ],
+      "pages": "p15",
+      "stds": [
+        "V10-1",
+        "G11-2a"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-04-1",
+        "EN6X-U2-04-2",
+        "EN6X-U2-04-3",
+        "EN6X-U2-04-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-05",
+      "unit": "U2",
+      "section": "B Let's learn",
+      "name": "B 短语：read a book, saw a film, had a cold, slept",
+      "items": [
+        "read a book",
+        "saw a film",
+        "had a cold",
+        "slept"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ],
+      "pages": "p17",
+      "stds": [
+        "V10-1",
+        "G11-2a"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-05-1",
+        "EN6X-U2-05-2",
+        "EN6X-U2-05-3",
+        "EN6X-U2-05-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-06",
+      "unit": "U2",
+      "section": "B Let's learn",
+      "name": "过去时间词：last weekend, last night, yesterday, the day before yesterday",
+      "items": [
+        "last weekend",
+        "last night",
+        "yesterday",
+        "the day before yesterday"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p17",
+      "stds": [
+        "V10-1"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-06-1",
+        "EN6X-U2-06-2",
+        "EN6X-U2-06-3",
+        "EN6X-U2-06-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-07",
+      "unit": "U2",
+      "section": "B Read and write",
+      "name": "阅读 吴斌斌一家写给 Holiday Hotel 的信：提取信息",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息"
+      ],
+      "pages": "p18–19",
+      "stds": [
+        "U16-2",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U2-07-1",
+        "EN6X-U2-07-2",
+        "EN6X-U2-07-3",
+        "EN6X-U2-07-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-08",
+      "unit": "U2",
+      "section": "B Read and write",
+      "name": "阅读 Holiday Hotel 的信：推断",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.推断"
+      ],
+      "pages": "p18–19",
+      "stds": [
+        "U16-3",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U2-08-1",
+        "EN6X-U2-08-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.推断"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-09",
+      "unit": "U2",
+      "section": "C Let's wrap it up",
+      "name": "口头说出规则动词过去式（-ed、双写、y 变 i）",
+      "items": [
+        "cooked",
+        "stopped",
+        "studied",
+        "visited"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p20",
+      "stds": [
+        "G11-2a"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U2-09-1",
+        "EN6X-U2-09-2",
+        "EN6X-U2-09-3",
+        "EN6X-U2-09-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U2-10",
+      "unit": "U2",
+      "section": "C Story time",
+      "name": "故事 Zoom 忙碌的周末：提取信息与推断",
+      "items": [],
+      "sub_goals": [
+        "提取信息",
+        "推断"
+      ],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p21",
+      "stds": [
+        "U16-2",
+        "U16-3",
+        "U16-4"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U2-10-1",
+        "EN6X-U2-10-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-01",
+      "unit": "U3",
+      "section": "A Let's talk",
+      "name": "问答发生了什么：What happened? — I fell off my bike and hurt my foot.",
+      "items": [
+        "What happened?",
+        "I fell off … / I hurt my …"
+      ],
+      "sub_goals": [
+        "问发生了什么",
+        "说出发生的事"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p22, p24",
+      "stds": [
+        "G11-2a",
+        "E16-1"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U3-01-1",
+        "EN6X-U3-01-2",
+        "EN6X-U3-01-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-02",
+      "unit": "U3",
+      "section": "A/B Let's talk",
+      "name": "问答去了哪里：Where did you go? — I/We went to ….",
+      "items": [
+        "Where did you go?",
+        "I/We went to …"
+      ],
+      "sub_goals": [
+        "问去哪里",
+        "答去哪里"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p23–26",
+      "stds": [
+        "G11-2a",
+        "E16-1",
+        "Q23-2-8"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U3-02-1",
+        "EN6X-U3-02-2",
+        "EN6X-U3-02-3",
+        "EN6X-U3-02-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-03",
+      "unit": "U3",
+      "section": "B Let's talk",
+      "name": "问答交通方式：How did you go there? — We went there by ….",
+      "items": [
+        "How did you go there?",
+        "by plane/bus/…"
+      ],
+      "sub_goals": [
+        "问怎么去",
+        "答怎么去"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p26",
+      "stds": [
+        "G11-2a",
+        "E16-1"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U3-03-1",
+        "EN6X-U3-03-2",
+        "EN6X-U3-03-3",
+        "EN6X-U3-03-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-04",
+      "unit": "U3",
+      "section": "A Let's learn",
+      "name": "A 短语：rode a horse, rode a bike, went camping, went fishing（hurt my foot 并入 EN6X-U3-01）",
+      "items": [
+        "rode a horse",
+        "rode a bike",
+        "went camping",
+        "went fishing"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ],
+      "pages": "p25",
+      "stds": [
+        "V10-1",
+        "G11-2a"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U3-04-1",
+        "EN6X-U3-04-2",
+        "EN6X-U3-04-3",
+        "EN6X-U3-04-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.情境表达",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-05",
+      "unit": "U3",
+      "section": "B Let's learn",
+      "name": "B 短语：ate fresh food, went swimming, took pictures, bought gifts",
+      "items": [
+        "ate fresh food",
+        "went swimming",
+        "took pictures",
+        "bought gifts"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ],
+      "pages": "p27",
+      "stds": [
+        "V10-1",
+        "G11-2a"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U3-05-1",
+        "EN6X-U3-05-2",
+        "EN6X-U3-05-3",
+        "EN6X-U3-05-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-06",
+      "unit": "U3",
+      "section": "B Read and write",
+      "name": "阅读 吴斌斌的日记：提取信息",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息"
+      ],
+      "pages": "p28–29",
+      "stds": [
+        "U16-2",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U3-06-1",
+        "EN6X-U3-06-2",
+        "EN6X-U3-06-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-07",
+      "unit": "U3",
+      "section": "B Read and write",
+      "name": "阅读 吴斌斌的日记：推断",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.推断"
+      ],
+      "pages": "p28–29",
+      "stds": [
+        "U16-3",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U3-07-1",
+        "EN6X-U3-07-2",
+        "EN6X-U3-07-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-08",
+      "unit": "U3",
+      "section": "C Let's wrap it up",
+      "name": "口头说出不规则动词过去式（are→were, eat→ate, run→ran, drink→drank）",
+      "items": [
+        "were",
+        "ate",
+        "ran",
+        "drank"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p30",
+      "stds": [
+        "G11-2a"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U3-08-1",
+        "EN6X-U3-08-2",
+        "EN6X-U3-08-3",
+        "EN6X-U3-08-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U3-09",
+      "unit": "U3",
+      "section": "C Story time",
+      "name": "故事 Zoom 去月亮：提取信息与推断",
+      "items": [],
+      "sub_goals": [
+        "提取信息",
+        "推断"
+      ],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p31",
+      "stds": [
+        "U16-2",
+        "U16-3",
+        "U16-4"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U3-09-1",
+        "EN6X-U3-09-2",
+        "EN6X-U3-09-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-01",
+      "unit": "U4",
+      "section": "A Let's talk / Let's learn",
+      "name": "描述过去与现在：There was/were no … (before). Now there is/are ….",
+      "items": [
+        "There was no …",
+        "There were no …",
+        "Now there is/are …"
+      ],
+      "sub_goals": [
+        "说过去没有",
+        "说现在有"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p33–35",
+      "stds": [
+        "G11-2a",
+        "E16-3",
+        "Q23-2-8"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U4-01-1",
+        "EN6X-U4-01-2",
+        "EN6X-U4-01-3",
+        "EN6X-U4-01-4",
+        "EN6X-U4-01-5"
+      ],
+      "valid": 5,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-02",
+      "unit": "U4",
+      "section": "B Let's talk / Let's learn",
+      "name": "描述个人变化：Before, I was …/couldn't …. Now I ….",
+      "items": [
+        "Before, I was …",
+        "I couldn't …",
+        "Now I …"
+      ],
+      "sub_goals": [
+        "说以前",
+        "说现在"
+      ],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p32, p36–37",
+      "stds": [
+        "G11-2a",
+        "E16-3"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U4-02-1",
+        "EN6X-U4-02-2",
+        "EN6X-U4-02-3",
+        "EN6X-U4-02-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-03",
+      "unit": "U4",
+      "section": "A Let's learn",
+      "name": "A 词汇：dining hall, gym, grass；… years ago / last year",
+      "items": [
+        "dining hall",
+        "gym",
+        "grass",
+        "years ago"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p35",
+      "stds": [
+        "V10-1"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U4-03-1",
+        "EN6X-U4-03-2",
+        "EN6X-U4-03-3",
+        "EN6X-U4-03-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-04",
+      "unit": "U4",
+      "section": "B Let's learn",
+      "name": "B 短语：go cycling, ice-skate, play badminton",
+      "items": [
+        "go cycling",
+        "ice-skate",
+        "play badminton"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.看字选义",
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ],
+      "pages": "p37",
+      "stds": [
+        "V10-1"
+      ],
+      "kind": "词汇",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U4-04-1",
+        "EN6X-U4-04-2",
+        "EN6X-U4-04-3",
+        "EN6X-U4-04-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达",
+        "EN.看字选义"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-05",
+      "unit": "U4",
+      "section": "B Read and write",
+      "name": "阅读 What a dream!：提取信息",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息"
+      ],
+      "pages": "p38–39",
+      "stds": [
+        "U16-2",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U4-05-1",
+        "EN6X-U4-05-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-06",
+      "unit": "U4",
+      "section": "B Read and write",
+      "name": "阅读 What a dream!：推断",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.推断"
+      ],
+      "pages": "p38–39",
+      "stds": [
+        "U16-3",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U4-06-1",
+        "EN6X-U4-06-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.推断"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-07",
+      "unit": "U4",
+      "section": "C Let's wrap it up",
+      "name": "用 was 与 is 口头对比描述变化：It was …. Now it is ….",
+      "items": [
+        "It was …",
+        "Now it is …"
+      ],
+      "sub_goals": [
+        "说过去",
+        "说现在"
+      ],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p40",
+      "stds": [
+        "G11-2a",
+        "E16-3"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-U4-07-1",
+        "EN6X-U4-07-2",
+        "EN6X-U4-07-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-U4-08",
+      "unit": "U4",
+      "section": "C Story time",
+      "name": "故事 过去、现在与将来：提取信息与推断",
+      "items": [],
+      "sub_goals": [
+        "提取信息",
+        "推断"
+      ],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p41",
+      "stds": [
+        "U16-2",
+        "U16-3",
+        "U16-4"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-U4-08-1",
+        "EN6X-U4-08-2",
+        "EN6X-U4-08-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-01",
+      "unit": "RC",
+      "section": "Recycle Day 1",
+      "name": "冠词 a/an/some 与名词搭配",
+      "items": [
+        "a",
+        "an",
+        "some"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p42",
+      "stds": [
+        "ART",
+        "V10-2"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-RC-01-1",
+        "EN6X-RC-01-2",
+        "EN6X-RC-01-3",
+        "EN6X-RC-01-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-02",
+      "unit": "RC",
+      "section": "Recycle Day 2",
+      "name": "描述人物外貌：He's short and heavy. / She has long hair.",
+      "items": [
+        "He/She is + 形容词",
+        "She has …"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p43",
+      "stds": [
+        "G11-3",
+        "E16-3"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-RC-02-1",
+        "EN6X-RC-02-2",
+        "EN6X-RC-02-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-03",
+      "unit": "RC",
+      "section": "Recycle Day 3",
+      "name": "一般现在时第三人称说习惯：He goes fishing / She often reads ….",
+      "items": [
+        "he/she + 动词-s"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p44",
+      "stds": [
+        "G11-1c"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-RC-03-1",
+        "EN6X-RC-03-2",
+        "EN6X-RC-03-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-04",
+      "unit": "RC",
+      "section": "Recycle Day 3",
+      "name": "现在进行时说正在做的事：Bill is playing ping-pong.",
+      "items": [
+        "is + 动词-ing"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p44",
+      "stds": [
+        "G11-1c"
+      ],
+      "kind": "语法",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-RC-04-1",
+        "EN6X-RC-04-2",
+        "EN6X-RC-04-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-05",
+      "unit": "RC",
+      "section": "Recycle Day 4",
+      "name": "读懂按顺序讲述的过去一天（After that／Next／Finally 处的信息提取）",
+      "items": [
+        "after that",
+        "next",
+        "finally"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息"
+      ],
+      "pages": "p45",
+      "stds": [
+        "E16-5",
+        "U16-2",
+        "Q23-2-10"
+      ],
+      "kind": "语篇",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-RC-05-1",
+        "EN6X-RC-05-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.提取信息"
+      ],
+      "material_note": "v1.2（裁定⑰）：RC-05-1／RC-05-2 的阅读材料（Mike 的星期六）为编者自编，非教材原文；两题同一材料，单篇多问只作练习，不算跨材料变式（第3点）。"
+    },
+    {
+      "kp_id": "EN6X-RC-05S",
+      "unit": "RC",
+      "section": "Recycle Day 4",
+      "name": "口头按顺序讲过去的一天：First … Then … Finally …（顺序讲述）",
+      "items": [
+        "first",
+        "then",
+        "finally"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p45",
+      "stds": [
+        "E16-5",
+        "U16-2",
+        "Q23-2-10"
+      ],
+      "kind": "语篇",
+      "rating": "弱",
+      "rating_reason": "未满足 ①、②（按有效文本题）",
+      "qids": [
+        "EN6X-RC-05-3"
+      ],
+      "valid": 1,
+      "primaries": [
+        "EN.情境表达"
+      ],
+      "material_note": "v1.2（裁定⑰）：由原 RC-05 拆出，提取与顺序讲述技能分开计。"
+    },
+    {
+      "kp_id": "EN6X-RC-06",
+      "unit": "RC",
+      "section": "Recycle Day 4",
+      "name": "从比较对话中读懂 the biggest / the smallest 并整理大小关系",
+      "items": [
+        "the biggest",
+        "the smallest"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p45",
+      "stds": [
+        "G11-2b"
+      ],
+      "kind": "语法",
+      "rating": "弱",
+      "rating_reason": "RC-06-1/2 同一份对话，可各自证明提取和排序；不充当产出，也未有第二篇变式。",
+      "qids": [
+        "EN6X-RC-06-1",
+        "EN6X-RC-06-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-06S",
+      "unit": "RC",
+      "section": "Recycle Day 4",
+      "name": "用 the biggest 表达给定对象最大",
+      "items": [
+        "the biggest"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达"
+      ],
+      "pages": "p45",
+      "stds": [
+        "G11-2b"
+      ],
+      "kind": "语法",
+      "rating": "弱",
+      "rating_reason": "RC-06-3 只有一道产出题，未测 the smallest 的产出。",
+      "qids": [
+        "EN6X-RC-06-3"
+      ],
+      "valid": 1,
+      "primaries": [
+        "EN.情境表达"
+      ],
+      "scope": "题库内"
+    },
+    {
+      "kp_id": "EN6X-RC-07",
+      "unit": "RC",
+      "section": "Recycle Day 5",
+      "name": "阅读 Mike 的学校生活 PPT，找出错误信息",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息"
+      ],
+      "pages": "p46",
+      "stds": [
+        "U16-2",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-RC-07-1",
+        "EN6X-RC-07-2"
+      ],
+      "valid": 2,
+      "primaries": [
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-08",
+      "unit": "RC",
+      "section": "Recycle Day 7",
+      "name": "阅读告别会邀请：提取信息与推断",
+      "items": [],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p48",
+      "stds": [
+        "U16-2",
+        "U16-3",
+        "Q23-2-6"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-RC-08-1",
+        "EN6X-RC-08-2",
+        "EN6X-RC-08-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-09",
+      "unit": "RC",
+      "section": "Recycle Day 7",
+      "name": "一般将来时说计划：I'm going to … / We will ….",
+      "items": [
+        "be going to …",
+        "will …"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p48, p34",
+      "stds": [
+        "G11-2c",
+        "E16-5"
+      ],
+      "kind": "句型",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-RC-09-1",
+        "EN6X-RC-09-2",
+        "EN6X-RC-09-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-10",
+      "unit": "RC",
+      "section": "Recycle Day 8",
+      "name": "告别与祝愿：Good luck. / Have a good trip. / Keep in touch. / Take care.",
+      "items": [
+        "Good luck.",
+        "Have a good trip.",
+        "Keep in touch.",
+        "Take care."
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.情境表达",
+        "EN.听懂（中文作答）"
+      ],
+      "pages": "p50",
+      "stds": [
+        "Q23-2-1",
+        "E16-1"
+      ],
+      "kind": "交际",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "qids": [
+        "EN6X-RC-10-1",
+        "EN6X-RC-10-2",
+        "EN6X-RC-10-3",
+        "EN6X-RC-10-4"
+      ],
+      "valid": 4,
+      "primaries": [
+        "EN.听懂（中文作答）",
+        "EN.情境表达"
+      ]
+    },
+    {
+      "kp_id": "EN6X-RC-11",
+      "unit": "RC",
+      "section": "Recycle Day 8",
+      "name": "字母组合发音：cl/pl/br/fr/ch/sh（词首）与 ng/nk（词尾）",
+      "items": [
+        "cl",
+        "pl",
+        "br",
+        "fr",
+        "ch",
+        "sh",
+        "ng",
+        "nk"
+      ],
+      "sub_goals": [],
+      "skill_tags": [
+        "EN.PH-INIT 词首音辨析",
+        "EN.PH-FINAL 词尾音辨析"
+      ],
+      "pages": "p49",
+      "stds": [
+        "P9-1"
+      ],
+      "kind": "语音",
+      "rating": "N/A：范围外",
+      "rating_reason": "N/A：辨音题依赖声音，不计覆盖",
+      "qids": [
+        "EN6X-RC-11-1",
+        "EN6X-RC-11-2",
+        "EN6X-RC-11-3",
+        "EN6X-RC-11-4",
+        "EN6X-RC-11-5"
+      ],
+      "valid": 0,
+      "primaries": [],
+      "scope": "范围外（需音频：辨音；Dot 阶段4口径 2026-12-06）"
+    },
+    {
+      "kp_id": "EN6X-RC-12",
+      "unit": "RC",
+      "section": "Recycle Story time",
+      "name": "故事 Zip 要去美国：提取信息与推断",
+      "items": [],
+      "sub_goals": [
+        "提取信息",
+        "推断"
+      ],
+      "skill_tags": [
+        "EN.阅读.提取信息",
+        "EN.阅读.推断"
+      ],
+      "pages": "p51",
+      "stds": [
+        "U16-2",
+        "U16-3",
+        "U16-4"
+      ],
+      "kind": "阅读",
+      "rating": "弱",
+      "rating_reason": "未满足 ②（按有效文本题）",
+      "qids": [
+        "EN6X-RC-12-1",
+        "EN6X-RC-12-2",
+        "EN6X-RC-12-3"
+      ],
+      "valid": 3,
+      "primaries": [
+        "EN.阅读.推断",
+        "EN.阅读.提取信息"
+      ]
+    }
+  ]
+}

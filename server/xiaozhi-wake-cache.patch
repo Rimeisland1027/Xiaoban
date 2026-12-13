@@ -1,0 +1,32 @@
+--- a/core/handle/helloHandle.py
++++ b/core/handle/helloHandle.py
+@@ -79,13 +79,4 @@
+     ]
+ 
+-    # 等待tts初始化，最多等待3秒
+-    start_time = time.time()
+-    while time.time() - start_time < 3:
+-        if conn.tts:
+-            break
+-        await asyncio.sleep(0.1)
+-    else:
+-        return False
+-
+     if not enable_wakeup_words_response_cache:
+         return False
+@@ -129,5 +120,5 @@
+ 
+     # 检查是否需要更新唤醒词回复
+-    if time.time() - response.get("time", 0) > WAKEUP_CONFIG["refresh_time"]:
++    if conn.tts and time.time() - response.get("time", 0) > WAKEUP_CONFIG["refresh_time"]:
+         if not _wakeup_response_lock.locked():
+             asyncio.create_task(wakeupWordsResponse(conn))
+--- a/core/handle/sendAudioHandle.py
++++ b/core/handle/sendAudioHandle.py
+@@ -22,5 +22,5 @@
+         return
+ 
+-    if conn.tts.tts_audio_first_sentence:
++    if conn.tts and conn.tts.tts_audio_first_sentence:
+         conn.logger.bind(tag=TAG).info(f"发送第一段语音: {text}")
+         conn.tts.tts_audio_first_sentence = False

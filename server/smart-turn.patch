@@ -1,0 +1,393 @@
+--- a/core/connection.py
++++ b/core/connection.py
+@@ -1751,6 +1751,14 @@
+         self.vad_voiced_samples = 0
+         self.vad_idle_samples = 0
+ 
++        self.turn_samples = 0
++        self.turn_start = 0
++        self.turn_deadline = 0
++        self.turn_cached = None
++        self.turn_reason = ''
++        self.vad_probe_epoch = getattr(self, 'vad_probe_epoch', 0) + 1
++        self.vad_probe_stage = 0
++        self.vad_probe_due = self.vad_probe_pending = self.vad_probe_extend = False
+         # Clear ASR buffers
+         self.asr_audio.clear()
+ 
+--- a/core/handle/tutorFlow.py
++++ b/core/handle/tutorFlow.py
+@@ -112,6 +112,7 @@
+     play, retry_key = _prepare_prompt(conn, text, display_text)
+     if not play:
+         return True
++    conn.last_prompt = display_text
+     shown = _review_caption(getattr(conn, "tutor_qid", None), display_text, text)
+     parts = [text]
+     if split_feedback:
+@@ -333,6 +334,7 @@
+     conn.tutor_debug_busy = True
+     conn.tutor_qid = out["qid"]
+     conn.tutor_answer_mode = out["answer_mode"]
++    conn.listen_policy = out.get("listen_policy")
+     conn.tutor_book = out.get("book")
+     conn.just_woken_up = False
+     try:
+@@ -357,7 +359,11 @@
+     run_id = conn.tutor_debug_id
+     conn.tutor_debug_busy = True
+     try:
++        turn_at = asyncio.get_running_loop().time()
+         out = await _debug_action(conn, run_id, "answer", text=text)
++        if getattr(conn, "turn_logger", None):
++            turn_log = conn.turn_logger
++            turn_log(conn, grade_ms=round((asyncio.get_running_loop().time()-turn_at)*1000))
+         if conn.tutor_debug_id != run_id:
+             return True
+         if not out.get("ok"):
+@@ -436,6 +442,7 @@
+         conn.tutor_stage = "review"
+         conn.tutor_qid = out.get("qid")
+         conn.tutor_answer_mode = out.get("answer_mode")
++        conn.listen_policy = out.get("listen_policy")
+         conn.tutor_book = out.get("book")
+         await _bind_lesson_question(conn)
+         await _speak(conn, out.get("say") or "开始复习啦。", out.get("display_text"))
+@@ -455,7 +462,11 @@
+             return True
+         previous_qid = conn.tutor_qid
+         grade_started = time.perf_counter()
+-        out = _post("/answer_text", payload)
++        turn_at = asyncio.get_running_loop().time()
++        out = await asyncio.to_thread(_post, "/answer_text", payload)
++        if getattr(conn, "turn_logger", None):
++            turn_log = conn.turn_logger
++            turn_log(conn, grade_ms=round((asyncio.get_running_loop().time()-turn_at)*1000))
+         conn.logger.bind(tag=TAG).info(
+             f"tutor grade: ms={(time.perf_counter() - grade_started) * 1000:.0f}"
+         )
+@@ -471,6 +482,7 @@
+             conn.tutor_qid = out.get("qid")
+             if out.get("ok"):
+                 conn.tutor_answer_mode = out.get("answer_mode")
++                conn.listen_policy = out.get("listen_policy")
+             if conn.tutor_qid != previous_qid:
+                 await _bind_lesson_question(conn)
+         finally:
+--- a/core/handle/knowledgeVoice.py
++++ b/core/handle/knowledgeVoice.py
+@@ -224,7 +224,11 @@
+                         answer = "我不会"
+                     conn.kg_pending = {"session_id": conn.kg_sid, "qid": conn.tutor_qid,
+                                        "attempt_id": conn.kg_turn, "text": answer}
++                turn_at = asyncio.get_running_loop().time()
+                 out = await call("/answer", conn.kg_pending)
++                if getattr(conn, "turn_logger", None):
++                    turn_log = conn.turn_logger
++                    turn_log(conn, grade_ms=round((asyncio.get_running_loop().time()-turn_at)*1000))
+             previous = getattr(conn, "tutor_qid", None)
+             conn.kg_pending = None
+             conn.kg_active = not out.get("done")
+@@ -232,6 +236,7 @@
+             conn.kg_turn = out.get("attempt_id")
+             conn.tutor_qid = out.get("qid")
+             conn.tutor_answer_mode = out.get("answer_mode")
++            conn.listen_policy = out.get("listen_policy")
+             shown = out.get("display_text") or out.get("card_chars") or out["say"]
+             await flow._speak(conn, out["say"], shown,
+                               split_feedback=bool(previous and previous != conn.tutor_qid))
+--- a/core/providers/asr/base.py
++++ b/core/providers/asr/base.py
+@@ -15,7 +15,7 @@
+ from config.logger import setup_logging
+ from core.providers.asr.dto.dto import InterfaceType
+ from core.handle.receiveAudioHandle import startToChat
+-from core.providers.asr.completeness import answer_looks_complete
++from core.providers.asr.completeness import answer_looks_complete, strip_command, turn_complete
+ from core.handle.reportHandle import enqueue_asr_report
+ from core.utils.util import remove_punctuation_and_length
+ from core.utils.voiceprint_provider import SpeakerIdentification
+@@ -30,6 +30,22 @@
+ logger = setup_logging()
+ PCM_BYTES_PER_MS = 32  # 16 kHz, mono, signed 16-bit PCM
+ MIN_AUTO_TURN_MS = 100
++
++
++async def turn_state(conn, state):
++    try:
++        await conn.websocket.send(json.dumps(dict(type="tutor", state=state)))
++    except Exception:
++        pass
++
++
++def turn_log(conn, **data):
++    from pathlib import Path
++    try:
++        with Path("tmp/smart-turn.jsonl").open("a", encoding="utf8") as f:
++            print(json.dumps(dict(qid=conn.tutor_qid, at=time.time(), **data),ensure_ascii=False),file=f)
++    except OSError:
++        logger.bind(tag=TAG).warning("turn log unavailable")
+ 
+ 
+ class ASRProviderBase(ABC):
+@@ -71,6 +87,15 @@
+             conn.asr_audio.append(pcm_frame)
+ 
+             # 如果没有语音，且之前也没有声音，缓存部分音频
++            policy = getattr(conn,'listen_policy',None) if conn.client_listen_mode=='auto' and getattr(conn,'tutor_stage',None) in ('review','debug') else None
++            if policy and getattr(conn,'turn_reason','')=='first_timeout':
++                conn.reset_audio_states()
++                turn_log(conn, reason='first_timeout', duration=policy['first'])
++                if getattr(conn,'idle_reminded',None)!=conn.tutor_qid:
++                    conn.idle_reminded=conn.tutor_qid
++                    from core.handle.tutorFlow import _speak
++                    await _speak(conn, "慢慢想，准备好了再说。", getattr(conn,'last_prompt',None))
++                return
+             if not audio_have_voice and not conn.client_have_voice:
+                 conn.asr_audio = conn.asr_audio[-10:]
+                 return
+@@ -92,11 +117,23 @@
+             # 自动模式下通过VAD检测到语音停止时触发识别
+             if conn.asr.interface_type != InterfaceType.STREAM and conn.client_voice_stop:
+                 pcm_bytes = b"".join(conn.asr_audio)
++                cache = getattr(conn,'turn_cached',None) if policy else None
++                end = len(b"".join(conn.asr_audio[:cache[0]])) if cache else 0
++                if policy:
++                    conn.turn_logger=turn_log
++                    conn.idle_reminded=None
++                    stats=dict(duration=conn.turn_samples//16, silence=conn.vad_silence_samples//16,
++                               reason=conn.turn_reason or 'silence', kind=policy['kind'])
++                    if cache and cache[2] == conn.vad_probe_epoch: end=len(pcm_bytes)
++                    await turn_state(conn,'thinking')
+                 conn.reset_audio_states()
+                 pcm_ms = len(pcm_bytes) // PCM_BYTES_PER_MS
+                 if pcm_ms >= MIN_AUTO_TURN_MS:
+                     logger.bind(tag=TAG).debug(f"ASR endpoint: {pcm_ms}ms PCM")
+-                    await self.handle_voice_stop(conn, [pcm_bytes])
++                    if policy:
++                        await self.handle_voice_stop(conn,[pcm_bytes],(policy,cache,end,stats))
++                    else:
++                        await self.handle_voice_stop(conn,[pcm_bytes])
+ 
+     async def _probe_turn_end(
+         self,
+@@ -104,46 +141,51 @@
+         pcm_bytes: bytes,
+         epoch: int,
+     ):
+-        """句末停顿探测：把已经收到的半句话识别一次，判断孩子说完了没有。
+-
+-        只对英语整句口答生效。判「说完了」立刻置 client_voice_stop，走正常
+-        判分链路；判「没说完」只延长到硬上限。任何异常（含识别链路失败）
+-        都退回原阈值，绝不提前、也绝不丢轮。
+-        """
++        policy = getattr(conn,'listen_policy',None)
++        n = len(conn.asr_audio)
++        old = getattr(conn,'turn_cached',None)
++        started = time.monotonic()
+         try:
+-            text, _ = await self.speech_to_text_wrapper(
+-                [pcm_bytes], conn.session_id, language_hint="en"
+-            )
+-            if text is None:
+-                # 识别链路失败（wrapper 吞了异常返回 None）：不参与判定，
+-                # 走 except 分支退回原阈值
+-                raise RuntimeError("probe ASR returned no result")
+-            content = text.get("content", "") if isinstance(text, dict) else (text or "")
+-            done, why = answer_looks_complete(
+-                content, getattr(conn, "tutor_answer_mode", None)
+-            )
+-            logger.bind(tag=TAG).info(
+-                f"停顿探测: {content!r} -> {'说完了' if done else '还没说完'} ({why})"
+-            )
+-            # 探测在飞时孩子又开口：VAD 侧已复位状态并递增 epoch，丢弃这个旧结果
+-            if (
+-                getattr(conn, "vad_probe_epoch", -1) != epoch
+-                or conn.client_have_voice
+-            ):
+-                logger.bind(tag=TAG).debug("停顿探测结果已过期（孩子又开口），丢弃")
+-                return
+-            if done:
+-                conn.vad_probe_extend = False
+-                conn.client_voice_stop = True
++            if policy:
++                await turn_state(conn,'checking')
++            offset = sum(map(len,conn.asr_audio[:old[0]])) if old else 0
++            hint = 'en' if not policy or policy['kind']=='english' else 'zh'
++            async with self._turn_lock():
++                result,_ = await self.speech_to_text_wrapper([pcm_bytes[offset:]],conn.session_id,language_hint=hint)
++            if epoch != conn.vad_probe_epoch or result is None: return
++            text = result.get('content','') if isinstance(result,dict) else result
++            if old and policy and strip_command(text,policy)[1] and not strip_command(text,policy)[0]:
++                text = old[1] + '我说完了'
++            elif old:
++                text = old[1].rstrip('。！？!，,. ') + (' ' if hint=='en' else '，') + text
++            if policy:
++                done,why=turn_complete(text,policy)
++                conn.turn_cached=(n,text,epoch,(old[3] if old else 0)+round((time.monotonic()-started)*1000))
++                if done:
++                    conn.turn_deadline=policy['check'] + (policy['grace'] if policy['check']<policy['quiet'] and why!='submit' else 0)
++                    conn.turn_reason=why
++                else:
++                    conn.turn_deadline=policy['quiet']+(2000 if why=='reason' else policy['extra'])
++                    conn.turn_reason='extended_'+why
++                if conn.vad_silence_samples < conn.turn_deadline*16:
++                    await turn_state(conn,'listening')
+             else:
+-                conn.vad_probe_extend = True
+-        except Exception as e:
+-            logger.bind(tag=TAG).warning(f"停顿探测失败，按原阈值收尾: {e}")
++                done,_=answer_looks_complete(text,'english')
++                conn.vad_probe_extend=not done
++                conn.client_voice_stop=done
++        except Exception as exc:
++            logger.bind(tag=TAG).warning(f"Probe failed: {exc}")
+         finally:
+-            conn.vad_probe_pending = False
++            if epoch==conn.vad_probe_epoch:
++                conn.vad_probe_pending=False
++
++    def _turn_lock(self):
++        if not hasattr(self,'turn_lock'):
++            self.turn_lock=asyncio.Lock()
++        return self.turn_lock
+ 
+     # 处理语音停止
+-    async def handle_voice_stop(self, conn: "ConnectionHandler", asr_audio_task: List[bytes]):
++    async def handle_voice_stop(self, conn: "ConnectionHandler", asr_audio_task: List[bytes], turn=None):
+         """并行处理ASR和声纹识别"""
+         try:
+             total_start_time = time.monotonic()
+@@ -162,10 +204,25 @@
+                 getattr(conn, "tutor_stage", None) in ("review", "debug")
+                 and getattr(conn, "tutor_answer_mode", None) in ("reading", "chinese_character_choice")
+             )
+-            asr_task = self.speech_to_text_wrapper(
+-                asr_audio_task, conn.session_id,
+-                language_hint="zh" if chinese_character_answer else None,
+-            )
++            async def recognize():
++                if not turn:
++                    return await self.speech_to_text_wrapper(asr_audio_task,conn.session_id,language_hint="zh" if chinese_character_answer else None)
++                policy, cache, offset, stats = turn
++                merged = cache[1] if cache else ''
++                if offset<len(combined_pcm_data):
++                    async with self._turn_lock():
++                        last,_=await self.speech_to_text_wrapper([combined_pcm_data[offset:]],conn.session_id,
++                            language_hint="zh" if chinese_character_answer else None)
++                    tail=last.get('content','') if isinstance(last,dict) else last or ''
++                    if cache and strip_command(tail,policy)[1] and not strip_command(tail,policy)[0]:
++                        stats['reason']='submit'
++                    elif tail:
++                        merged = merged.rstrip('。！？!，,. ') + (' ' if policy['kind']=='english' else '，') + tail if merged else tail
++                merged,submit=strip_command(merged,policy)
++                if submit: stats['reason']='submit'
++                turn_log(conn,**stats,text=merged,asr_ms=round((time.monotonic()-total_start_time)*1000)+(cache[3] if cache else 0))
++                return merged,None
++            asr_task = recognize()
+ 
+             if conn.voiceprint_provider and wav_data:
+                 voiceprint_task = conn.voiceprint_provider.identify_speaker_detail(
+--- a/core/providers/asr/completeness.py
++++ b/core/providers/asr/completeness.py
+@@ -58,3 +58,36 @@
+         return True, "句末标点"
+ 
+     return True, f"{len(words)} 个词，以实词 {tail!r} 结尾"
++
++def strip_command(text, policy):
++    raw = text.strip().rstrip("。！？!，,. ")
++    for command in policy["commands"]:
++        if raw == command or (command.startswith("我") and raw.endswith(command)):
++            return raw[:-len(command)].rstrip("。！？!，,. "), True
++    return text, False
++
++
++def turn_complete(text, p):
++    raw, submit = strip_command(text, p)
++    if submit:
++        return True, "submit"
++    clean = raw.strip().rstrip("。！？!?. ")
++    if not clean or clean.endswith(tuple(p['more']) + ("，", ",", "：")):
++        return False, "continuation"
++    if p['kind']=='english':
++        return answer_looks_complete(raw, 'english')
++    if p['chars']:
++        return len(re.findall('[一-龥]', clean)) >= p['chars'], 'length'
++    if p['reason'] and not re.search('因为|所以|由于|说明|看出|表明|理由|[，。；,].{3}',clean):
++        return False, 'reason'
++    if p['points']:
++        if p['kind']=='math':
++            return len(re.findall(r'\d+(?:\.\d+)?|[一二三四五六七八九十百千万零两]+',clean))>=p['points'],'numbers'
++        items=[]
++        for part in re.split('然后|接下来|最后|还有|[、，,；。;]',clean):
++            if part.startswith(('不对','说错了','改成')):
++                if items: items.pop()
++                part=re.sub('^(不对|说错了|改成)','',part)
++            if len(part)>1 and part not in items: items.append(part)
++        return len(items)>=p['points'], 'points'
++    return True,'pause'
+--- a/core/providers/vad/silero.py
++++ b/core/providers/vad/silero.py
+@@ -129,6 +129,12 @@
+                             or getattr(conn, "vad_probe_extend", False)
+                         ):
+                             quiet_ms = self.english_cap_ms
++                policy = getattr(conn, 'listen_policy', None) if getattr(conn,'tutor_stage',None) in ('review','debug') else None
++                check_ms = self.english_silence_ms if probing else quiet_ms
++                if policy:
++                    probing = policy['probe']
++                    check_ms = policy['check']
++                    quiet_ms = getattr(conn,'turn_deadline',0) or policy['quiet']
+                 quiet_samples = quiet_ms * SAMPLE_RATE_HZ // 1000
+                 min_voiced_samples = MIN_VOICED_MS * SAMPLE_RATE_HZ // 1000
+                 if (getattr(conn, "single_reading", False)
+@@ -178,6 +184,16 @@
+                 # 更新滑动窗口
+                 conn.client_voice_window.append(is_voice)
+                 if batch_auto:
++                    if policy:
++                        conn.turn_samples = getattr(conn,'turn_samples',0) + WINDOW_SAMPLES
++                        if not getattr(conn,'turn_start',0) and conn.turn_samples >= policy['first']*16:
++                            conn.turn_reason = 'first_timeout'
++                            conn.client_voice_stop = True
++                            break
++                        if getattr(conn,'turn_start',0) and conn.turn_samples-conn.turn_start >= policy['limit']*16:
++                            conn.turn_reason = 'limit'
++                            conn.client_voice_stop = True
++                            break
+                     # 首字只需两个阳性帧。已起音后用逐帧静音长度断句，避免网络节奏影响。
+                     if is_voice and (
+                         conn.client_have_voice
+@@ -197,6 +213,12 @@
+                         conn.vad_probe_extend = False
+                         conn.vad_probe_due = False
+                         conn.vad_probe_epoch += 1
++                        if policy:
++                            if conn.vad_voiced_samples >= min_voiced_samples and not getattr(conn,'turn_start',0):
++                                conn.turn_start = conn.turn_samples
++                            conn.turn_deadline = 0
++                            conn.turn_reason = ''
++                            quiet_samples = policy['quiet'] * 16
+                         voice_in_packet = True
+                     elif conn.client_have_voice:
+                         conn.vad_silence_samples += WINDOW_SAMPLES
+@@ -211,7 +233,7 @@
+                             probing
+                             and not getattr(conn, "vad_probe_stage", 0)
+                             and conn.vad_silence_samples
+-                            >= self.english_silence_ms * SAMPLE_RATE_HZ // 1000
++                            >= check_ms * SAMPLE_RATE_HZ // 1000
+                         ):
+                             # 到句末阈值：先挂一次探测，等它回话，本轮不结束
+                             conn.vad_probe_stage = 1
+@@ -219,7 +241,8 @@
+                             conn.vad_probe_due = True
+                         elif (
+                             conn.vad_silence_samples >= quiet_samples
+-                            and not getattr(conn, "vad_probe_pending", False)
++                            and (not getattr(conn, "vad_probe_pending", False)
++                                 or policy and conn.vad_silence_samples >= (policy['quiet']+policy['extra'])*16)
+                         ):
+                             conn.client_voice_stop = True
+                     elif not waiting_in_tutor_session(conn):

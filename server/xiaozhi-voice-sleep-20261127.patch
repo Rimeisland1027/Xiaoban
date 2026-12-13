@@ -1,0 +1,378 @@
+diff --git a/core/connection.py b/core/connection.py
+--- a/core/connection.py
++++ b/core/connection.py
+@@ -33,6 +33,7 @@
+ from core.utils.dialogue import Message, Dialogue
+ from core.providers.asr.dto.dto import InterfaceType
+ from core.handle.textHandle import handleTextMessage
++from core.handle.sleepHandle import sleep_if_idle
+ from core.providers.tools.unified_tool_handler import UnifiedToolHandler
+ from plugins_func.loadplugins import auto_import_modules
+ from plugins_func.register import Action, ActionResponse, all_function_registry, module_func_map
+@@ -179,6 +180,7 @@
+ 
+         # 是否在聊天结束后关闭连接
+         self.close_after_chat = False
++        self.sleep_pending = False
+         self.load_function_plugin = False
+         self.intent_type = "nointent"
+ 
+@@ -1579,7 +1581,11 @@
+                 self.audio_buffer.clear()
+ 
+             # 取消超时任务
+-            if self.timeout_task and not self.timeout_task.done():
++            if (
++                self.timeout_task
++                and self.timeout_task is not asyncio.current_task()
++                and not self.timeout_task.done()
++            ):
+                 self.timeout_task.cancel()
+                 try:
+                     await self.timeout_task
+@@ -1740,6 +1746,8 @@
+         """检查连接超时"""
+         try:
+             while not self.stop_event.is_set():
++                if await sleep_if_idle(self):
++                    break
+                 last_activity_time = self.last_activity_time
+                 if self.need_bind:
+                     last_activity_time = self.first_activity_time
+@@ -1760,8 +1768,7 @@
+                                     f"超时关闭连接时出错: {close_error}"
+                                 )
+                         break
+-                # 每10秒检查一次，避免过于频繁
+-                await asyncio.sleep(10)
++                await asyncio.sleep(0.25)
+         except Exception as e:
+             self.logger.bind(tag=TAG).error(f"超时检查任务出错: {e}")
+         finally:
+diff --git a/core/handle/intentHandler.py b/core/handle/intentHandler.py
+--- a/core/handle/intentHandler.py
++++ b/core/handle/intentHandler.py
+@@ -28,11 +28,7 @@
+     except (json.JSONDecodeError, TypeError):
+         pass
+ 
+-    # 检查是否有明确的退出命令
+     _, filtered_text = remove_punctuation_and_length(text)
+-    if await check_direct_exit(conn, filtered_text):
+-        return True
+-
+     # 检查是否是唤醒词
+     if await checkWakeupWords(conn, filtered_text):
+         return True
+@@ -57,19 +53,6 @@
+     conn.sentence_id = str(uuid.uuid4().hex)
+     # 处理各种意图
+     return await process_intent_result(conn, intent_result, text, speaker=speaker)
+-
+-
+-async def check_direct_exit(conn: "ConnectionHandler", text):
+-    """检查是否有明确的退出命令"""
+-    _, text = remove_punctuation_and_length(text)
+-    cmd_exit = conn.cmd_exit
+-    for cmd in cmd_exit:
+-        if text == cmd:
+-            conn.logger.bind(tag=TAG).info(f"识别到明确的退出命令: {text}")
+-            await send_stt_message(conn, text)
+-            await conn.close()
+-            return True
+-    return False
+ 
+ 
+ async def analyze_intent_with_llm(conn: "ConnectionHandler", text):
+diff --git a/core/handle/receiveAudioHandle.py b/core/handle/receiveAudioHandle.py
+--- a/core/handle/receiveAudioHandle.py
++++ b/core/handle/receiveAudioHandle.py
+@@ -8,6 +8,7 @@
+ from core.utils.util import audio_to_data
+ from core.handle.abortHandle import handleAbortMessage
+ from core.handle.intentHandler import handle_user_intent
++from core.handle.sleepHandle import enter_sleep, is_sleep_command
+ from core.utils.output_counter import check_device_output_limit
+ from core.handle.sendAudioHandle import send_stt_message, SentenceType
+ 
+@@ -15,6 +16,8 @@
+ 
+ 
+ async def handleAudioMessage(conn: "ConnectionHandler", pcm_frame):
++    if conn.sleep_pending:
++        return
+     # 未发出 listen:start 的旧设备仍保留唤醒回声保护。忽略的音频不进入 VAD 状态。
+     if getattr(conn, "just_woken_up", False):
+         if not hasattr(conn, "vad_resume_task") or conn.vad_resume_task.done():
+@@ -25,8 +28,8 @@
+     if conn.client_aec and have_voice:
+         if conn.client_is_speaking and conn.client_listen_mode != "manual":
+             await handleAbortMessage(conn)
+-    # 设备长时间空闲检测，用于say goodbye
+-    await no_voice_close_connect(conn, have_voice)
++    if have_voice:
++        conn.last_activity_time = time.time() * 1000
+     # 接收音频
+     await conn.asr.receive_audio(conn, pcm_frame, have_voice)
+ 
+@@ -39,9 +42,12 @@
+ 
+ async def startToChat(conn: "ConnectionHandler", text, speaker=None):
+     """speaker: 本轮声纹身份快照，随调用链传递。"""
++    if conn.sleep_pending:
++        return
+     # 检查输入是否是JSON格式（包含说话人信息）
+     speaker_name = None
+     actual_text = text
++    command_text = text
+ 
+     try:
+         # 尝试解析JSON格式的输入
+@@ -50,6 +56,7 @@
+             if "speaker" in data and "content" in data:
+                 speaker_name = data["speaker"]
+                 actual_content = data["content"]
++                command_text = actual_content
+                 conn.logger.bind(tag=TAG).info(f"解析到说话人信息: {speaker_name}")
+ 
+                 # 仅在该说话人首次出现时保留 {"speaker":...} JSON，让模型自然称呼一次；
+@@ -62,7 +69,7 @@
+             elif "content" in data:
+                 # FunASR 等返回 {"content","language","emotion"}：只把识别正文交给 LLM，
+                 # 否则整段 JSON 会进入对话历史
+-                actual_text = data["content"]
++                actual_text = command_text = data["content"]
+     except (json.JSONDecodeError, KeyError):
+         # 如果解析失败，继续使用原始文本
+         pass
+@@ -72,6 +79,12 @@
+ 
+     if conn.need_bind:
+         await check_bind_device(conn)
++        return
++
++    conn.last_activity_time = time.time() * 1000
++    if is_sleep_command(command_text, conn.cmd_exit):
++        conn.logger.bind(tag=TAG).info(f"识别到休眠口令: {command_text}")
++        await enter_sleep(conn)
+         return
+ 
+     # 如果当日的输出字数大于限定的字数
+@@ -100,33 +113,6 @@
+     conn.client_abort = False
+ 
+     conn.executor.submit(conn.chat, actual_text, depth=0, speaker=speaker)
+-
+-
+-async def no_voice_close_connect(conn: "ConnectionHandler", have_voice):
+-    if have_voice:
+-        conn.last_activity_time = time.time() * 1000
+-        return
+-    # 只有在已经初始化过时间戳的情况下才进行超时检查
+-    if conn.last_activity_time > 0.0:
+-        no_voice_time = time.time() * 1000 - conn.last_activity_time
+-        close_connection_no_voice_time = int(
+-            conn.config.get("close_connection_no_voice_time", 120)
+-        )
+-        if (
+-            not conn.close_after_chat
+-            and no_voice_time > 1000 * close_connection_no_voice_time
+-        ):
+-            conn.close_after_chat = True
+-            conn.client_abort = False
+-            end_prompt = conn.config.get("end_prompt", {})
+-            if end_prompt and end_prompt.get("enable", True) is False:
+-                conn.logger.bind(tag=TAG).info("结束对话，无需发送结束提示语")
+-                await conn.close()
+-                return
+-            prompt = end_prompt.get("prompt")
+-            if not prompt:
+-                prompt = "请你以```时间过得真快```未来头，用富有感情、依依不舍的话来结束这场对话吧。！"
+-            await startToChat(conn, prompt)
+ 
+ 
+ async def max_out_size(conn: "ConnectionHandler"):
+diff --git a/core/handle/sleepHandle.py b/core/handle/sleepHandle.py
+new file mode 100644
+--- /dev/null
++++ b/core/handle/sleepHandle.py
+@@ -0,0 +1,82 @@
++"""小伴语音会话的休眠入口。"""
++
++import asyncio
++import re
++import time
++import unicodedata
++
++IDLE_SECONDS = 15
++GOODBYE = "我先休息啦。"
++
++_ADDRESS = r"(?:(?:你好)?小伴(?:小伴)?[,，、:]?)?"
++_POLITE = r"(?:请(?:你)?|麻烦你|劳驾|你)?"
++_COMMAND = (
++    r"(?:"
++    r"没(?:有)?(?:什么|别的|其他)?事(?:情)?(?:了|啦|儿了)|没(?:别的|其他)了|"
++    r"(?:好(?:了)?[,，、]?)?(?:今天)?(?:先)?(?:就)?到这(?:儿|里)?(?:为止)?|"
++    r"(?:那|好(?:了)?[,，、]?)?(?:今天)?(?:先就|就先|先|就)?(?:这样|到此为止|聊到这(?:儿|里)?)|"
++    r"(?:先|暂时|现在)?(?:不用|不必|不要|别|不)(?:再)?(?:说了|说话|聊了|聊天|回复|回答|理我|陪我了)|"
++    r"够了|好了|不用了|不需要了|"
++    r"(?:可以)?(?:先|现在|暂时)?(?:去)?(?:休息(?:一下|一会儿)?|歇(?:着|会儿|一会儿|一下)?|"
++    r"睡(?:觉|一会儿)?|休眠|待命|待机|关机|关掉|关闭|退出|安静(?:一下|一会儿)?)|"
++    r"(?:先|现在)?(?:结束|停止|暂停|退出|关闭)(?:这次|当前|本次)?(?:语音)?"
++    r"(?:会话|对话|聊天|复习|学习)?|"
++    r"(?:进(?:入)?|切(?:到|换到)|转入)(?:睡眠|休眠|待机)(?:状态|模式)?|"
++    r"再见|拜拜|拜了|回头见|下次见|回头聊|改天聊|下次再聊|晚安"
++    r")"
++)
++_SLEEP_COMMAND = re.compile(_ADDRESS + _POLITE + _COMMAND + r"(?:了|啦|吧|呗|哈|哦|呀)?")
++_TRAILING_PUNCTUATION = "。.!！?？…~～；;，,、"
++
++
++def _normalize(text):
++    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text)).rstrip(
++        _TRAILING_PUNCTUATION
++    )
++
++
++def is_sleep_command(text, configured_commands):
++    """匹配整句话，并保留 exit_commands 里已有的自定义口令。"""
++    if not isinstance(text, str):
++        return False
++    phrase = _normalize(text)
++    return bool(phrase) and (
++        any(phrase == _normalize(command) for command in configured_commands)
++        or _SLEEP_COMMAND.fullmatch(phrase) is not None
++    )
++
++
++async def enter_sleep(conn, *, goodbye=False):
++    """关闭当前语音会话，由设备回到唤醒词监听状态。"""
++    if conn.sleep_pending or conn.stop_event.is_set():
++        return
++    conn.sleep_pending = True
++    conn.close_after_chat = True
++    conn.tutor_stage = None
++    try:
++        if goodbye:
++            from core.handle.tutorFlow import _speak
++
++            async with asyncio.timeout(8):
++                await _speak(conn, GOODBYE)
++    except Exception as error:
++        conn.logger.bind(tag=__name__).warning(f"休眠提示播放失败: {error}")
++    finally:
++        if not conn.stop_event.is_set():
++            await conn.close()
++
++
++async def sleep_if_idle(conn):
++    if (
++        not conn.need_bind
++        and not conn.calling
++        and not conn.incoming_call
++        and not conn.client_is_speaking
++        and not conn.close_after_chat
++        and conn.last_activity_time > 0
++        and time.time() * 1000 - conn.last_activity_time >= IDLE_SECONDS * 1000
++    ):
++        conn.logger.bind(tag=__name__).info("空闲 15 秒，进入休眠")
++        await enter_sleep(conn, goodbye=True)
++        return True
++    return False
+diff --git a/core/handle/textHandler/listenMessageHandler.py b/core/handle/textHandler/listenMessageHandler.py
+--- a/core/handle/textHandler/listenMessageHandler.py
++++ b/core/handle/textHandler/listenMessageHandler.py
+@@ -27,12 +27,15 @@
+         return TextMessageType.LISTEN
+ 
+     async def handle(self, conn: "ConnectionHandler", msg_json: Dict[str, Any]) -> None:
++        if conn.sleep_pending:
++            return
+         if "mode" in msg_json:
+             conn.client_listen_mode = msg_json["mode"]
+             conn.logger.bind(tag=TAG).debug(
+                 f"客户端拾音模式：{conn.client_listen_mode}"
+             )
+         if msg_json["state"] == "start":
++            conn.last_activity_time = time.time() * 1000
+             # AutoStop 设备在播报结束后才发 start。首个应答不再等唤醒计时器。
+             if conn.client_listen_mode == "auto" and not conn.client_is_speaking:
+                 conn.just_woken_up = False
+diff --git a/core/handle/tutorFlow.py b/core/handle/tutorFlow.py
+--- a/core/handle/tutorFlow.py
++++ b/core/handle/tutorFlow.py
+@@ -84,7 +84,6 @@
+     if getattr(conn, "tutor_stage", None) == "review":
+         _post("/reset", {})
+     conn.tutor_stage = None
+-    conn.tutor_prompt_id = None
+ 
+ 
+ async def tutor_wake(conn, text):
+@@ -103,27 +102,8 @@
+ 
+ 
+ async def _ask_confirm(conn, prompt):
+-    prompt_id = object()
+-    conn.tutor_prompt_id = prompt_id
+     conn.tutor_stage = "confirm"
+     await _speak(conn, prompt)
+-    if conn.tutor_prompt_id is prompt_id:
+-        asyncio.create_task(_confirm_watch(conn, prompt_id))
+-
+-
+-async def _confirm_watch(conn, prompt_id):
+-    """每次重问都从播报结束重新计时。"""
+-    await asyncio.sleep(10)
+-    if conn.tutor_prompt_id is not prompt_id or conn.tutor_stage != "confirm":
+-        return
+-    conn.tutor_stage = None
+-    try:
+-        await _speak(conn, "想好了再叫我。")
+-        await asyncio.sleep(2)
+-        if conn.tutor_prompt_id is prompt_id:
+-            await conn.close()
+-    except Exception:
+-        pass
+ 
+ 
+ async def tutor_handle(conn, text):
+@@ -132,7 +112,6 @@
+     t = (text or "").strip()
+     phrase = re.sub(r"[\s，。、？！,.?!]", "", t)
+     if not stage:
+-        conn.tutor_prompt_id = None
+         # 普通对话里主动说“开始复习/开始学习”才进入
+         if phrase.removesuffix("吧") in TUTOR_WORDS:
+             d = _get("/confirm_prompt")
+@@ -144,7 +123,6 @@
+         _leave_review(conn)
+         return False
+     if stage == "confirm":
+-        conn.tutor_prompt_id = None
+         yes = phrase in CONFIRM_YES
+         if not yes and phrase not in NO_WORDS:
+             # 没听清/答非所问：再问一次，不退出
+diff --git a/core/providers/tools/server_plugins/plugin_executor.py b/core/providers/tools/server_plugins/plugin_executor.py
+--- a/core/providers/tools/server_plugins/plugin_executor.py
++++ b/core/providers/tools/server_plugins/plugin_executor.py
+@@ -100,7 +100,7 @@
+         tools = {}
+ 
+         # 获取必要的函数
+-        necessary_functions = ["handle_exit_intent", "get_lunar"]
++        necessary_functions = ["get_lunar"]
+ 
+         # 获取配置中的函数
+         config_functions = self.config["Intent"][
+@@ -111,7 +111,9 @@
+         config_functions = self._expand_plugin_names(config_functions)
+ 
+         # 合并所有需要的函数
+-        all_required_functions = list(set(necessary_functions + config_functions))
++        all_required_functions = set(necessary_functions + config_functions)
++        # 休眠只能由整句语音口令或空闲计时触发。
++        all_required_functions.discard("handle_exit_intent")
+ 
+         for func_name in all_required_functions:
+             func_item = all_function_registry.get(func_name)

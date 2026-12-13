@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN" data-page="debug"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单题练习 · 小伴</title>
+<style>
+.debug-layout {display:grid;grid-template-columns:minmax(220px,285px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.debug-tools {position:sticky;top:75px;padding:20px 0;border-block:1px solid var(--ink)}
+.debug-tools label {display:grid;gap:5px;margin-bottom:18px;color:var(--muted);font-size:13px}
+.debug-tools input,.debug-tools select {width:100%;min-height:44px;background:var(--surface);border:1px solid var(--line);border-radius:5px;padding:8px 10px}
+#run {margin:0 0 24px;padding:17px 20px;background:var(--accent);color:white;animation:sheet-in 200ms ease-out}
+#run-feedback {color:#e2ebf3} #run-status[data-error="true"] {color:#ffd3be}
+#count {font-variant-numeric:tabular-nums;font-weight:600;padding:12px 0;border-top:2px solid var(--ink)}
+#results {margin:0;padding:0;list-style:none} #results li {display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 6px;border-top:1px solid var(--line);transition:background 160ms}
+.question-figure {display:block;width:min(100%,320px);height:auto;margin:10px 0}
+#results li:hover,#results li:focus-within {background:var(--surface-2)} #results li>div {min-width:0;overflow-wrap:anywhere}
+.stem {font-size:16px;font-weight:600;line-height:1.5} .muted {color:var(--muted);font-size:12px} code.muted {font:11px var(--font-mono);color:var(--meta)}
+#results button {flex:none;min-height:42px;padding:5px 11px;border:1px solid var(--line);background:var(--surface);color:var(--accent);border-radius:4px;cursor:pointer;transition:color 130ms,background 130ms,transform 130ms}
+#results button:hover,#results button:focus-visible {background:var(--accent);color:white} #results button:active {transform:translateY(1px)} #results button:disabled {opacity:.55}
+#notice:not(:empty) {color:var(--danger);margin-bottom:16px} @keyframes sheet-in {from {opacity:0;transform:translateY(5px)} to {opacity:1;transform:none}}
+@media(max-width:740px){.debug-layout{grid-template-columns:minmax(0,1fr);gap:16px}.debug-tools{position:static;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 0}.debug-tools label{min-width:0;margin:0}.debug-tools label:first-child{grid-column:1/-1}}
+
+#report {border:1px solid var(--line);background:var(--surface);padding:clamp(14px,3vw,26px);margin:0 0 22px;border-radius:12px}
+#report header,.totals,#actions {display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+#report header {justify-content:space-between}
+#report h2 {font-size:19px;margin:0}
+#report button {border:1px solid var(--line);background:var(--surface);color:var(--accent);padding:10px 14px;border-radius:8px;cursor:pointer}
+#actions button:first-child {background:var(--accent);color:white}
+.totals {margin:16px 0;gap:8px}
+.totals span {background:var(--surface-2);padding:8px 12px;border-radius:6px;font-size:14px}
+#report details {margin-top:16px;font-size:14px} #report summary {cursor:pointer}
+#history {line-height:1.8;overflow-wrap:anywhere}
+#run {grid-column:1/-1;overflow-wrap:anywhere}
+</style>
+<link rel="stylesheet" href="./knowledge.css"><script src="./book-filter.js"></script></head><body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./index.html" aria-label="小伴 · 学习工作台">
+      <span class="brand-mark">小伴</span>
+    </a>
+    <nav class="nav" aria-label="主要导航">
+      <a href="./index.html">家长选课</a>
+      <a href="./debug.html" aria-current="page">单题练习</a>
+      <a href="./knowledge.html">知识星图</a>
+      <a href="./knowledge-tree.html" title="课程思维导图">知识树</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+<header class="page-head"><div><h1>单题练习</h1><p class="lede">选一道题，让小伴出题。</p></div></header>
+<p id="notice" role="alert"></p>
+
+<section id="report" hidden aria-live="polite">
+<header><h2>本轮练习报告</h2><a href="./knowledge.html">查看知识星图 ↗</a></header>
+<div class="totals" id="totals"></div><p id="advice"></p><div id="actions"></div>
+<details><summary>查看作答过程</summary><ol id="history"></ol></details>
+<p class="muted">仅统计本页本轮有判分的作答，提示后重试单独计次。刷新页面会清空本轮报告。</p>
+<button id="reset-round" type="button">开始新一轮</button>
+</section>
+<section id="catalog" class="debug-layout" hidden>
+<div class="debug-tools"><section id="run" hidden aria-live="polite"><p class="stem" id="run-title"></p><p id="run-status"></p><p id="run-feedback"></p></section><div id="books" hidden></div><label>题号或题目<input id="query" type="search" placeholder="查找题目"></label>
+<label>学科<select id="subject"><option value="">全部学科</option></select></label>
+<label>课文<select id="lesson"><option value="">全部课文</option></select></label></div>
+<div><p id="count" aria-live="polite"></p><ul id="results"></ul></div></section></main>
+<script>
+const byId = id => document.getElementById(id);
+const statusText = {
+  queued: "等待小伴接题",
+  claimed: "小伴正在准备播报",
+  ready: "小伴已出题，可以作答",
+  feedback: "小伴正在播报作答反馈",
+  done: "本题已完成",
+  failed: "小伴未能完成出题或判分",
+  expired: "等待时间过长，请再试一次"
+};
+let questions = [];
+let books = [];
+let book = "";
+// 只看当前年级学期的题，不同册分开练。
+const inBook = question => !book || question.book_id === book;
+let generation = 0;
+let sending = false;
+let timer;
+
+async function request(path, data) {
+  const options = {
+    cache: "no-store",
+    headers: {},
+    signal: AbortSignal.timeout(10000)
+  };
+  if (data !== undefined) {
+    options.method = "POST";
+    options.headers["Content-Type"] = "application/json";
+    options.body = JSON.stringify(data);
+  }
+  const response = await fetch("api/local-debug/" + path, options);
+  if (!response.ok) {
+    const errors = {
+      403: "请使用这台电脑的本机地址或同一局域网内的地址打开", 404: "找不到这道题",
+      409: "小伴已收到另一道题", 503: "小伴暂时无法出题"
+    };
+    throw new Error(errors[response.status] || "暂时无法出题，请稍后再试");
+  }
+  return response.json();
+}
+
+function filterOptions(select, empty, values) {
+  const value = select.value;
+  select.replaceChildren(new Option(empty, ""));
+  for (const item of new Set(values)) select.add(new Option(item, item));
+  if ([...select.options].some(option => option.value === value)) select.value = value;
+}
+
+function render() {
+  const subject = byId("subject").value;
+  const lesson = byId("lesson").value;
+  const query = byId("query").value.toLowerCase().replace(/[\s\p{P}]/gu, "");
+  const rows = questions.filter(question => inBook(question) &&
+    (!subject || question.subject === subject) && (!lesson || question.lesson === lesson) &&
+    [question.qid, question.stem, question.lesson, question.module].some(field =>
+      field.toLowerCase().replace(/[\s\p{P}]/gu, "").includes(query)));
+  const list = document.createDocumentFragment();
+  for (const question of rows) {
+    const row = document.createElement("li");
+    const copy = document.createElement("div");
+    const title = document.createElement("div");
+    title.className = "stem";
+    title.textContent = question.stem;
+    const details = document.createElement("div");
+    details.className = "muted";
+    details.textContent = [
+      question.subject, question.lesson, question.period_label || `第 ${question.period} 课时`,
+      question.module, question.bank
+    ].filter(Boolean).join(" · ");
+    const id = document.createElement("code");
+    id.className = "muted";
+    id.textContent = question.qid;
+    copy.append(title, details, id);
+    if (question.figure_url) {
+      const figure = document.createElement("img");
+      figure.className = "question-figure";
+      figure.alt = "题目配图";
+      figure.loading = "lazy";
+      figure.src = question.figure_url;
+      copy.append(figure);
+    }
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "让小伴出题";
+    button.disabled = sending;
+    button.setAttribute("aria-label", "让小伴出题：" + question.stem);
+    button.addEventListener("click", () => start(question));
+    row.append(copy, button);
+    list.append(row);
+  }
+  byId("count").textContent = rows.length ? `${rows.length} 道题` : "没有匹配的题目";
+  byId("results").replaceChildren(list);
+}
+
+const round = new Map();
+const labels = {good:"独立答对", assisted:"提示后完成", partial:"部分答对", fuzzy:"部分答对", wrong:"待巩固", weak:"待巩固"};
+byId("reset-round").onclick = () => {
+  round.clear();
+  byId("history").replaceChildren();
+  byId("report").hidden = true;
+  byId("run").hidden = true;
+};
+function report(run) {
+  if (run.phase !== "done" || !Object.hasOwn(labels,run.verdict) || round.has(run.id)) return;
+  round.set(run.id,run);
+  const rows = [...round.values()];
+  const practiced = new Set(rows.map(x=>x.qid));
+  const lookup = id => questions.find(q=>q.qid===id);
+  const next = (run.siblings || []).filter(id=>!practiced.has(id)).map(lookup).find(Boolean);
+  const earlier = rows.slice(0,-1).some(x=>run.point && x.point===run.point && x.qid!==run.qid && x.verdict!=="good");
+  byId("report").hidden = false;
+  byId("totals").replaceChildren(...[...new Set(Object.values(labels))].map(label=>{
+    const item = document.createElement("span");
+    item.textContent = label+"  "+rows.filter(x=>labels[x.verdict]===label).length;
+    return item;
+  }));
+  const entry = document.createElement("li");
+  entry.textContent = [run.qid,lookup(run.qid)?.lesson,labels[run.verdict],run.transcript].filter(Boolean).join(" · ");
+  byId("history").append(entry);
+  const actions=byId("actions");
+  actions.replaceChildren();
+  function action(title,q,retry) {
+    const button=document.createElement("button");
+    button.type="button";button.textContent=title;
+    button.onclick=()=>start(q,retry);
+    actions.append(button);
+  }
+  const advice = [earlier && run.verdict==="good" ? "换题后已独立答对，可以先练其他内容。" : labels[run.verdict]+"。"];
+  if (run.hint && lookup(run.qid)) {
+    advice.push(run.hint);
+    action("提示后再试",lookup(run.qid),run.id);
+  }
+  if (next && !(earlier && run.verdict==="good")) {
+    advice.push("同一知识点还可以练 "+next.qid+" · "+next.lesson+"。");
+    action("再练一道",next);
+  } else if (!next && run.verdict!=="good") {
+    advice.push("本轮没有可推荐的同知识点新题，建议稍后复习原题。");
+  }
+  byId("advice").textContent=advice.join(" ");
+  byId("report").scrollIntoView({block:"nearest"});
+}
+function showRun(run) {
+  if (run.phase==="queued") {
+    byId("actions").replaceChildren();
+    byId("advice").textContent="本题结束后更新建议。";
+  }
+  byId("reset-round").disabled=["queued","claimed","ready","feedback"].includes(run.phase);
+  report(run);
+  const status = byId("run-status");
+  status.dataset.phase = run.phase;
+  status.textContent = statusText[run.phase] || "等待小伴回应";
+  status.dataset.error = String(["failed", "expired"].includes(run.phase));
+  byId("run-feedback").textContent = [
+    run.transcript && "小伴听到：" + run.transcript, run.feedback
+  ].filter(Boolean).join(" · ");
+}
+
+async function poll(id, current) {
+  try {
+    const run = await request("run?id=" + encodeURIComponent(id));
+    if (current !== generation) return;
+    showRun(run);
+    if (["queued", "claimed", "ready", "feedback"].includes(run.phase)) {
+      timer = setTimeout(() => poll(id, current), 900);
+    }
+  } catch {
+    if (current !== generation) return;
+    byId("run-status").textContent = "暂时看不到作答结果，可以重新选题。";
+    byId("reset-round").disabled=false;
+    byId("run-status").dataset.error = "true";
+  }
+}
+
+async function start(question,retry) {
+  if (sending) return;
+  sending = true;
+  const current = ++generation;
+  clearTimeout(timer);
+  byId("run").hidden = false;
+  byId("run-title").textContent = question.stem;
+  byId("notice").textContent = "";
+  showRun({ phase: "queued" });
+  const runPanel = byId("run");
+  const bounds = runPanel.getBoundingClientRect();
+  if (bounds.top < 60 || bounds.bottom > innerHeight) runPanel.scrollIntoView({block: "center"});
+  for (const button of byId("results").querySelectorAll("button")) button.disabled = true;
+  try {
+    const run = await request("run", { qid: question.qid, retry_of: retry });
+    showRun(run);
+    timer = setTimeout(() => poll(run.id, current), 500);
+  } catch (error) {
+    byId("run-status").textContent = error.message;
+    byId("reset-round").disabled=false;
+    byId("run-status").dataset.error = "true";
+  } finally {
+    sending = false;
+    for (const button of byId("results").querySelectorAll("button")) button.disabled = false;
+  }
+}
+
+async function openCatalog() {
+  try {
+    ({ questions, books = [] } = await request("questions"));
+    byId("catalog").hidden = false;
+    book = window.XiaobanBook ? XiaobanBook.pick(books) : "";
+    if (window.XiaobanBook && books.length) XiaobanBook.mount(byId("books"), books, book, id => {
+      book = id;
+      refreshOptions();
+    });
+    refreshOptions();
+  } catch (error) {
+    byId("notice").textContent = error.message;
+  }
+}
+function refreshOptions() {
+  const own = questions.filter(inBook);
+  filterOptions(byId("subject"), "全部学科", own.map(question => question.subject));
+  const subject = byId("subject").value;
+  filterOptions(byId("lesson"), "全部课文", own
+    .filter(question => !subject || question.subject === subject)
+    .map(question => question.lesson));
+  render();
+}
+
+openCatalog();
+byId("query").addEventListener("input", render);
+byId("lesson").addEventListener("change", render);
+byId("subject").addEventListener("change", refreshOptions);
+</script>
+</body>
+</html>

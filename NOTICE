@@ -1,0 +1,25 @@
+小伴伴学机器人
+Copyright 2026 小伴项目
+
+本项目的部分代码来自以下上游开源项目，按原许可使用：
+
+1. xiaozhi-esp32
+   MIT License, Copyright (c) 2024 Xiaoxia
+   https://github.com/78/xiaozhi-esp32
+   用途：ESP32 设备固件底座（音频链路、WebSocket 协议、LVGL 显示框架、板级驱动）。
+   本仓库中的对应部分：firmware/xiaozhi_tutor/ 下的板级代码与改动，main/ 下的应用层改动。
+
+2. xiaozhi-esp32-server
+   MIT License, Copyright (c) 2025 xinnan-tech
+   https://github.com/xinnan-tech/xiaozhi-esp32-server
+   用途：语音服务底座（VAD / ASR / TTS、会话管理、大模型对话）。
+   本仓库中的对应部分：server/xiaozhi-*.patch、server/smart-turn.patch，
+   以及 firmware/xiaozhi_tutor/server/ 下的伴学流程与知识桥接模块。
+
+上述 MIT 代码仍按其原许可分发；本仓库其余代码以 Apache-2.0 分发（见 LICENSE）。
+
+其他说明：
+
+- 题库参照人教版教材编写，仅用于本项目教学与演示。教材原文与 PDF 不随本仓库分发。
+- ASR / VAD / TTS 模型权重不随本仓库分发。
+- 学生答题记录不属于本仓库内容。

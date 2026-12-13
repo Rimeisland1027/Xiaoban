@@ -1,0 +1,75 @@
+--- handoff/2026-12-07-english-silence-3500/before/silero.py	2026-12-06 23:48:05.160689800 +0900
++++ E:/xiaoban-dev/src/xiaozhi-server/core/providers/vad/silero.py	2026-12-06 23:53:55.998726700 +0900
+@@ -51,7 +50,18 @@
+             config.get("reading_silence_duration_ms", 1000)
+         )
+         )
++        # 英语整句口答：真机反馈 2 秒仍会抢话，2026-12-06 放宽到 3.5 秒。
+         self.english_silence_ms = int(
+-            config.get("english_silence_duration_ms", 2000)
++            config.get("english_silence_duration_ms", 3500)
++        )
++        # 句末先说「可能说完了」，再做一次半句判断；判断说没说完就放到硬上限。
++        # 硬上限必须有：孩子答错了、永远说不完整时，不能一直等。
++        self.english_cap_ms = int(
++            config.get("english_cap_duration_ms", 6000)
++        )
++        logger.bind(tag=TAG).info(
++            f"断句阈值: 英语整句 {self.english_silence_ms}ms（硬上限 {self.english_cap_ms}ms）"
++            f" / 认读 {self.reading_silence_ms}ms / 普通对话 {self.auto_silence_ms}ms"
+         )
+ 
+     def _init_connection_state(self, conn):
+@@ -91,6 +101,21 @@
+             )
+             if batch_auto:
+                 quiet_ms = self.auto_silence_ms
++                probing = False
+                 if getattr(conn, "tutor_stage", None) in ("review", "debug"):
+                     answer_mode = getattr(conn, "tutor_answer_mode", None)
+                     if answer_mode == "reading":
+                         quiet_ms = self.reading_silence_ms
+                     elif answer_mode == "english":
++                        # 到点先不结束，做一次「半句话」判断；判断在途或判定没说完，
++                        # 就把这一轮放到硬上限，避免孩子答错时一直等下去。
++                        probing = True
+                         quiet_ms = self.english_silence_ms
++                        if (
++                            getattr(conn, "vad_probe_pending", False)
++                            or getattr(conn, "vad_probe_extend", False)
++                        ):
++                            quiet_ms = self.english_cap_ms
+@@ -151,6 +170,11 @@
+                         conn.vad_silence_samples = 0
+                         conn.vad_voiced_samples += WINDOW_SAMPLES
+                         conn.vad_idle_samples = 0
++                        # 又开始说了：探测状态全部复位，下一次停顿时重新判断
++                        conn.vad_probe_stage = 0
++                        conn.vad_probe_pending = False
++                        conn.vad_probe_extend = False
++                        conn.vad_probe_due = False
+                         voice_in_packet = True
+                     elif conn.client_have_voice:
+                         conn.vad_silence_samples += WINDOW_SAMPLES
+@@ -161,7 +185,20 @@
+                                 conn.vad_silence_samples = 0
+                                 conn.vad_voiced_samples = 0
+                                 conn.vad_idle_samples = 0
+-                        elif conn.vad_silence_samples >= quiet_samples:
++                        elif (
++                            probing
++                            and not getattr(conn, "vad_probe_stage", 0)
++                            and conn.vad_silence_samples
++                            >= self.english_silence_ms * SAMPLE_RATE_HZ // 1000
++                        ):
++                            # 到句末阈值：先挂一次探测，等它回话，本轮不结束
++                            conn.vad_probe_stage = 1
++                            conn.vad_probe_pending = True
++                            conn.vad_probe_due = True
++                        elif (
++                            conn.vad_silence_samples >= quiet_samples
++                            and not getattr(conn, "vad_probe_pending", False)
++                        ):
+                             conn.client_voice_stop = True
+                     elif not waiting_in_tutor_session(conn):
+                         conn.vad_idle_samples += WINDOW_SAMPLES

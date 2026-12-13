@@ -1,0 +1,28 @@
+--- a/core/providers/asr/base.py
++++ b/core/providers/asr/base.py
+@@ -77,7 +77,10 @@
+                 # 直接使用asr_audio中的PCM数据
+                 pcm_bytes = b"".join(conn.asr_audio)
+                 # 检查是否有足够的音频数据（每帧1920字节，15帧约28800字节）
+-                if len(pcm_bytes) > 1920 * 15:
++                reading = (getattr(conn, "tutor_stage", None) == "review"
++                           and getattr(conn, "tutor_answer_mode", None) in ("reading", "english", "math"))
++                min_bytes = 3200 if reading else 1920 * 15
++                if len(pcm_bytes) > min_bytes:
+                     await self.handle_voice_stop(conn, [pcm_bytes])
+                 conn.reset_audio_states()
+ 
+@@ -163,6 +166,13 @@
+             # 检查文本长度
+             text_len, _ = remove_punctuation_and_length(content_for_length_check)
+             self.stop_ws_connection()
++
++            if (not text_len and getattr(conn, "tutor_stage", None) == "review"
++                    and getattr(conn, "tutor_answer_mode", None) in ("reading", "english", "math")):
++                from core.handle.tutorFlow import tutor_handle
++
++                await tutor_handle(conn, "")
++                return
+ 
+             if text_len > 0:
+                 # 本轮声纹身份快照，随调用链供 MCP 接入点工具使用

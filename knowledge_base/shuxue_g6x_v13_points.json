@@ -1,0 +1,2200 @@
+{
+  "学科": "数学",
+  "册次": "六年级下册",
+  "版本": "v1.3-Codex",
+  "覆盖": {
+    "strong": 68,
+    "weak": 2,
+    "none": 0,
+    "out": 4,
+    "questions": 200,
+    "valid_questions": 200,
+    "denominator": 70,
+    "units": {
+      "1": {
+        "strong": 5,
+        "questions": 14,
+        "valid_questions": 14
+      },
+      "2": {
+        "strong": 8,
+        "questions": 25,
+        "valid_questions": 25
+      },
+      "3": {
+        "strong": 15,
+        "questions": 42,
+        "valid_questions": 42
+      },
+      "4": {
+        "strong": 16,
+        "questions": 47,
+        "valid_questions": 47,
+        "out": 2
+      },
+      "5": {
+        "strong": 2,
+        "questions": 7,
+        "valid_questions": 7
+      },
+      "6": {
+        "weak": 2,
+        "questions": 65,
+        "valid_questions": 65,
+        "strong": 22,
+        "out": 2
+      }
+    },
+    "rule": "D1 对位、D2 可作答、D3 判据可用才计；D4 单列。全量结构重算，内容采用人工抽验并按发现纠正。"
+  },
+  "知识点": [
+    {
+      "kp_id": "MA6X-K001",
+      "name": "用正负数表示相反意义的量",
+      "kind": "概念",
+      "unit_no": 1,
+      "lesson_id": "MATH6X-01",
+      "textbook_pages": "p2–3、p6",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "按规定的正方向用正负数记录量",
+        "说出正负数在情境中表示的含义"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "整数、小数的读写（前册）"
+      ],
+      "standard_ref": "课标 2022·第三学段·综合与实践（主题活动“如何表达具有相反意义的量”）·3.IP.01·p49（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K002",
+      "name": "读负数并判断正数、负数和0",
+      "kind": "概念",
+      "unit_no": 1,
+      "lesson_id": "MATH6X-01",
+      "textbook_pages": "p3–4",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "比较判断"
+      ],
+      "sub_goals": [
+        "读出负数",
+        "判断一个数是正数、负数还是0"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "分数、小数的读法（前册）"
+      ],
+      "standard_ref": "课标 2022·第三学段·综合与实践（主题活动“如何表达具有相反意义的量”）·3.IP.01·p49（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K003",
+      "name": "比较零上温度与零下温度的高低",
+      "kind": "理解应用",
+      "unit_no": 1,
+      "lesson_id": "MATH6X-01",
+      "textbook_pages": "p2、p4",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "比较两个温度谁高谁低",
+        "说出比较的依据"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K001"
+      ],
+      "standard_ref": "课标 2022·第三学段·综合与实践（主题活动“如何表达具有相反意义的量”）·3.IP.01·p49（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "note": "教材只在温度情境里比较（p4 做一做 1），不出抽象负数比大小",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K004",
+      "name": "用直线上的点表示正负数（文字描述位置）",
+      "kind": "理解应用",
+      "unit_no": 1,
+      "lesson_id": "MATH6X-01",
+      "textbook_pages": "p4–5、p7",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "枚举列举"
+      ],
+      "sub_goals": [
+        "由离0的方向和距离说出点表示的数",
+        "已知与某点的距离找出全部可能的位置"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K001",
+        "K002"
+      ],
+      "standard_ref": "课标 2022·第三学段·综合与实践（主题活动“如何表达具有相反意义的量”）·3.IP.01·p49（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "note": "教材用带箭头的直线图；本题库改为文字描述位置，不依赖图",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K005",
+      "name": "用正负数表示增长率（负增长、零增长）",
+      "kind": "理解应用",
+      "unit_no": 1,
+      "lesson_id": "MATH6X-01",
+      "textbook_pages": "p7",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "计算增长的百分率",
+        "用负数或0表示减少或持平"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "求一个数比另一个数多（少）百分之几（六上）",
+        "K001"
+      ],
+      "standard_ref": "课标 2022·第三学段·综合与实践（主题活动“如何表达具有相反意义的量”）·3.IP.01·p49（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）；另见 课标 2022·第三学段·统计与概率·3.SP.04·p40",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K006",
+      "name": "把折扣与百分数互相改写",
+      "kind": "概念",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p8",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "单位换算"
+      ],
+      "sub_goals": [
+        "把几折改写成百分数",
+        "把百分数改写成几折"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "百分数的意义（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K007",
+      "name": "求打折后的现价和比原价便宜的钱",
+      "kind": "计算操作",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p8、p13",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "求打折后的现价",
+        "求比原价便宜多少钱"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K006",
+        "小数乘法（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K008",
+      "name": "已知折扣和现价（或少付的钱）求原价",
+      "kind": "理解应用",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p13、p82",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "已知现价求原价",
+        "已知少付的钱求原价"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K006",
+        "已知一个数的百分之几是多少求这个数（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K009",
+      "name": "把成数与百分数互相改写",
+      "kind": "概念",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p9",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "单位换算"
+      ],
+      "sub_goals": [
+        "把几成改写成百分数",
+        "把几成几改写成百分数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "百分数的意义（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K010",
+      "name": "解决成数问题",
+      "kind": "理解应用",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p9、p13",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "求增加或减少几成后的量",
+        "已知增加几成后的量求原来的量"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K009"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K011",
+      "name": "计算应纳税额",
+      "kind": "理解应用",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p10、p14",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "说出应纳税额等于应纳税部分乘税率",
+        "计算应纳税额（含先去掉免税部分）"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K006"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K012",
+      "name": "计算利息和到期本息和",
+      "kind": "理解应用",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p11、p14",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "说出利息等于本金乘利率乘存期",
+        "计算利息",
+        "计算到期本息和"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K006",
+        "小数乘法（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4
+    },
+    {
+      "kp_id": "MA6X-K013",
+      "name": "比较满减与打折哪种更省钱",
+      "kind": "理解应用",
+      "unit_no": 2,
+      "lesson_id": "MATH6X-02",
+      "textbook_pages": "p12、p14",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "按“每满…减…”算出实付钱数",
+        "比较两种方式选出更省钱的"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K007"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.04·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K014",
+      "name": "说出圆柱的底面、侧面和高的特征",
+      "kind": "概念",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p16–17",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "说出两个底面是大小一样的圆、侧面是曲面",
+        "说出高是两个底面圆心之间的距离"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "圆的认识（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K015",
+      "name": "说出圆柱侧面展开图与底面周长、高的关系",
+      "kind": "概念",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p18",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "说出展开长方形的长等于底面周长、宽等于高",
+        "由底面半径和高求展开长方形的长和宽"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K014",
+        "圆的周长（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K016",
+      "name": "说出平面图形旋转后得到的立体图形及其尺寸",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p17、p31、p34",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "说出长方形绕一边旋转得到圆柱、直角三角形绕一条直角边旋转得到圆锥",
+        "说出旋转后底面半径和高各是多少"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K014"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K017",
+      "name": "计算圆柱的侧面积",
+      "kind": "计算操作",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p20–21",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "由底面周长和高求侧面积",
+        "由底面半径（直径）和高求侧面积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K015",
+        "圆的周长（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K018",
+      "name": "计算圆柱的表面积（按实际情况确定底面个数）",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p20–23",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "用侧面积加两个底面积求表面积",
+        "按实际情况判断要算几个底面"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K017",
+        "圆的面积（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K019",
+      "name": "用进一法取材料用量的近似数",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p21",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "估算判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "说出材料问题要用进一法",
+        "按进一法取到指定数位"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "近似数（四上、五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.06·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K020",
+      "name": "说出圆柱体积公式的推导依据",
+      "kind": "概念",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p24",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "算理一步",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "说出拼成的近似长方体的底面积、高与圆柱的对应关系"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "长方体体积（五下）",
+        "圆面积推导（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "Q19 和 Q20 虽任务标签不同，均实际要求圆柱和切拼体底面积、高对应，后者在推导中复用该关系。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K021",
+      "name": "计算圆柱的体积",
+      "kind": "计算操作",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p24–27",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "由底面积和高求体积",
+        "由底面半径（直径）和高求体积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K020"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K022",
+      "name": "已知圆柱的体积求高或底面积",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p27–28",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "由体积和底面积求高",
+        "由体积和高求底面积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K021"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K023",
+      "name": "计算圆柱形容器的容积并判断够不够",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p25、p28",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "单位换算",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "把立方厘米换成毫升或升",
+        "比较容积与需要的量判断够不够"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K021",
+        "容积单位（五下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）；课标 2022·第三学段·图形与几何·3.GG.04·p32",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K024",
+      "name": "用体积不变的方法求物体或容器的体积",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p26、p28",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "说出水面上升（下降）部分的体积等于物体的体积",
+        "计算这部分体积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K021"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.04·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K025",
+      "name": "说出圆锥的特征",
+      "kind": "概念",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p30–31",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "说出圆锥的底面是圆、侧面是曲面、有一个顶点",
+        "说出圆锥的高是从顶点到底面圆心的距离"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "圆的认识（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K026",
+      "name": "说出圆锥与等底等高圆柱的体积关系",
+      "kind": "概念",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p32、p34",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "说出等底等高时圆锥的体积是圆柱的三分之一",
+        "判断缺少等底等高条件的说法"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K021"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4
+    },
+    {
+      "kp_id": "MA6X-K027",
+      "name": "计算圆锥的体积",
+      "kind": "计算操作",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p33–35",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "由底面积和高求体积",
+        "由底面半径（直径、周长）和高求体积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K026"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K028",
+      "name": "解决圆柱与圆锥体积相等的问题",
+      "kind": "理解应用",
+      "unit_no": 3,
+      "lesson_id": "MATH6X-03",
+      "textbook_pages": "p35",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "体积和底面积分别相等时求高",
+        "体积和高分别相等时求底面积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K026"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K029",
+      "name": "说出比例的意义并判断两个比能否组成比例",
+      "kind": "概念",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p38、p41",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "比较判断",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "说出比例是表示两个比相等的式子",
+        "用比值判断两个比能否组成比例"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "比的意义、求比值（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.08·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K030",
+      "name": "指出比例的内项外项并用基本性质判断",
+      "kind": "概念",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p39、p41",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "算理一步"
+      ],
+      "sub_goals": [
+        "指出比例的外项和内项",
+        "用外项积等于内项积判断能否组成比例"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K029"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.08·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4
+    },
+    {
+      "kp_id": "MA6X-K031",
+      "name": "由两个乘积相等写出比例",
+      "kind": "理解应用",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p39、p41–42",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "枚举列举",
+        "算理一步"
+      ],
+      "sub_goals": [
+        "由两个乘积相等写出比例"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K030"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.08·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K032",
+      "name": "解比例",
+      "kind": "计算操作",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p40、p42",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "算理一步",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "根据基本性质把比例写成乘积相等的式子",
+        "求出未知项"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K030",
+        "解简易方程（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.08·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）；课标 2022·第三学段·数与代数",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K033",
+      "name": "判断两种量是否成正比例",
+      "kind": "概念",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p43–44、p47",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "判断两种量是否成正比例",
+        "说出理由（比值一定）"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K029"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.09·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K034",
+      "name": "判断两种量成正比例、反比例还是不成比例",
+      "kind": "概念",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p45–46、p63–64、p84",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "判断两种量是否成反比例",
+        "区分正比例、反比例和不成比例"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K033"
+      ],
+      "standard_ref": "课标 2022 第三学段未单列“成反比例的量”（3.NA.09 只写成正比的量；学脉图把正比例、反比例都挂在 3.NA.09 下，属整理方归类，未核）；教材按 2014 版保留本内容",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4,
+      "objective_basis": "教材目标（人教版六下教材编排，作为本册教材目标保留）",
+      "standard_mapping": "课标直接对应：推断（课标 2022 第三学段未单列该内容，对应关系为复核侧推断，未经原文逐条核实）"
+    },
+    {
+      "kp_id": "MA6X-K035",
+      "name": "由正比例关系的一组对应值求另一个值（文字表格，不看图象）",
+      "kind": "理解应用",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p43–44",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "由比值一定求对应的量"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K033"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.09·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "note": "教材 p44 用图象估值；读图版本依赖图，已排除，本行只考文字表格",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K036",
+      "name": "说出比例尺的意义并把线段比例尺改写成数值比例尺",
+      "kind": "概念",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p51–52",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "单位换算"
+      ],
+      "sub_goals": [
+        "说出比例尺是图上距离与实际距离的比",
+        "把“图上1厘米表示实际多少”改写成数值比例尺"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K029",
+        "长度单位换算（前册）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.10·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K037",
+      "name": "求比例尺",
+      "kind": "计算操作",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p52、p54、p64",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "单位换算",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "统一单位后求比例尺"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K036"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.10·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K038",
+      "name": "由比例尺求实际距离",
+      "kind": "计算操作",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p52、p55、p84",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "单位换算",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "由图上距离和比例尺求实际距离"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K036",
+        "K032"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.10·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K039",
+      "name": "由比例尺求图上距离",
+      "kind": "计算操作",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p53、p55",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "单位换算",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "由实际距离和比例尺求图上距离"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K036",
+        "K032"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.10·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K040",
+      "name": "按给定的比在方格纸上画出放大或缩小后的图形",
+      "kind": "计算操作",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p58、p61",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "画出放大或缩小后的图形"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K036"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.10·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "written",
+      "evidence_mode": "手写作品",
+      "scope": "范围外（手写）",
+      "note": "只能用作图证明；口述的一步拆为 K040-O；须手写或作图证明（K-3.7、K-6.6），口述子目标另列",
+      "rating": "N/A：范围外（手写），不计入评级分母",
+      "question_count": 0,
+      "rating_reason": "范围外（手写）"
+    },
+    {
+      "kp_id": "MA6X-K040-O",
+      "name": "说出按比放大或缩小后的边长和变化（口述一步）",
+      "kind": "理解应用",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p58、p61、p64",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "按给定的比说出放大或缩小后的边长",
+        "说出放大缩小后形状不变、大小改变"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K029"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.10·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "parent_kp": "MA6X-K040",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K041",
+      "name": "用正比例关系解决问题",
+      "kind": "理解应用",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p59–62",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "找出比值一定的两种量并求未知量"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K033",
+        "K032"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.09·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K042",
+      "name": "用反比例关系解决问题",
+      "kind": "理解应用",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p60–62",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "找出乘积一定的两种量并求未知量"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K034",
+        "K032"
+      ],
+      "standard_ref": "课标 2022 第三学段未单列“成反比例的量”（3.NA.09 只写成正比的量；学脉图把正比例、反比例都挂在 3.NA.09 下，属整理方归类，未核）；教材按 2014 版保留本内容",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3,
+      "objective_basis": "教材目标（人教版六下教材编排，作为本册教材目标保留）",
+      "standard_mapping": "课标直接对应：推断（课标 2022 第三学段未单列该内容，对应关系为复核侧推断，未经原文逐条核实）"
+    },
+    {
+      "kp_id": "MA6X-K043",
+      "name": "描点画出正比例关系的图象",
+      "kind": "计算操作",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p44",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "读图读刻度"
+      ],
+      "sub_goals": [
+        "在方格纸上描点连线"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K033"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.09·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "written",
+      "evidence_mode": "手写作品",
+      "scope": "范围外（手写）",
+      "note": "只能用作图证明；口述的一步拆为 K043-O；须手写或作图证明（K-3.7、K-6.6），口述子目标另列",
+      "rating": "N/A：范围外（手写），不计入评级分母",
+      "question_count": 0,
+      "rating_reason": "范围外（手写）"
+    },
+    {
+      "kp_id": "MA6X-K043-O",
+      "name": "说出正比例关系的点连起来的形状（口述一步）",
+      "kind": "概念",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-04",
+      "textbook_pages": "p44",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "说出成正比例的两种量对应的点在一条经过0点的直线上"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K033"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.09·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "parent_kp": "MA6X-K043",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K044",
+      "name": "用齿轮关系求后齿轮圈数和蹬一圈的路程",
+      "kind": "理解应用",
+      "unit_no": 4,
+      "lesson_id": "MATH6X-05",
+      "textbook_pages": "p65–66",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "由前齿轮齿数乘前圈数等于后齿轮齿数乘后圈数求后齿轮圈数",
+        "由车轮周长求蹬一圈的路程"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K041",
+        "圆的周长（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.10·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K045",
+      "name": "用鸽巢原理求“总有一个至少”的数",
+      "kind": "理解应用",
+      "unit_no": 5,
+      "lesson_id": "MATH6X-06",
+      "textbook_pages": "p67–68、p70",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "求总有一个抽屉至少放几个",
+        "说明为什么"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "有余数的除法（二下）"
+      ],
+      "standard_ref": "课标 2022 第三学段未检出“鸽巢问题”专条；学脉图把它挂在 3.NA.06（估算）下，归类存疑，按 3.NA.10（数量关系）与推理意识引用",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4,
+      "objective_basis": "教材目标（人教版六下教材编排，作为本册教材目标保留）",
+      "standard_mapping": "课标直接对应：推断（课标 2022 第三学段未单列该内容，对应关系为复核侧推断，未经原文逐条核实）"
+    },
+    {
+      "kp_id": "MA6X-K046",
+      "name": "求保证摸出同色至少要摸的个数",
+      "kind": "理解应用",
+      "unit_no": 5,
+      "lesson_id": "MATH6X-06",
+      "textbook_pages": "p69–70",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "枚举列举"
+      ],
+      "sub_goals": [
+        "说出保证有2个同色至少要摸出的个数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K045"
+      ],
+      "standard_ref": "课标 2022 第三学段未检出“鸽巢问题”专条；学脉图把它挂在 3.NA.06（估算）下，归类存疑，按 3.NA.10（数量关系）与推理意识引用",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K047",
+      "name": "说出数的分类和相互关系",
+      "kind": "概念",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p72、p74",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "比较判断"
+      ],
+      "sub_goals": [
+        "判断一个数属于整数、分数、正数、负数中的哪些",
+        "说出自然数与整数的包含关系"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K002",
+        "分数、小数的意义（前册）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.02·p23（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "弱",
+      "rating_reason": "Q01 只判是否整数，Q02 只判集合包含，分类范围及变式不足。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K048",
+      "name": "把小数、分数、百分数互相改写",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p74",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "把分数改写成小数和百分数",
+        "把百分数改写成分数或小数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "分数与小数互化（五下）",
+        "百分数与小数、分数互化（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.02·p23（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K049",
+      "name": "判断奇数偶数、质数合数的说法",
+      "kind": "概念",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p74",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "判断一个数是质数还是合数",
+        "判断说法的对错并举出反例"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "因数与倍数（五下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.01·p23（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K050",
+      "name": "根据一个乘法算式直接写出相关算式的得数",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p78",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "算理一步",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "说出因数（被除数、除数）变化时积（商）怎样变化并写出得数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "积的变化规律（四上）",
+        "小数乘除法（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.04·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K051",
+      "name": "用运算律进行简便计算",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p76、p78",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "算理一步",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "说出用到的运算律",
+        "求出简便计算的结果"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "运算律（四下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.04·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K052",
+      "name": "在实际问题中选择合适的方法估算",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p76、p79",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "估算判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "说出估算的结论",
+        "说出往大估还是往小估的理由"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "估算（前册）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.06·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4
+    },
+    {
+      "kp_id": "MA6X-K053",
+      "name": "用含字母的式子表示数量关系并求值",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p80–81",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "回忆事实",
+        "口算结果"
+      ],
+      "sub_goals": [
+        "说出含字母的式子表示的意义",
+        "代入数值求式子的值"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "用字母表示数（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.07·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "弱",
+      "rating_reason": "Q19 解释含字母式，Q20/21 有代入变式，但无为式义再设变式，且原题未要求自己写出模型式。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K054",
+      "name": "列方程解决实际问题",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p80、p82",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "找出等量关系求出未知数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "解简易方程（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.05·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）；课标 2022·第三学段·数与代数",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K055",
+      "name": "按比分配解决问题",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p84",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "按给定的比求各部分的量"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "比的应用（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.08·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K056",
+      "name": "说出平面图形的面积公式并计算",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p86、p89",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "说出常见平面图形的面积公式",
+        "用公式求面积"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "多边形面积（五上）",
+        "圆的面积（六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.03·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K057",
+      "name": "判断角和三角形的说法并说明理由",
+      "kind": "概念",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p86、p88",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "判断说法的对错",
+        "说出理由或反例"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "角、三角形（四上、四下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.01·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K058",
+      "name": "说出立体图形体积的统一公式",
+      "kind": "概念",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p87",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "算理一步"
+      ],
+      "sub_goals": [
+        "说出长方体、正方体、圆柱的体积都可以用底面积乘高计算"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K021",
+        "长方体体积（五下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K059",
+      "name": "用体积不变解决熔铸问题",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p37、p90",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "说出熔铸前后体积不变并求出所求的量"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K021",
+        "K027"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.05·p32（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K060",
+      "name": "说出图形运动是否改变形状和大小",
+      "kind": "概念",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p91",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实",
+        "比较判断"
+      ],
+      "sub_goals": [
+        "说出平移、旋转、轴对称不改变形状和大小",
+        "说出放大缩小只改变大小"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "平移、旋转、轴对称（前册）",
+        "K040-O"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.11·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "Q37 在一组变换中找出保形保大小的成员，Q38 对缩放直接判断同一形状／大小不变量；是同一比较对象的互补变式。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K061",
+      "name": "补全轴对称图形或画出对称轴",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p92",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "在方格纸上补全或画出对称轴"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "轴对称（四下、五下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.11·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "written",
+      "evidence_mode": "手写作品",
+      "scope": "范围外（手写）",
+      "note": "只能用作图证明；口述的一步拆为 K061-O；须手写或作图证明（K-3.7、K-6.6），口述子目标另列",
+      "rating": "N/A：范围外（手写），不计入评级分母",
+      "question_count": 0,
+      "rating_reason": "范围外（手写）"
+    },
+    {
+      "kp_id": "MA6X-K061-O",
+      "name": "说出常见轴对称图形对称轴的条数（口述一步）",
+      "kind": "概念",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p92",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "说出常见轴对称图形有几条对称轴"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "轴对称（四下、五下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.11·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "parent_kp": "MA6X-K061",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K062",
+      "name": "用方向和距离描述位置",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p93–94",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模",
+        "回忆事实"
+      ],
+      "sub_goals": [
+        "由“甲在乙的什么方向多远”说出乙在甲的什么方向多远"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "位置与方向（三下、六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·图形与几何·3.GG.08·p33（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K063",
+      "name": "根据要描述的情况选择合适的统计图",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p95、p97",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "从条形、折线、扇形统计图中选出合适的一种"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "统计图（四上、五下、六上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.02·p39（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K064",
+      "name": "计算平均数（含去掉最高分和最低分）",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p97",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "口算结果",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "求一组数据的平均数",
+        "按去掉最高分和最低分的规则求平均分"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "平均数（四下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.01·p39（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K065",
+      "name": "判断可能性的大小",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p98",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "比较判断",
+        "解释理由"
+      ],
+      "sub_goals": [
+        "说出一定、不可能或可能性大小"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "可能性（五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·统计与概率·3.SP.07·p40（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K066",
+      "name": "找出点数与线段条数的规律",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p99",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "枚举列举",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "说出几个点最多能连多少条线段"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "线段（四上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.07·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    },
+    {
+      "kp_id": "MA6X-K067",
+      "name": "用列表或等量代换进行推理",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p100–101、p103",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "解释理由",
+        "枚举列举"
+      ],
+      "sub_goals": [
+        "根据条件推出结论",
+        "用等量代换求出符号代表的数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K054"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.05·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 4
+    },
+    {
+      "kp_id": "MA6X-K070",
+      "name": "按规律填数、判断周期排列并求多边形内角和",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p102",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "枚举列举",
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "按数列规律说出所缺的数",
+        "用周期规律判断第几个是什么",
+        "由多边形边数求内角和"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K066",
+        "多边形内角和（四下）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数量关系）·3.NA.07·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "note": "kp_id 按补拆顺序编号（自查 K-3.6 页表时补入），排在 K067 之后",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K068",
+      "name": "用竖式笔算小数四则运算",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p75、p78",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "算理一步"
+      ],
+      "sub_goals": [
+        "写出完整的竖式计算过程"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "小数四则运算（四下、五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.04·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "written",
+      "evidence_mode": "手写作品",
+      "scope": "范围外（手写）",
+      "note": "完整竖式只能纸笔证明；口述的一步拆为 K068-O；须手写或作图证明（K-3.7、K-6.6），口述子目标另列",
+      "rating": "N/A：范围外（手写），不计入评级分母",
+      "question_count": 0,
+      "rating_reason": "范围外（手写）"
+    },
+    {
+      "kp_id": "MA6X-K068-O",
+      "name": "说出小数乘法积的小数位数和小数加减的对位（口述一步）",
+      "kind": "计算操作",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p75",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "算理一步"
+      ],
+      "sub_goals": [
+        "说出小数乘法积有几位小数",
+        "说出小数加减要把小数点对齐"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "小数四则运算（四下、五上）"
+      ],
+      "standard_ref": "课标 2022·第三学段·数与代数（数与运算）·3.NA.04·p24（学脉图 cms-2022 转述，https://xuemaitu.com/standards/cms-2022/；教育部原 PDF 原页未核）",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "parent_kp": "MA6X-K068",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 3
+    },
+    {
+      "kp_id": "MA6X-K069",
+      "name": "用杠杆平衡关系（刻度乘棋子数一定）求棋子数",
+      "kind": "理解应用",
+      "unit_no": 6,
+      "lesson_id": "MATH6X-07",
+      "textbook_pages": "p108–109",
+      "page_check": "文字提取",
+      "skill_tags": [
+        "数量关系建模"
+      ],
+      "sub_goals": [
+        "由一边的刻度和棋子数求另一边应放的棋子数"
+      ],
+      "split_checked": true,
+      "items": "N/A：数学运算类知识点，不属于 items 类",
+      "requires": [
+        "K042"
+      ],
+      "standard_ref": "课标 2022 第三学段未单列“成反比例的量”（3.NA.09 只写成正比的量；学脉图把正比例、反比例都挂在 3.NA.09 下，属整理方归类，未核）；教材按 2014 版保留本内容",
+      "proof_mode": "oral",
+      "evidence_mode": "口头语义",
+      "scope": "题库内",
+      "rating": "强",
+      "rating_reason": "当前题库的文本覆盖证据满足①–⑤。",
+      "question_count": 2
+    }
+  ]
+}

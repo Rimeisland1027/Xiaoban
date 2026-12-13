@@ -1,0 +1,16 @@
+[Unit]
+Description=whisper.cpp inference server (zh, base model)
+After=network.target
+
+[Service]
+Type=simple
+User=ecs-user
+Group=ecs-user
+WorkingDirectory=/home/ecs-user/whisper.cpp
+ExecStart=/home/ecs-user/whisper.cpp/build/bin/whisper-server -m /home/ecs-user/whisper.cpp/models/ggml-base.bin -t 2 -l zh --host 127.0.0.1 --port 8097
+Restart=always
+RestartSec=3
+Environment=LD_LIBRARY_PATH=/home/ecs-user/whisper.cpp/build/bin
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=Banxue robot backend v3 (Paraformer ONNX + LLM + frame render)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/opt/banxue
+ExecStart=/opt/banxue-venv/bin/python /opt/banxue/bi_service_v3.py
+Restart=always
+RestartSec=2
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

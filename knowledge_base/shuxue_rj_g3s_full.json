@@ -1,0 +1,3480 @@
+{
+  "schema_version": "1.1-voice",
+  "unit": {
+    "subject": "数学",
+    "grade": "三年级上册",
+    "edition": "人教版 2022年8月第2版",
+    "title": "三年级上册数学全册口答题",
+    "lessons": [
+      {
+        "lesson_id": "MATH3S-FULL-01",
+        "lesson_no": 1,
+        "unit_no": 1,
+        "title": "时、分、秒",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-01-P01",
+            "title": "秒与时间单位",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-01-M01",
+                "name": "秒针读数",
+                "knowledge_points": [
+                  "秒针读数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "钟表上秒针走过八个小格，一共过了几秒？",
+                    "spoken_text": "钟表上秒针走过八个小格，一共过了几秒？",
+                    "answer": "8秒",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "2–3",
+                    "source_knowledge_point": "识别秒针并读秒数",
+                    "assessment_target": "秒针读数",
+                    "practical_source": true,
+                    "explanation": "说出八秒。",
+                    "numeric_answer": {
+                      "value": 8,
+                      "units": [
+                        "秒",
+                        "秒钟"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M02",
+                "name": "理解 1 分等于 60 秒",
+                "knowledge_points": [
+                  "理解 1 分等于 60 秒"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "秒针刚好走了一整圈，分针往前走了几个小格？",
+                    "spoken_text": "秒针刚好走了一整圈，分针往前走了几个小格？",
+                    "answer": "1个小格",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "2–3",
+                    "source_knowledge_point": "理解 1 分等于 60 秒",
+                    "assessment_target": "理解 1 分等于 60 秒",
+                    "practical_source": false,
+                    "explanation": "秒针走一圈是六十秒，也就是一分，分针走一小格。",
+                    "numeric_answer": {
+                      "value": 1,
+                      "units": [
+                        "个小格",
+                        "小格",
+                        "格",
+                        "个格",
+                        "个"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M03",
+                "name": "单位选择",
+                "knowledge_points": [
+                  "单位选择"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "拍一下手，用几秒、几分钟，还是几小时？",
+                    "spoken_text": "拍一下手，用几秒、几分钟，还是几小时？",
+                    "answer": "几秒（用秒作单位）",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "3、6",
+                    "source_knowledge_point": "体验并选择时间单位",
+                    "assessment_target": "单位选择",
+                    "practical_source": false,
+                    "explanation": "选秒这一量级，不要求精确测量。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-01-P02",
+            "title": "单位换算和经过时间",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-01-M04",
+                "name": "时与分互换",
+                "knowledge_points": [
+                  "时与分互换"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "4 小时是多少分钟？",
+                    "spoken_text": "四小时是多少分钟？",
+                    "answer": "240分钟",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "4",
+                    "source_knowledge_point": "时与分互换",
+                    "assessment_target": "时与分互换",
+                    "practical_source": false,
+                    "explanation": "四乘六十得二百四十。",
+                    "numeric_answer": {
+                      "value": 240,
+                      "units": [
+                        "分钟",
+                        "分"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M05",
+                "name": "分与秒互换及比较",
+                "knowledge_points": [
+                  "分与秒互换及比较"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一分十秒和六十八秒，哪个更长？长几秒？",
+                    "spoken_text": "一分十秒和六十八秒，哪个更长？长几秒？",
+                    "answer": "一分十秒更长，长2秒",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "4、6",
+                    "source_knowledge_point": "分与秒互换及比较",
+                    "assessment_target": "分与秒互换及比较",
+                    "practical_source": false,
+                    "explanation": "一分十秒是七十秒；须答对方向和差值。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M06",
+                "name": "区分时刻与经过时间",
+                "knowledge_points": [
+                  "区分时刻与经过时间"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "小宁七点半出门，走了十二分钟。她是几点出门的？",
+                    "spoken_text": "小宁七点半出门，走了十二分钟。她是几点出门的？",
+                    "answer": "七点半",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "5",
+                    "source_knowledge_point": "区分时刻与经过时间",
+                    "assessment_target": "区分时刻与经过时间",
+                    "practical_source": false,
+                    "explanation": "能区别时刻和经过的时间。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M07",
+                "name": "同一小时内求经过时间",
+                "knowledge_points": [
+                  "同一小时内求经过时间"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "九点十四分开始读书，九点三十六分结束，读了多久？",
+                    "spoken_text": "九点十四分开始读书，九点三十六分结束，读了多久？",
+                    "answer": "22分钟",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "5–8",
+                    "source_knowledge_point": "同一小时内求经过时间",
+                    "assessment_target": "同一小时内求经过时间",
+                    "practical_source": false,
+                    "explanation": "三十六减十四得二十二。",
+                    "numeric_answer": {
+                      "value": 22,
+                      "units": [
+                        "分钟",
+                        "分"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M08",
+                "name": "跨整时计算经过时间",
+                "knowledge_points": [
+                  "跨整时计算经过时间"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "十点五十二分到十一点零六分，过了几分钟？",
+                    "spoken_text": "十点五十二分到十一点零六分，过了几分钟？",
+                    "answer": "14分钟",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "5–8",
+                    "source_knowledge_point": "跨整时计算经过时间",
+                    "assessment_target": "跨整时计算经过时间",
+                    "practical_source": false,
+                    "explanation": "到十一点八分钟，再加六分钟。",
+                    "numeric_answer": {
+                      "value": 14,
+                      "units": [
+                        "分钟",
+                        "分"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-01-M09",
+                "name": "由时长推起止时刻",
+                "knowledge_points": [
+                  "由时长推起止时刻"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-01-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "电影上午十一点零八分结束，放了二十分钟。几点开始？",
+                    "spoken_text": "电影上午十一点零八分结束，放了二十分钟。几点开始？",
+                    "answer": "上午10点48分",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "6–8",
+                    "source_knowledge_point": "由时长推起止时刻",
+                    "assessment_target": "由时长推起止时刻",
+                    "practical_source": false,
+                    "explanation": "接受十点四十八、10:48等同义读法。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-02",
+        "lesson_no": 2,
+        "unit_no": 2,
+        "title": "万以内的加法和减法（一）",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-02-P01",
+            "title": "两位数口算",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-02-M01",
+                "name": "两位数加两位数的不进位口算",
+                "knowledge_points": [
+                  "两位数加两位数的不进位口算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "口算三十四加二十五，得多少？",
+                    "spoken_text": "口算三十四加二十五，得多少？",
+                    "answer": "59",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "10",
+                    "source_knowledge_point": "两位数加两位数的不进位口算",
+                    "assessment_target": "两位数加两位数的不进位口算",
+                    "practical_source": false,
+                    "explanation": "三十四加二十五得五十九。",
+                    "numeric_answer": {
+                      "value": 59,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M02",
+                "name": "两位数加两位数的进位口算",
+                "knowledge_points": [
+                  "两位数加两位数的进位口算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "口算四十八加三十七，得多少？",
+                    "spoken_text": "口算四十八加三十七，得多少？",
+                    "answer": "85",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "10",
+                    "source_knowledge_point": "两位数加两位数的进位口算",
+                    "assessment_target": "两位数加两位数的进位口算",
+                    "practical_source": false,
+                    "explanation": "四十八加三十七得八十五。",
+                    "numeric_answer": {
+                      "value": 85,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M03",
+                "name": "两位数减两位数的不退位口算",
+                "knowledge_points": [
+                  "两位数减两位数的不退位口算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "口算八十七减三十四，得多少？",
+                    "spoken_text": "口算八十七减三十四，得多少？",
+                    "answer": "53",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "11",
+                    "source_knowledge_point": "两位数减两位数的不退位口算",
+                    "assessment_target": "两位数减两位数的不退位口算",
+                    "practical_source": false,
+                    "explanation": "八十七减三十四得五十三。",
+                    "numeric_answer": {
+                      "value": 53,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M04",
+                "name": "两位数减两位数的退位口算",
+                "knowledge_points": [
+                  "两位数减两位数的退位口算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "口算七十二减二十六，得多少？",
+                    "spoken_text": "口算七十二减二十六，得多少？",
+                    "answer": "46",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "11",
+                    "source_knowledge_point": "两位数减两位数的退位口算",
+                    "assessment_target": "两位数减两位数的退位口算",
+                    "practical_source": false,
+                    "explanation": "七十二减二十六得四十六。",
+                    "numeric_answer": {
+                      "value": 46,
+                      "units": []
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-02-P02",
+            "title": "整十数加减与估算",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-02-M05",
+                "name": "几百几十加几百几十",
+                "knowledge_points": [
+                  "几百几十加几百几十"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三百六十加二百七十，得多少？",
+                    "spoken_text": "三百六十加二百七十，得多少？",
+                    "answer": "630",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "14",
+                    "source_knowledge_point": "几百几十加几百几十",
+                    "assessment_target": "几百几十加几百几十",
+                    "practical_source": false,
+                    "explanation": "三十六个十加二十七个十等于六十三个十。",
+                    "numeric_answer": {
+                      "value": 630,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M06",
+                "name": "几百几十减几百几十",
+                "knowledge_points": [
+                  "几百几十减几百几十"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "八百三十减四百六十，得多少？",
+                    "spoken_text": "八百三十减四百六十，得多少？",
+                    "answer": "370",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "14",
+                    "source_knowledge_point": "几百几十减几百几十",
+                    "assessment_target": "几百几十减几百几十",
+                    "practical_source": false,
+                    "explanation": "八十三个十减四十六个十等于三十七个十。",
+                    "numeric_answer": {
+                      "value": 370,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M07",
+                "name": "估数时明确近似到哪一位",
+                "knowledge_points": [
+                  "估数时明确近似到哪一位"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "二百四十八最接近哪个整百数？",
+                    "spoken_text": "二百四十八最接近哪个整百数？",
+                    "answer": "200",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "15–17",
+                    "source_knowledge_point": "估数时明确近似到哪一位",
+                    "assessment_target": "估数时明确近似到哪一位",
+                    "practical_source": false,
+                    "explanation": "二百四十八离二百比离三百近。",
+                    "numeric_answer": {
+                      "value": 200,
+                      "units": []
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 3,
+            "period_id": "MATH3S-FULL-02-P03",
+            "title": "估算与加减应用",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-02-M08",
+                "name": "根据实际问题选择估算办法",
+                "knowledge_points": [
+                  "根据实际问题选择估算办法"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "礼堂有八百个座位。两批学生都不到四百人，座位够吗？说说为什么。",
+                    "spoken_text": "礼堂有八百个座位。两批学生都不到四百人，座位够吗？说说为什么。",
+                    "answer": "够，每批都不超过400人",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。两批学生都少于四百人，所以总人数少于八百。"
+                    ],
+                    "textbook_pages": "15–17",
+                    "source_knowledge_point": "根据实际问题选择估算办法",
+                    "assessment_target": "根据实际问题选择估算办法",
+                    "practical_source": false,
+                    "explanation": "两批学生都少于四百人，所以总人数少于八百。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M09",
+                "name": "区分“大约多少”与“实际多少”",
+                "knowledge_points": [
+                  "区分“大约多少”与“实际多少”"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "台灯二百九十八元，书包一百零四元。一共要付多少钱？",
+                    "spoken_text": "台灯二百九十八元，书包一百零四元。一共要付多少钱？",
+                    "answer": "402元",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "15–20",
+                    "source_knowledge_point": "区分“大约多少”与“实际多少”",
+                    "assessment_target": "区分“大约多少”与“实际多少”",
+                    "practical_source": false,
+                    "explanation": "需要精确相加，约四百不足以回答。",
+                    "numeric_answer": {
+                      "value": 402,
+                      "units": [
+                        "元",
+                        "块",
+                        "块钱",
+                        "元钱"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-02-M10",
+                "name": "根据数量关系选择加减",
+                "knowledge_points": [
+                  "根据数量关系选择加减"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-02-Q10",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "图书角一共有七十四本书，其中三十八本是故事书。其他书有几本？",
+                    "spoken_text": "图书角一共有七十四本书，其中三十八本是故事书。其他书有几本？",
+                    "answer": "36本",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "12–13、16–20",
+                    "source_knowledge_point": "根据数量关系选择加减",
+                    "assessment_target": "根据数量关系选择加减",
+                    "practical_source": false,
+                    "explanation": "总数减去故事书数。",
+                    "numeric_answer": {
+                      "value": 36,
+                      "units": [
+                        "本",
+                        "本书"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-03",
+        "lesson_no": 3,
+        "unit_no": 3,
+        "title": "测量",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-03-P01",
+            "title": "毫米和分米",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-03-M01",
+                "name": "毫米刻度推理",
+                "knowledge_points": [
+                  "毫米刻度推理"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "直尺上一厘米平均分成十小格。一小格是几毫米？",
+                    "spoken_text": "直尺上一厘米平均分成十小格。一小格是几毫米？",
+                    "answer": "1毫米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "21–22",
+                    "source_knowledge_point": "认识毫米及毫米刻度",
+                    "assessment_target": "毫米刻度推理",
+                    "practical_source": true,
+                    "explanation": "一厘米等于十毫米。",
+                    "numeric_answer": {
+                      "value": 1,
+                      "units": [
+                        "毫米"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M02",
+                "name": "非零起点尺读数",
+                "knowledge_points": [
+                  "非零起点尺读数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一张纸条的两端分别对着直尺的三厘米和九厘米刻度。纸条长多少？",
+                    "spoken_text": "一张纸条的两端分别对着直尺的三厘米和九厘米刻度。纸条长多少？",
+                    "answer": "6厘米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "21–22",
+                    "source_knowledge_point": "用直尺测量和记录长度",
+                    "assessment_target": "非零起点尺读数",
+                    "practical_source": true,
+                    "explanation": "用终点刻度减起点刻度。",
+                    "numeric_answer": {
+                      "value": 6,
+                      "units": [
+                        "厘米",
+                        "公分"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M03",
+                "name": "分米与厘米",
+                "knowledge_points": [
+                  "分米与厘米"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "两分米长的纸带等于多少厘米？",
+                    "spoken_text": "两分米长的纸带等于多少厘米？",
+                    "answer": "20厘米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "23",
+                    "source_knowledge_point": "建立 1 分米的长度表象",
+                    "assessment_target": "分米与厘米",
+                    "practical_source": true,
+                    "explanation": "一分米等于十厘米。",
+                    "numeric_answer": {
+                      "value": 20,
+                      "units": [
+                        "厘米",
+                        "公分"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M04",
+                "name": "米、分米、厘米、毫米换算与比较",
+                "knowledge_points": [
+                  "米、分米、厘米、毫米换算与比较"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三分米和二百九十五毫米，哪一个长，长多少？",
+                    "spoken_text": "三分米和二百九十五毫米，哪一个长，长多少？",
+                    "answer": "三分米长5毫米",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "23–25",
+                    "source_knowledge_point": "米、分米、厘米、毫米换算与比较",
+                    "assessment_target": "米、分米、厘米、毫米换算与比较",
+                    "practical_source": false,
+                    "explanation": "三分米是三百毫米，两者相差五毫米。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M05",
+                "name": "选取合适的短长度单位",
+                "knowledge_points": [
+                  "选取合适的短长度单位"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "量硬币的厚度，用毫米还是米？",
+                    "spoken_text": "量硬币的厚度，用毫米还是米？",
+                    "answer": "毫米",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "24–25",
+                    "source_knowledge_point": "选取合适的短长度单位",
+                    "assessment_target": "选取合适的短长度单位",
+                    "practical_source": false,
+                    "explanation": "硬币薄，毫米适合描述其厚度。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-03-P02",
+            "title": "千米",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-03-M06",
+                "name": "建立 1 千米的路程表象",
+                "knowledge_points": [
+                  "建立 1 千米的路程表象"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "操场一圈四百米。走两圈再走二百米，总共走了几千米？",
+                    "spoken_text": "操场一圈四百米。走两圈再走二百米，总共走了几千米？",
+                    "answer": "1千米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "26",
+                    "source_knowledge_point": "建立 1 千米的路程表象",
+                    "assessment_target": "建立 1 千米的路程表象",
+                    "practical_source": false,
+                    "explanation": "两圈八百米，加二百米等于一千米。",
+                    "numeric_answer": {
+                      "value": 1,
+                      "units": [
+                        "千米",
+                        "公里"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M07",
+                "name": "千米与米互换",
+                "knowledge_points": [
+                  "千米与米互换"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三千六百米等于几千米几米？",
+                    "spoken_text": "三千六百米等于几千米几米？",
+                    "answer": "3千米600米",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "27–30",
+                    "source_knowledge_point": "千米与米互换",
+                    "assessment_target": "千米与米互换",
+                    "practical_source": false,
+                    "explanation": "三千米加六百米。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M08",
+                "name": "估测路程",
+                "knowledge_points": [
+                  "估测路程"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "每分钟大约走七十米，二十分钟大约能走多少米？",
+                    "spoken_text": "每分钟大约走七十米，二十分钟大约能走多少米？",
+                    "answer": "约1400米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "27–30",
+                    "source_knowledge_point": "估测路程",
+                    "assessment_target": "估测路程",
+                    "practical_source": false,
+                    "explanation": "七十乘二十。",
+                    "numeric_answer": {
+                      "value": 1400,
+                      "units": [
+                        "米"
+                      ],
+                      "approximate": true
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 3,
+            "period_id": "MATH3S-FULL-03-P03",
+            "title": "吨、运输与单位表达",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-03-M09",
+                "name": "认识吨及其适用量级",
+                "knowledge_points": [
+                  "认识吨及其适用量级"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一辆大卡车能装八克、八千克还是八吨的货物？",
+                    "spoken_text": "一辆大卡车能装八克、八千克还是八吨的货物？",
+                    "answer": "八吨",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "31–32",
+                    "source_knowledge_point": "认识吨及其适用量级",
+                    "assessment_target": "认识吨及其适用量级",
+                    "practical_source": false,
+                    "explanation": "选择符合大卡车载货量级的单位。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M10",
+                "name": "吨与千克换算和计算",
+                "knowledge_points": [
+                  "吨与千克换算和计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q10",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三吨货物运走八百千克，还剩多少千克？",
+                    "spoken_text": "三吨货物运走八百千克，还剩多少千克？",
+                    "answer": "2200千克",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "32–35",
+                    "source_knowledge_point": "吨与千克换算和计算",
+                    "assessment_target": "吨与千克换算和计算",
+                    "practical_source": false,
+                    "explanation": "三吨等于三千千克。",
+                    "numeric_answer": {
+                      "value": 2200,
+                      "units": [
+                        "千克",
+                        "公斤"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M11",
+                "name": "列举并验证运输方案",
+                "knowledge_points": [
+                  "列举并验证运输方案"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q11",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "有两辆车，每辆最多装三吨。货物分成两批两吨、两批一吨。每批不能拆，两辆车怎么分？",
+                    "spoken_text": "有两辆车，每辆最多装三吨。货物分成两批两吨、两批一吨。每批不能拆，两辆车怎么分？",
+                    "answer": "每辆装一批两吨和一批一吨",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "33–35",
+                    "source_knowledge_point": "列举并验证运输方案",
+                    "assessment_target": "列举并验证运输方案",
+                    "practical_source": false,
+                    "explanation": "四批恰好各用一次，且每辆不超三吨。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M12",
+                "name": "同一量选择不同单位表达",
+                "knowledge_points": [
+                  "同一量选择不同单位表达"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q12",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一千米二百米和一千二百米，表示的路程一样长吗？",
+                    "spoken_text": "一千米二百米和一千二百米，表示的路程一样长吗？",
+                    "answer": "一样长",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "35",
+                    "source_knowledge_point": "同一量选择不同单位表达",
+                    "assessment_target": "同一量选择不同单位表达",
+                    "practical_source": false,
+                    "explanation": "两种表达都等于一千二百米。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-03-M13",
+                "name": "有序列举恰好运完的方案",
+                "knowledge_points": [
+                  "有序列举恰好运完的方案"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-03-Q13",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "要运三十吨货。每趟装满六吨或九吨。只用六吨车，要几趟？两种车都用，又要各跑几趟？",
+                    "spoken_text": "要运三十吨货。每趟装满六吨或九吨。只用六吨车，要几趟？两种车都用，又要各跑几趟？",
+                    "answer": "六吨车5趟；或六吨车2趟和九吨车2趟",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "33",
+                    "source_knowledge_point": "有序列举恰好运完的方案",
+                    "assessment_target": "有序列举恰好运完的方案",
+                    "practical_source": false,
+                    "explanation": "列出两种方案。九吨车可以跑零到三趟，只有零趟和两趟时剩余吨数能用六吨车恰好运完。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-04",
+        "lesson_no": 4,
+        "unit_no": 4,
+        "title": "万以内的加法和减法（二）",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-04-P01",
+            "title": "笔算加法与验算",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-04-M01",
+                "name": "口述数位对齐",
+                "knowledge_points": [
+                  "口述数位对齐"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "列竖式算三百二十七加四十五。四十五的四，要和上面的哪个数字对齐？",
+                    "spoken_text": "列竖式算三百二十七加四十五。四十五的四，要和上面的哪个数字对齐？",
+                    "answer": "跟2对齐",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "36–37",
+                    "source_knowledge_point": "笔算时相同数位对齐",
+                    "assessment_target": "口述数位对齐",
+                    "practical_source": true,
+                    "explanation": "二和四都在十位。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M02",
+                "name": "口述进位",
+                "knowledge_points": [
+                  "口述进位"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "算二百四十六加一百三十七时，个位相加得十三。个位写几，向十位进几？",
+                    "spoken_text": "算二百四十六加一百三十七时，个位相加得十三。个位写几，向十位进几？",
+                    "answer": "写3，进1",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "37–39",
+                    "source_knowledge_point": "某一位满十向上一位进一",
+                    "assessment_target": "口述进位",
+                    "practical_source": true,
+                    "explanation": "十三个一换成一个十和三个一。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M03",
+                "name": "连续进位计算",
+                "knowledge_points": [
+                  "连续进位计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "七百八十九加四百六十五，结果是多少？",
+                    "spoken_text": "七百八十九加四百六十五，结果是多少？",
+                    "answer": "1254",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "37–40",
+                    "source_knowledge_point": "连续进位及百位进到千位",
+                    "assessment_target": "连续进位计算",
+                    "practical_source": true,
+                    "explanation": "个位、十位、百位都有进位，结果含千位。",
+                    "numeric_answer": {
+                      "value": 1254,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M04",
+                "name": "用交换加数的位置验算",
+                "knowledge_points": [
+                  "用交换加数的位置验算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三百二十八加一百九十五等于五百二十三。交换两个加数后，用哪道算式验算？",
+                    "spoken_text": "三百二十八加一百九十五等于五百二十三。交换两个加数后，用哪道算式验算？",
+                    "answer": "195加328等于523",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "38–40",
+                    "source_knowledge_point": "用交换加数的位置验算",
+                    "assessment_target": "用交换加数的位置验算",
+                    "practical_source": false,
+                    "explanation": "交换两个加数，和仍为五百二十三。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-04-P02",
+            "title": "笔算减法与验算",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-04-M05",
+                "name": "不退位减法计算",
+                "knowledge_points": [
+                  "不退位减法计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "六百四十八减三十六，结果是多少？",
+                    "spoken_text": "六百四十八减三十六，结果是多少？",
+                    "answer": "612",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "41",
+                    "source_knowledge_point": "不退位减法与数位对齐",
+                    "assessment_target": "不退位减法计算",
+                    "practical_source": true,
+                    "explanation": "正确完成不退位减法。",
+                    "numeric_answer": {
+                      "value": 612,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M06",
+                "name": "一次退位计算",
+                "knowledge_points": [
+                  "一次退位计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "五百六十二减二百二十七，得多少？",
+                    "spoken_text": "五百六十二减二百二十七，得多少？",
+                    "answer": "335",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "41",
+                    "source_knowledge_point": "单次退位减法",
+                    "assessment_target": "一次退位计算",
+                    "practical_source": true,
+                    "explanation": "个位向十位退一，结果三百三十五。",
+                    "numeric_answer": {
+                      "value": 335,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M07",
+                "name": "连续退位计算",
+                "knowledge_points": [
+                  "连续退位计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "四百零二减一百五十七，得多少？",
+                    "spoken_text": "四百零二减一百五十七，得多少？",
+                    "answer": "245",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "41–42",
+                    "source_knowledge_point": "连续退位及十位为零时借位",
+                    "assessment_target": "连续退位计算",
+                    "practical_source": true,
+                    "explanation": "正确完成十位有零的连续退位减法。",
+                    "numeric_answer": {
+                      "value": 245,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M08",
+                "name": "用加法或减法验算差",
+                "knowledge_points": [
+                  "用加法或减法验算差"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "五百零三减二百七十八等于二百二十五。你能说一道加法算式验算吗？",
+                    "spoken_text": "五百零三减二百七十八等于二百二十五。你能说一道加法算式验算吗？",
+                    "answer": "225加278等于503",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "42–46",
+                    "source_knowledge_point": "用加法或减法验算差",
+                    "assessment_target": "用加法或减法验算差",
+                    "practical_source": false,
+                    "explanation": "两个加数可交换。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 3,
+            "period_id": "MATH3S-FULL-04-P03",
+            "title": "估算与应用",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-04-M09",
+                "name": "估计和、差的范围并排查错误",
+                "knowledge_points": [
+                  "估计和、差的范围并排查错误"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "五百零二加一百九十八。把两个数都估到最接近的整百，和大约是多少？",
+                    "spoken_text": "五百零二加一百九十八。把两个数都估到最接近的整百，和大约是多少？",
+                    "answer": "约700",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "43–49",
+                    "source_knowledge_point": "估计和、差的范围并排查错误",
+                    "assessment_target": "估计和、差的范围并排查错误",
+                    "practical_source": false,
+                    "explanation": "五百加二百。",
+                    "numeric_answer": {
+                      "value": 700,
+                      "units": [],
+                      "approximate": true
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M10",
+                "name": "用数量关系解决连续变化问题",
+                "knowledge_points": [
+                  "用数量关系解决连续变化问题"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q10",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "仓库有六百二十箱水，先运走二百八十箱，又送进九十箱。现在有多少箱？",
+                    "spoken_text": "仓库有六百二十箱水，先运走二百八十箱，又送进九十箱。现在有多少箱？",
+                    "answer": "430箱",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "43–49",
+                    "source_knowledge_point": "用数量关系解决连续变化问题",
+                    "assessment_target": "用数量关系解决连续变化问题",
+                    "practical_source": false,
+                    "explanation": "六百二十减二百八十再加九十。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-04-M11",
+                "name": "比较购物方案并核对预算",
+                "knowledge_points": [
+                  "比较购物方案并核对预算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-04-Q11",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "书包二百四十元，书一百九十五元，滑板车二百七十元。你有五百元。买哪两件会超过五百元？",
+                    "spoken_text": "书包二百四十元，书一百九十五元，滑板车二百七十元。你有五百元。买哪两件会超过五百元？",
+                    "answer": "书包和滑板车",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "47–49",
+                    "source_knowledge_point": "比较购物方案并核对预算",
+                    "assessment_target": "比较购物方案并核对预算",
+                    "practical_source": false,
+                    "explanation": "这两件合计五百一十元，其他两种组合均不足五百元。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-05",
+        "lesson_no": 5,
+        "unit_no": 5,
+        "title": "倍的认识",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-05-P01",
+            "title": "按份比较",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-05-M01",
+                "name": "按比较标准说出每份数",
+                "knowledge_points": [
+                  "按比较标准说出每份数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-05-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "绿棋子有四颗，红棋子有十六颗。如果红棋子按绿棋子的颗数分组，每组放几颗？",
+                    "spoken_text": "绿棋子有四颗，红棋子有十六颗。如果红棋子按绿棋子的颗数分组，每组放几颗？",
+                    "answer": "4颗",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "50",
+                    "source_knowledge_point": "用一组作为比较标准",
+                    "assessment_target": "按比较标准说出每份数",
+                    "practical_source": true,
+                    "explanation": "把绿棋子的四颗当作一组的标准。",
+                    "numeric_answer": {
+                      "value": 4,
+                      "units": [
+                        "颗",
+                        "颗棋子"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-05-M02",
+                "name": "区分“是几倍”和“多几个”",
+                "knowledge_points": [
+                  "区分“是几倍”和“多几个”"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-05-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "二十四颗红珠子和八颗蓝珠子相比，是几倍，又多几颗？",
+                    "spoken_text": "二十四颗红珠子和八颗蓝珠子相比，是几倍，又多几颗？",
+                    "answer": "3倍，多16颗",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "50、53–55",
+                    "source_knowledge_point": "区分“是几倍”和“多几个”",
+                    "assessment_target": "区分“是几倍”和“多几个”",
+                    "practical_source": false,
+                    "explanation": "倍数用二十四除以八，差用二十四减八。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-05-M03",
+                "name": "基准量变化时重新比较",
+                "knowledge_points": [
+                  "基准量变化时重新比较"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-05-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "十八颗珠子是六颗的几倍？是九颗的几倍？",
+                    "spoken_text": "十八颗珠子是六颗的几倍？是九颗的几倍？",
+                    "answer": "先3倍，后2倍",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "50、53–55",
+                    "source_knowledge_point": "基准量变化时重新比较",
+                    "assessment_target": "基准量变化时重新比较",
+                    "practical_source": false,
+                    "explanation": "顺序正确，比较标准为六与九。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-05-P02",
+            "title": "解决倍数问题",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-05-M04",
+                "name": "求一个数是另一个数的几倍",
+                "knowledge_points": [
+                  "求一个数是另一个数的几倍"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-05-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "兴趣小组有二十一人画画、七人做手工。画画人数是做手工的几倍？",
+                    "spoken_text": "兴趣小组有二十一人画画、七人做手工。画画人数是做手工的几倍？",
+                    "answer": "3倍",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "51",
+                    "source_knowledge_point": "求一个数是另一个数的几倍",
+                    "assessment_target": "求一个数是另一个数的几倍",
+                    "practical_source": false,
+                    "explanation": "二十一除以七。",
+                    "numeric_answer": {
+                      "value": 3,
+                      "units": [
+                        "倍"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-05-M05",
+                "name": "求一个数的几倍是多少",
+                "knowledge_points": [
+                  "求一个数的几倍是多少"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-05-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "小兔有八只，小鸡的只数是小兔的五倍。小鸡有几只？",
+                    "spoken_text": "小兔有八只，小鸡的只数是小兔的五倍。小鸡有几只？",
+                    "answer": "40只",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "52",
+                    "source_knowledge_point": "求一个数的几倍是多少",
+                    "assessment_target": "求一个数的几倍是多少",
+                    "practical_source": false,
+                    "explanation": "以八只为一份，共五份。",
+                    "numeric_answer": {
+                      "value": 40,
+                      "units": [
+                        "只",
+                        "只小鸡"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-05-M06",
+                "name": "用逆运算核对倍数",
+                "knowledge_points": [
+                  "用逆运算核对倍数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-05-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "黑猫有二十七只，是白猫的三倍。白猫有几只？用一道乘法检查看看。",
+                    "spoken_text": "黑猫有二十七只，是白猫的三倍。白猫有几只？用一道乘法检查看看。",
+                    "answer": "9只，9乘3等于27",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。答对数量，并用白猫只数乘三验证。"
+                    ],
+                    "textbook_pages": "53–55",
+                    "source_knowledge_point": "用图和逆运算核对倍数问题",
+                    "assessment_target": "用逆运算核对倍数",
+                    "practical_source": false,
+                    "explanation": "答对数量，并用白猫只数乘三验证。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-06",
+        "lesson_no": 6,
+        "unit_no": 6,
+        "title": "多位数乘一位数",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-06-P01",
+            "title": "口算和进位乘法",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-06-M01",
+                "name": "整十、整百、整千数乘一位数",
+                "knowledge_points": [
+                  "整十、整百、整千数乘一位数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "四百乘六，得多少？",
+                    "spoken_text": "四百乘六，得多少？",
+                    "answer": "2400",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "56–59",
+                    "source_knowledge_point": "整十、整百、整千数乘一位数",
+                    "assessment_target": "整十、整百、整千数乘一位数",
+                    "practical_source": false,
+                    "explanation": "四个百乘六等于二十四个百。",
+                    "numeric_answer": {
+                      "value": 2400,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M02",
+                "name": "用数位分解口算两位数乘一位数",
+                "knowledge_points": [
+                  "用数位分解口算两位数乘一位数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "二十四乘三，可以拆成二十乘三和四乘三。这两部分各是多少？",
+                    "spoken_text": "二十四乘三，可以拆成二十乘三和四乘三。这两部分各是多少？",
+                    "answer": "60和12",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "57–59",
+                    "source_knowledge_point": "用数位分解口算两位数乘一位数",
+                    "assessment_target": "用数位分解口算两位数乘一位数",
+                    "practical_source": false,
+                    "explanation": "两部分按顺序是二十乘三和四乘三。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M03",
+                "name": "不进位乘法计算",
+                "knowledge_points": [
+                  "不进位乘法计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "二百一十二乘三，得多少？",
+                    "spoken_text": "二百一十二乘三，得多少？",
+                    "answer": "636",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "60",
+                    "source_knowledge_point": "不进位的笔算乘法",
+                    "assessment_target": "不进位乘法计算",
+                    "practical_source": true,
+                    "explanation": "正确得到六百三十六。",
+                    "numeric_answer": {
+                      "value": 636,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M04",
+                "name": "口述一次进位",
+                "knowledge_points": [
+                  "口述一次进位"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "算二十六乘三时，个位六乘三得十八。个位留几，向十位进几？",
+                    "spoken_text": "算二十六乘三时，个位六乘三得十八。个位留几，向十位进几？",
+                    "answer": "留8，进1",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "61",
+                    "source_knowledge_point": "一次进位的笔算乘法",
+                    "assessment_target": "口述一次进位",
+                    "practical_source": true,
+                    "explanation": "十八个一等于一个十和八个一。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M05",
+                "name": "连续进位乘法计算",
+                "knowledge_points": [
+                  "连续进位乘法计算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一百六十七乘五，得多少？",
+                    "spoken_text": "一百六十七乘五，得多少？",
+                    "answer": "835",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "62–65",
+                    "source_knowledge_point": "连续进位的笔算乘法",
+                    "assessment_target": "连续进位乘法计算",
+                    "practical_source": true,
+                    "explanation": "正确处理个位与十位的进位。",
+                    "numeric_answer": {
+                      "value": 835,
+                      "units": []
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-06-P02",
+            "title": "乘法意义、估算与零",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-06-M06",
+                "name": "解释因数和积在实际题里的意思",
+                "knowledge_points": [
+                  "解释因数和积在实际题里的意思"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "每箱有十八盒牛奶，一共买了六箱。用十八乘六来算，十八表示什么？",
+                    "spoken_text": "每箱有十八盒牛奶，一共买了六箱。用十八乘六来算，十八表示什么？",
+                    "answer": "每箱18盒",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "62–65",
+                    "source_knowledge_point": "解释因数和积在实际题里的意思",
+                    "assessment_target": "解释因数和积在实际题里的意思",
+                    "practical_source": false,
+                    "explanation": "明确是每箱的数量。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M07",
+                "name": "估计乘积并判断是否够用",
+                "knowledge_points": [
+                  "估计乘积并判断是否够用"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一张票九元。四百四十元能买五十张吗？说说为什么。",
+                    "spoken_text": "一张票九元。四百四十元能买五十张吗？说说为什么。",
+                    "answer": "不够，50张就要450元",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。先给出五十张票价并正确判断。"
+                    ],
+                    "textbook_pages": "62、70–76",
+                    "source_knowledge_point": "估计乘积并判断是否够用",
+                    "assessment_target": "估计乘积并判断是否够用",
+                    "practical_source": false,
+                    "explanation": "先给出五十张票价并正确判断。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M08",
+                "name": "认识 0 与任何数相乘得 0",
+                "knowledge_points": [
+                  "认识 0 与任何数相乘得 0"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "九乘零和九加零，分别等于多少？",
+                    "spoken_text": "九乘零和九加零，分别等于多少？",
+                    "answer": "0和9",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "66–69",
+                    "source_knowledge_point": "认识 0 与任何数相乘得 0",
+                    "assessment_target": "认识 0 与任何数相乘得 0",
+                    "practical_source": false,
+                    "explanation": "不能将零作乘数与零作加数混淆。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M09",
+                "name": "中间有零的乘法",
+                "knowledge_points": [
+                  "中间有零的乘法"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三百零八乘四，得多少？",
+                    "spoken_text": "三百零八乘四，得多少？",
+                    "answer": "1232",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "67–69",
+                    "source_knowledge_point": "处理中间有 0 的乘数",
+                    "assessment_target": "中间有零的乘法",
+                    "practical_source": true,
+                    "explanation": "十位虽然是零，仍要加上个位进来的三个十。",
+                    "numeric_answer": {
+                      "value": 1232,
+                      "units": []
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M10",
+                "name": "末尾有零的乘法",
+                "knowledge_points": [
+                  "末尾有零的乘法"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q10",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "三百七十乘二，得多少？",
+                    "spoken_text": "三百七十乘二，得多少？",
+                    "answer": "740",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "67–69",
+                    "source_knowledge_point": "处理末尾有 0 的乘数",
+                    "assessment_target": "末尾有零的乘法",
+                    "practical_source": false,
+                    "explanation": "三十七个十乘二是七十四个十。",
+                    "numeric_answer": {
+                      "value": 740,
+                      "units": []
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 3,
+            "period_id": "MATH3S-FULL-06-P03",
+            "title": "实际问题和估算方法",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-06-M11",
+                "name": "用单价与数量解决一步或两步问题",
+                "knowledge_points": [
+                  "用单价与数量解决一步或两步问题"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q11",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一盒橡皮十七元。买四盒，付一百元，找回多少元？",
+                    "spoken_text": "一盒橡皮十七元。买四盒，付一百元，找回多少元？",
+                    "answer": "32元",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "68–76",
+                    "source_knowledge_point": "用单价与数量解决一步或两步问题",
+                    "assessment_target": "用单价与数量解决一步或两步问题",
+                    "practical_source": false,
+                    "explanation": "先算六十八元，再用一百减六十八。",
+                    "numeric_answer": {
+                      "value": 32,
+                      "units": [
+                        "元",
+                        "块",
+                        "块钱",
+                        "元钱"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M12",
+                "name": "已知几份求每份，再求另一个总量",
+                "knowledge_points": [
+                  "已知几份求每份，再求另一个总量"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q12",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "四支同价的笔共二十八元。买六支同样的笔要多少钱？",
+                    "spoken_text": "四支同价的笔共二十八元。买六支同样的笔要多少钱？",
+                    "answer": "42元",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "71、73–76",
+                    "source_knowledge_point": "已知几份求每份，再求另一个总量",
+                    "assessment_target": "已知几份求每份，再求另一个总量",
+                    "practical_source": false,
+                    "explanation": "先求每支七元，再乘六。",
+                    "numeric_answer": {
+                      "value": 42,
+                      "units": [
+                        "元",
+                        "块",
+                        "块钱",
+                        "元钱"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M13",
+                "name": "已知几份求每份，再求新份数",
+                "knowledge_points": [
+                  "已知几份求每份，再求新份数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q13",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "五天看完四十页书，每天看的页数相同。照这样看，六十四页要几天？",
+                    "spoken_text": "五天看完四十页书，每天看的页数相同。照这样看，六十四页要几天？",
+                    "answer": "8天",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "71、73–76",
+                    "source_knowledge_point": "已知几份求每份，再求新份数",
+                    "assessment_target": "已知几份求每份，再求新份数",
+                    "practical_source": false,
+                    "explanation": "每天八页，六十四除以八。",
+                    "numeric_answer": {
+                      "value": 8,
+                      "units": [
+                        "天"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M14",
+                "name": "总量不变，改变每份求份数",
+                "knowledge_points": [
+                  "总量不变，改变每份求份数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q14",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一叠纸每天用六张，可以用六天。改成每天用四张，可以用几天？",
+                    "spoken_text": "一叠纸每天用六张，可以用六天。改成每天用四张，可以用几天？",
+                    "answer": "9天",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "72–76",
+                    "source_knowledge_point": "总量不变，改变每份求份数",
+                    "assessment_target": "总量不变，改变每份求份数",
+                    "practical_source": false,
+                    "explanation": "总量三十六张保持不变。",
+                    "numeric_answer": {
+                      "value": 9,
+                      "units": [
+                        "天"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-06-M15",
+                "name": "选择能支持结论的估算",
+                "knowledge_points": [
+                  "选择能支持结论的估算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-06-Q15",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "每件衣服七十八元。买四件，三百元够吗？先按每件七十五元算，说说你怎么知道。",
+                    "spoken_text": "每件衣服七十八元。买四件，三百元够吗？先按每件七十五元算，说说你怎么知道。",
+                    "answer": "有用，按75元算已要300元，实际会超过",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。说明七十五低于七十八，实际总价严格大于三百。"
+                    ],
+                    "textbook_pages": "75–76",
+                    "source_knowledge_point": "选择口算、笔算或估算",
+                    "assessment_target": "选择能支持结论的估算",
+                    "practical_source": false,
+                    "explanation": "说明七十五低于七十八，实际总价严格大于三百。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-CODE",
+        "lesson_no": 1,
+        "unit_no": null,
+        "title": "综合与实践 · 数字编码",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-CODE-P01",
+            "title": "认识数字编码",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-CODE-M01",
+                "name": "邮政编码的分段位置",
+                "knowledge_points": [
+                  "邮政编码的分段位置"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-CODE-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "邮政编码有六位数字。表示省份的是前两位，还是最后两位？",
+                    "spoken_text": "邮政编码有六位数字。表示省份的是前两位，还是最后两位？",
+                    "answer": "开头两位",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "77",
+                    "source_knowledge_point": "看懂邮政编码的分段",
+                    "assessment_target": "邮政编码的分段位置",
+                    "practical_source": true,
+                    "explanation": "回答前两位。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-CODE-M02",
+                "name": "出生日期码含义",
+                "knowledge_points": [
+                  "出生日期码含义"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-CODE-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "身份证号码里，有一段是八位数字。它表示哪一天出生，还是表示住在哪里？",
+                    "spoken_text": "身份证号码里，有一段是八位数字。它表示哪一天出生，还是表示住在哪里？",
+                    "answer": "出生日期",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "77",
+                    "source_knowledge_point": "识别公民身份号码中不同位置所表达的信息",
+                    "assessment_target": "出生日期码含义",
+                    "practical_source": true,
+                    "explanation": "答出生年月日即可；不提供真实号码。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-CODE-M03",
+                "name": "为学号制定可读且能区分学生的规则",
+                "knowledge_points": [
+                  "为学号制定可读且能区分学生的规则"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-CODE-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "学号前四位是入学年份，再两位是入学班级，最后两位是班内编号。二零二六年入学、三班、七号，完整学号怎么读？",
+                    "spoken_text": "学号前四位是入学年份，再两位是入学班级，最后两位是班内编号。二零二六年入学、三班、七号，完整学号怎么读？",
+                    "answer": "20260307",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "78",
+                    "source_knowledge_point": "为学号制定可读且能区分学生的规则",
+                    "assessment_target": "为学号制定可读且能区分学生的规则",
+                    "practical_source": false,
+                    "explanation": "须保留班级和编号前的零，接受分段读。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-CODE-M04",
+                "name": "编码唯一性",
+                "knowledge_points": [
+                  "编码唯一性"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-CODE-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "两个班都有七号学生。如果学号只有入学年份和个人编号，再加上哪项信息就能认出他们各是谁？",
+                    "spoken_text": "两个班都有七号学生。如果学号只有入学年份和个人编号，再加上哪项信息就能认出他们各是谁？",
+                    "answer": "加上入学班级",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "78",
+                    "source_knowledge_point": "检查编码的唯一性和稳定性",
+                    "assessment_target": "编码唯一性",
+                    "practical_source": false,
+                    "explanation": "增设入学班级位可区分两人。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-07",
+        "lesson_no": 7,
+        "unit_no": 7,
+        "title": "长方形和正方形",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-07-P01",
+            "title": "认识四边形",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-07-M01",
+                "name": "按特征判断四边形",
+                "knowledge_points": [
+                  "按特征判断四边形"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一个封闭图形有三条直边和一条弧边。它是四边形吗？为什么？",
+                    "spoken_text": "一个封闭图形有三条直边和一条弧边。它是四边形吗？为什么？",
+                    "answer": "不是，因为有一条不是直边",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。须说明四边形由四条直边围成。"
+                    ],
+                    "textbook_pages": "79",
+                    "source_knowledge_point": "识别四边形",
+                    "assessment_target": "按特征判断四边形",
+                    "practical_source": true,
+                    "explanation": "须说明四边形由四条直边围成。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M02",
+                "name": "旋转后的长方形特征",
+                "knowledge_points": [
+                  "旋转后的长方形特征"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一张长方形卡片被转了个方向。它还保留几个直角？",
+                    "spoken_text": "一张长方形卡片被转了个方向。它还保留几个直角？",
+                    "answer": "4个",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "80–82",
+                    "source_knowledge_point": "用角和边的条件辨认长方形",
+                    "assessment_target": "旋转后的长方形特征",
+                    "practical_source": true,
+                    "explanation": "转动不改变角的大小。",
+                    "numeric_answer": {
+                      "value": 4,
+                      "units": [
+                        "个",
+                        "份"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M03",
+                "name": "正方形的直角条件",
+                "knowledge_points": [
+                  "正方形的直角条件"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一张卡片四条边一样长，但有一个角不是直角。它能是正方形吗？为什么？",
+                    "spoken_text": "一张卡片四条边一样长，但有一个角不是直角。它能是正方形吗？为什么？",
+                    "answer": "不能，正方形四个角都要是直角",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。回答与理由均正确。"
+                    ],
+                    "textbook_pages": "80–82",
+                    "source_knowledge_point": "用角和边的条件辨认正方形",
+                    "assessment_target": "正方形的直角条件",
+                    "practical_source": true,
+                    "explanation": "回答与理由均正确。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M04",
+                "name": "辨认长、宽和边长",
+                "knowledge_points": [
+                  "辨认长、宽和边长"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一张长方形卡片的两种边分别长十厘米和六厘米。哪一种边是它的宽？",
+                    "spoken_text": "一张长方形卡片的两种边分别长十厘米和六厘米。哪一种边是它的宽？",
+                    "answer": "6厘米的边",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "80–82",
+                    "source_knowledge_point": "辨认长、宽和边长",
+                    "assessment_target": "辨认长、宽和边长",
+                    "practical_source": false,
+                    "explanation": "长方形的宽是这里较短的一组边。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-07-P02",
+            "title": "认识和计算周长",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-07-M05",
+                "name": "口述周长路径",
+                "knowledge_points": [
+                  "口述周长路径"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "小蚂蚁要沿着卡片的边走出一圈周长。它最后该回到哪里？",
+                    "spoken_text": "小蚂蚁要沿着卡片的边走出一圈周长。它最后该回到哪里？",
+                    "answer": "出发的那个角（起点）",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "83–84",
+                    "source_knowledge_point": "理解周长是封闭图形一周的长度",
+                    "assessment_target": "口述周长路径",
+                    "practical_source": true,
+                    "explanation": "沿外边走一圈回到出发的那个角。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M06",
+                "name": "曲线周长的测量方法",
+                "knowledge_points": [
+                  "曲线周长的测量方法"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "用线绳沿叶片边缘绕一圈。接下来怎么用直尺测出这一圈有多长？",
+                    "spoken_text": "用线绳沿叶片边缘绕一圈。接下来怎么用直尺测出这一圈有多长？",
+                    "answer": "把线绳拉直，量出刚好绕一圈的那段",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "83–84",
+                    "source_knowledge_point": "测量并求不规则图形周长",
+                    "assessment_target": "曲线周长的测量方法",
+                    "practical_source": true,
+                    "explanation": "提到拉直并只测对应一圈的线段。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M07",
+                "name": "计算长方形周长",
+                "knowledge_points": [
+                  "计算长方形周长"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "长方形长九厘米、宽四厘米，周长是多少？",
+                    "spoken_text": "长方形长九厘米、宽四厘米，周长是多少？",
+                    "answer": "26厘米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "85–88",
+                    "source_knowledge_point": "计算长方形周长",
+                    "assessment_target": "计算长方形周长",
+                    "practical_source": false,
+                    "explanation": "九加四，再乘二。",
+                    "numeric_answer": {
+                      "value": 26,
+                      "units": [
+                        "厘米",
+                        "公分"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M08",
+                "name": "计算正方形周长及反求边长",
+                "knowledge_points": [
+                  "计算正方形周长及反求边长"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "正方形的周长是三十二厘米，每条边长多少？",
+                    "spoken_text": "正方形的周长是三十二厘米，每条边长多少？",
+                    "answer": "8厘米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "85–88",
+                    "source_knowledge_point": "计算正方形周长及反求边长",
+                    "assessment_target": "计算正方形周长及反求边长",
+                    "practical_source": false,
+                    "explanation": "三十二除以四。",
+                    "numeric_answer": {
+                      "value": 8,
+                      "units": [
+                        "厘米",
+                        "公分"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 3,
+            "period_id": "MATH3S-FULL-07-P03",
+            "title": "围边和拼接",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-07-M09",
+                "name": "用边长关系解决实际围边问题",
+                "knowledge_points": [
+                  "用边长关系解决实际围边问题"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一块菜地长十二米、宽五米，一条长边靠墙。其余三边围栏杆，要多少米？",
+                    "spoken_text": "一块菜地长十二米、宽五米，一条长边靠墙。其余三边围栏杆，要多少米？",
+                    "answer": "22米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "86–88",
+                    "source_knowledge_point": "用边长关系解决实际围边问题",
+                    "assessment_target": "用边长关系解决实际围边问题",
+                    "practical_source": false,
+                    "explanation": "十二加五加五。",
+                    "numeric_answer": {
+                      "value": 22,
+                      "units": [
+                        "米"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M10",
+                "name": "拼接后重合边与周长",
+                "knowledge_points": [
+                  "拼接后重合边与周长"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q10",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "两张边长三厘米的正方形，沿一条边拼成一个长方形。拼完后合在中间的边还要计入周长吗？周长是多少？",
+                    "spoken_text": "两张边长三厘米的正方形，沿一条边拼成一个长方形。拼完后合在中间的边还要计入周长吗？周长是多少？",
+                    "answer": "不计，18厘米",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "86–88",
+                    "source_knowledge_point": "拼接前后重算外边界",
+                    "assessment_target": "拼接后重合边与周长",
+                    "practical_source": true,
+                    "explanation": "拼后长六宽三，重合边变成内部边。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-07-M11",
+                "name": "比较给定拼法的周长",
+                "knowledge_points": [
+                  "比较给定拼法的周长"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-07-Q11",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "有十二个一样的小正方形。可以摆成一排十二个、两排每排六个，或三排每排四个。哪种摆法周长最短？",
+                    "spoken_text": "有十二个一样的小正方形。可以摆成一排十二个、两排每排六个，或三排每排四个。哪种摆法周长最短？",
+                    "answer": "三排，每排四个",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "86",
+                    "source_knowledge_point": "枚举拼法并找最短周长",
+                    "assessment_target": "比较给定拼法的周长",
+                    "practical_source": true,
+                    "explanation": "三种周长分别二十六、十六和十四厘米，接受长宽交换。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-08",
+        "lesson_no": 8,
+        "unit_no": 8,
+        "title": "分数的初步认识",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-08-P01",
+            "title": "认识几分之一和几分之几",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-08-M01",
+                "name": "判断平均分",
+                "knowledge_points": [
+                  "判断平均分"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一块蛋糕切成三块，这三块大小都不一样。能把每一块都说成三分之一吗？为什么？",
+                    "spoken_text": "一块蛋糕切成三块，这三块大小都不一样。能把每一块都说成三分之一吗？为什么？",
+                    "answer": "不能，没有平均分",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。必须指出三块大小不等。"
+                    ],
+                    "textbook_pages": "89–90",
+                    "source_knowledge_point": "判断能否用几分之一表示",
+                    "assessment_target": "判断平均分",
+                    "practical_source": true,
+                    "explanation": "必须指出三块大小不等。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M02",
+                "name": "口述几分之一",
+                "knowledge_points": [
+                  "口述几分之一"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一张纸平均分成七份，其中一份是几分之几？",
+                    "spoken_text": "一张纸平均分成七份，其中一份是几分之几？",
+                    "answer": "七分之一",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "90",
+                    "source_knowledge_point": "读写几分之一及识别各部分",
+                    "assessment_target": "口述几分之一",
+                    "practical_source": false,
+                    "explanation": "分母七，分子一。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M03",
+                "name": "分法不同但占比相同",
+                "knowledge_points": [
+                  "分法不同但占比相同"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "两张纸一样大。第一张平均剪成四个长条，第二张平均剪成四个小方块。各取一块，这两块一样大吗？为什么？",
+                    "spoken_text": "两张纸一样大。第一张平均剪成四个长条，第二张平均剪成四个小方块。各取一块，这两块一样大吗？为什么？",
+                    "answer": "一样大，都占各自那张纸的四分之一",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。强调整体一样大，且均平均分四份。"
+                    ],
+                    "textbook_pages": "90–91",
+                    "source_knowledge_point": "用不同分法表示同一分数",
+                    "assessment_target": "分法不同但占比相同",
+                    "practical_source": true,
+                    "explanation": "强调整体一样大，且均平均分四份。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M04",
+                "name": "比较同样整体的几分之一",
+                "knowledge_points": [
+                  "比较同样整体的几分之一"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "两块饼一样大。一块取四分之一，另一块取六分之一。哪份大？",
+                    "spoken_text": "两块饼一样大。一块取四分之一，另一块取六分之一。哪份大？",
+                    "answer": "四分之一",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "91",
+                    "source_knowledge_point": "比较同样整体的几分之一",
+                    "assessment_target": "比较同样整体的几分之一",
+                    "practical_source": false,
+                    "explanation": "整体相同，分成的份数越少，每份越大。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M05",
+                "name": "用几个几分之一表示几分之几",
+                "knowledge_points": [
+                  "用几个几分之一表示几分之几"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一张纸平均分成九份，涂四份。涂色部分相当于几个九分之一？",
+                    "spoken_text": "一张纸平均分成九份，涂四份。涂色部分相当于几个九分之一？",
+                    "answer": "4个",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "92–95",
+                    "source_knowledge_point": "用几个几分之一表示几分之几",
+                    "assessment_target": "用几个几分之一表示几分之几",
+                    "practical_source": false,
+                    "explanation": "涂色部分是四个九分之一。",
+                    "numeric_answer": {
+                      "value": 4,
+                      "units": [
+                        "个",
+                        "份"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-08-P02",
+            "title": "比较与加减分数",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-08-M06",
+                "name": "比较同分母分数",
+                "knowledge_points": [
+                  "比较同分母分数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "两杯果汁一样多。喝掉第一杯的七分之二和第二杯的七分之五，哪杯喝掉的多？",
+                    "spoken_text": "两杯果汁一样多。喝掉第一杯的七分之二和第二杯的七分之五，哪杯喝掉的多？",
+                    "answer": "第二杯",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "93–95",
+                    "source_knowledge_point": "比较同分母分数",
+                    "assessment_target": "比较同分母分数",
+                    "practical_source": false,
+                    "explanation": "同分母分数，五份比两份多。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M07",
+                "name": "用分数表示涂色和未涂色部分",
+                "knowledge_points": [
+                  "用分数表示涂色和未涂色部分"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q07",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一块纸板平均分成八份，三份涂成蓝色。没涂色的占几分之几？",
+                    "spoken_text": "一块纸板平均分成八份，三份涂成蓝色。没涂色的占几分之几？",
+                    "answer": "八分之五",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "94–95",
+                    "source_knowledge_point": "用分数表示涂色和未涂色部分",
+                    "assessment_target": "用分数表示涂色和未涂色部分",
+                    "practical_source": false,
+                    "explanation": "剩五份，分母仍是八。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M08",
+                "name": "同分母分数加法",
+                "knowledge_points": [
+                  "同分母分数加法"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q08",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "十一分之三加十一分之四，等于几分之几？",
+                    "spoken_text": "十一分之三加十一分之四，等于几分之几？",
+                    "answer": "十一分之七",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "96–99",
+                    "source_knowledge_point": "同分母分数加法",
+                    "assessment_target": "同分母分数加法",
+                    "practical_source": false,
+                    "explanation": "分母保持十一。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M09",
+                "name": "同分母分数减法",
+                "knowledge_points": [
+                  "同分母分数减法"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q09",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "九分之八减九分之二，等于几分之几？",
+                    "spoken_text": "九分之八减九分之二，等于几分之几？",
+                    "answer": "九分之六",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "96–99",
+                    "source_knowledge_point": "同分母分数减法",
+                    "assessment_target": "同分母分数减法",
+                    "practical_source": false,
+                    "explanation": "接受等值的三分之二。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M10",
+                "name": "把整数 1 看作同分母分数",
+                "knowledge_points": [
+                  "把整数 1 看作同分母分数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q10",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一整条丝带用去了七分之三，还剩几分之几？",
+                    "spoken_text": "一整条丝带用去了七分之三，还剩几分之几？",
+                    "answer": "七分之四",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "97–99",
+                    "source_knowledge_point": "把整数 1 看作同分母分数",
+                    "assessment_target": "把整数 1 看作同分母分数",
+                    "practical_source": false,
+                    "explanation": "一看作七分之七。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 3,
+            "period_id": "MATH3S-FULL-08-P03",
+            "title": "一组物品的几分之几",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-08-M11",
+                "name": "把一组物品看作整体",
+                "knowledge_points": [
+                  "把一组物品看作整体"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q11",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "把十二颗糖平均分成三袋。每一袋占糖果总数的几分之几？",
+                    "spoken_text": "把十二颗糖平均分成三袋。每一袋占糖果总数的几分之几？",
+                    "answer": "三分之一",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "100",
+                    "source_knowledge_point": "把一组物品看作整体",
+                    "assessment_target": "把一组物品看作整体",
+                    "practical_source": false,
+                    "explanation": "回答占比三分之一，四颗是数量。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M12",
+                "name": "用分数表示若干组占总组数的份数",
+                "knowledge_points": [
+                  "用分数表示若干组占总组数的份数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q12",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "十八颗珠子平均分成六组，取其中五组。这五组占珠子总数的几分之几？",
+                    "spoken_text": "十八颗珠子平均分成六组，取其中五组。这五组占珠子总数的几分之几？",
+                    "answer": "六分之五",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "100–102",
+                    "source_knowledge_point": "用分数表示若干组占总组数的份数",
+                    "assessment_target": "用分数表示若干组占总组数的份数",
+                    "practical_source": false,
+                    "explanation": "取六组中的五组。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M13",
+                "name": "求一个数量的几分之几",
+                "knowledge_points": [
+                  "求一个数量的几分之几"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q13",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "一盒有二十四块积木，拿出这盒积木的六分之五，拿出几块？",
+                    "spoken_text": "一盒有二十四块积木，拿出这盒积木的六分之五，拿出几块？",
+                    "answer": "20块",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "101–103",
+                    "source_knowledge_point": "求一个数量的几分之几",
+                    "assessment_target": "求一个数量的几分之几",
+                    "practical_source": false,
+                    "explanation": "先算每份四块，再取五份。",
+                    "numeric_answer": {
+                      "value": 20,
+                      "units": [
+                        "块"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-08-M14",
+                "name": "区分分数相同和实际数量相同",
+                "knowledge_points": [
+                  "区分分数相同和实际数量相同"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-08-Q14",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "十六颗糖的四分之一和二十颗糖的四分之一一样多吗？哪份多？",
+                    "spoken_text": "十六颗糖的四分之一和二十颗糖的四分之一一样多吗？哪份多？",
+                    "answer": "不一样，20颗的四分之一更多",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "101–103",
+                    "source_knowledge_point": "区分分数相同和实际数量相同",
+                    "assessment_target": "区分分数相同和实际数量相同",
+                    "practical_source": false,
+                    "explanation": "两份分别为四颗和五颗。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-09",
+        "lesson_no": 9,
+        "unit_no": 9,
+        "title": "数学广角——集合",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-09-P01",
+            "title": "集合图与重叠人数",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-09-M01",
+                "name": "识别同时符合两项条件的对象",
+                "knowledge_points": [
+                  "识别同时符合两项条件的对象"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-09-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "小乐和小雨参加跳绳，小雨和小林参加踢毽。谁两项都参加了？",
+                    "spoken_text": "小乐和小雨参加跳绳，小雨和小林参加踢毽。谁两项都参加了？",
+                    "answer": "小雨",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "104",
+                    "source_knowledge_point": "识别同时符合两项条件的对象",
+                    "assessment_target": "识别同时符合两项条件的对象",
+                    "practical_source": false,
+                    "explanation": "只点出同时在两份名单里的小雨。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-09-M02",
+                "name": "口述集合图区域",
+                "knowledge_points": [
+                  "口述集合图区域"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-09-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "两个圆有一部分重叠，一个圆表示跑步，另一个表示跳远。只参加跑步的人，要放在哪个圆的哪一部分？",
+                    "spoken_text": "两个圆有一部分重叠，一个圆表示跑步，另一个表示跳远。只参加跑步的人，要放在哪个圆的哪一部分？",
+                    "answer": "不应该，放在跑步圆里但不在跳远圆里",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "104–105",
+                    "source_knowledge_point": "读懂集合图各区域",
+                    "assessment_target": "口述集合图区域",
+                    "practical_source": true,
+                    "explanation": "须指出跑步独有的区域。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-09-M03",
+                "name": "计算至少参加一项的总人数",
+                "knowledge_points": [
+                  "计算至少参加一项的总人数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-09-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "有十人爱踢球、八人爱打篮球，三人两项都爱。至少爱一项的有多少人？",
+                    "spoken_text": "有十人爱踢球、八人爱打篮球，三人两项都爱。至少爱一项的有多少人？",
+                    "answer": "15人",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "104–107",
+                    "source_knowledge_point": "计算至少参加一项的总人数",
+                    "assessment_target": "计算至少参加一项的总人数",
+                    "practical_source": false,
+                    "explanation": "十加八再减三。",
+                    "numeric_answer": {
+                      "value": 15,
+                      "units": [
+                        "人",
+                        "个人",
+                        "名",
+                        "位"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-09-M04",
+                "name": "用总人数反推重叠人数",
+                "knowledge_points": [
+                  "用总人数反推重叠人数"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-09-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "十六个同学每人都参加了至少一项活动。九人参加朗读，十一人参加合唱。两项都参加的有几人？",
+                    "spoken_text": "十六个同学每人都参加了至少一项活动。九人参加朗读，十一人参加合唱。两项都参加的有几人？",
+                    "answer": "4人",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "105–107",
+                    "source_knowledge_point": "用总人数反推重叠人数",
+                    "assessment_target": "用总人数反推重叠人数",
+                    "practical_source": false,
+                    "explanation": "九加十一减十六。",
+                    "numeric_answer": {
+                      "value": 4,
+                      "units": [
+                        "人",
+                        "个人",
+                        "名",
+                        "位"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-09-M05",
+                "name": "从图上区分“只参加”和“至少参加”",
+                "knowledge_points": [
+                  "从图上区分“只参加”和“至少参加”"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-09-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "九人参加做手工，其中四人还参加绘画。只参加做手工的有多少人？",
+                    "spoken_text": "九人参加做手工，其中四人还参加绘画。只参加做手工的有多少人？",
+                    "answer": "5人",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "105–107",
+                    "source_knowledge_point": "从图上区分“只参加”和“至少参加”",
+                    "assessment_target": "从图上区分“只参加”和“至少参加”",
+                    "practical_source": false,
+                    "explanation": "已有九人包含双项四人。",
+                    "numeric_answer": {
+                      "value": 5,
+                      "units": [
+                        "人",
+                        "个人",
+                        "名",
+                        "位"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "MATH3S-FULL-10",
+        "lesson_no": 10,
+        "unit_no": 10,
+        "title": "第十单元 · 总复习",
+        "periods": [
+          {
+            "period_no": 1,
+            "period_id": "MATH3S-FULL-10-P01",
+            "title": "时间、路程和成组问题",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-10-M01",
+                "name": "时间与测量的单位综合",
+                "knowledge_points": [
+                  "时间与测量的单位综合"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-10-Q01",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "校车上午九点四十分出发，开了五十分钟。它几点到？",
+                    "spoken_text": "校车上午九点四十分出发，开了五十分钟。它几点到？",
+                    "answer": "10点30分",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "109、111",
+                    "source_knowledge_point": "时间与测量的单位综合",
+                    "assessment_target": "时间与测量的单位综合",
+                    "practical_source": false,
+                    "explanation": "只用出发时刻与时长，距离不参与运算。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-10-M02",
+                "name": "路程中的加减与验算",
+                "knowledge_points": [
+                  "路程中的加减与验算"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-10-Q02",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "绕路要先走一千四百五十米，再走九百米。直达是一千九百米。绕路比直达多走多少米？",
+                    "spoken_text": "绕路要先走一千四百五十米，再走九百米。直达是一千九百米。绕路比直达多走多少米？",
+                    "answer": "450米",
+                    "evaluation_mode": "math_number",
+                    "criteria": [
+                      "只需答出正确的数。题目已说明所求单位时，只报数字也正确；若主动说出单位，则单位须正确。计算过程不作要求。"
+                    ],
+                    "textbook_pages": "109、112",
+                    "source_knowledge_point": "路程中的加减与验算",
+                    "assessment_target": "路程中的加减与验算",
+                    "practical_source": false,
+                    "explanation": "先求两千三百五十米，再减一千九百米。",
+                    "numeric_answer": {
+                      "value": 450,
+                      "units": [
+                        "米"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-10-M03",
+                "name": "用乘法解决成组数量问题",
+                "knowledge_points": [
+                  "用乘法解决成组数量问题"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-10-Q03",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "每排四十六个座位。三排坐得下一百四十人吗？说说怎么算。",
+                    "spoken_text": "每排四十六个座位。三排坐得下一百四十人吗？说说怎么算。",
+                    "answer": "不能，最多138人",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出结论，并用自己的话说出题目要求的理由或核对方法。精确结果或能排除一百四十人的有效界限。"
+                    ],
+                    "textbook_pages": "110、112",
+                    "source_knowledge_point": "用乘法解决成组数量问题",
+                    "assessment_target": "用乘法解决成组数量问题",
+                    "practical_source": false,
+                    "explanation": "精确结果或能排除一百四十人的有效界限。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_no": 2,
+            "period_id": "MATH3S-FULL-10-P02",
+            "title": "周长、分数和多余条件",
+            "modules": [
+              {
+                "module_id": "MATH3S-FULL-10-M04",
+                "name": "口算比较拼接周长",
+                "knowledge_points": [
+                  "口算比较拼接周长"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-10-Q04",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 2,
+                    "tutor_level": 1,
+                    "stem": "用两张长六厘米、宽三厘米的卡片，可以拼成长方形，也可以拼成正方形。哪种拼法周长更短，短多少？",
+                    "spoken_text": "用两张长六厘米、宽三厘米的卡片，可以拼成长方形，也可以拼成正方形。哪种拼法周长更短，短多少？",
+                    "answer": "正方形短6厘米",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "110",
+                    "source_knowledge_point": "比较不同拼法的周长",
+                    "assessment_target": "口算比较拼接周长",
+                    "practical_source": true,
+                    "explanation": "长方形十二乘三周长三十，正方形边长六周长二十四。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-10-M05",
+                "name": "口头分数单位推理",
+                "knowledge_points": [
+                  "口头分数单位推理"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-10-Q05",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "一条纸带平均分成六份。取走五个六分之一，还剩几分之几？",
+                    "spoken_text": "一条纸带平均分成六份。取走五个六分之一，还剩几分之几？",
+                    "answer": "六分之一",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "110 页起",
+                    "source_knowledge_point": "用分数墙对照整一、分数单位、大小与运算",
+                    "assessment_target": "口头分数单位推理",
+                    "practical_source": true,
+                    "explanation": "合起来是六分之五，还差一份。"
+                  }
+                ]
+              },
+              {
+                "module_id": "MATH3S-FULL-10-M06",
+                "name": "在综合题中检查多余条件和单位",
+                "knowledge_points": [
+                  "在综合题中检查多余条件和单位"
+                ],
+                "questions": [
+                  {
+                    "qid": "MATH3S-FULL-10-Q06",
+                    "type": "oral",
+                    "response_mode": "audio",
+                    "difficulty": 3,
+                    "tutor_level": 2,
+                    "stem": "运来七箱水，每箱十八瓶，每瓶两元。一共运来多少瓶？哪个条件用不上？",
+                    "spoken_text": "运来七箱水，每箱十八瓶，每瓶两元。一共运来多少瓶？哪个条件用不上？",
+                    "answer": "126瓶，每瓶2元用不上",
+                    "evaluation_mode": "llm_semantic",
+                    "criteria": [
+                      "答出题目问的内容即可。若题目有两问，答全两问。不额外要求步骤或解释。"
+                    ],
+                    "textbook_pages": "111–114",
+                    "source_knowledge_point": "在综合题中检查多余条件和单位",
+                    "assessment_target": "在综合题中检查多余条件和单位",
+                    "practical_source": false,
+                    "explanation": "数量用七乘十八；须找出多余的单价条件。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

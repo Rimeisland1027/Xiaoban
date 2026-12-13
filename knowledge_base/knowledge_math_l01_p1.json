@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "mapping_version": "ma-g3s-u1-l01-p1-v1",
+  "lesson_id": "MA-G3S-U1-L01",
+  "period_no": 1,
+  "points": [
+    {
+      "kp_id": "math.g3s.u1.l01.m1",
+      "title": "钟面上的针与大格小格",
+      "subject": "math",
+      "category": "钟面",
+      "kind": "skill",
+      "summary": "辨认时针、分针和秒针，理解钟面上 12 大格和 60 小格。"
+    },
+    {
+      "kp_id": "math.g3s.u1.l01.m2",
+      "title": "认识秒",
+      "subject": "math",
+      "category": "时间单位",
+      "kind": "skill",
+      "summary": "秒是计量很短时间的单位，秒针走一小格是 1 秒。"
+    },
+    {
+      "kp_id": "math.g3s.u1.l01.m3",
+      "title": "1分=60秒",
+      "subject": "math",
+      "category": "单位换算",
+      "kind": "skill",
+      "summary": "秒针走一圈是 60 秒，也就是 1 分钟。"
+    }
+  ],
+  "edges": [],
+  "questions": [
+    {
+      "qid": "MA-G3S-U1-L01-P1-M1-Q1",
+      "evidence": "归入原题所属能力模块：钟面上的针与大格小格",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M1-Q2",
+      "evidence": "归入原题所属能力模块：钟面上的针与大格小格",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M1-Q3",
+      "evidence": "归入原题所属能力模块：钟面上的针与大格小格",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M1-Q4",
+      "evidence": "归入原题所属能力模块：钟面上的针与大格小格",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M1-Q5",
+      "evidence": "归入原题所属能力模块：钟面上的针与大格小格",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m1",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M2-Q1",
+      "evidence": "归入原题所属能力模块：认识秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M2-Q2",
+      "evidence": "归入原题所属能力模块：认识秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M2-Q3",
+      "evidence": "归入原题所属能力模块：认识秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M2-Q4",
+      "evidence": "归入原题所属能力模块：认识秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M2-Q5",
+      "evidence": "归入原题所属能力模块：认识秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m2",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M3-Q1",
+      "evidence": "归入原题所属能力模块：1分=60秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m3",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M3-Q2",
+      "evidence": "归入原题所属能力模块：1分=60秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m3",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M3-Q3",
+      "evidence": "归入原题所属能力模块：1分=60秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m3",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M3-Q4",
+      "evidence": "归入原题所属能力模块：1分=60秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m3",
+          "weight_bp": 10000
+        }
+      ]
+    },
+    {
+      "qid": "MA-G3S-U1-L01-P1-M3-Q5",
+      "evidence": "归入原题所属能力模块：1分=60秒",
+      "points": [
+        {
+          "kp_id": "math.g3s.u1.l01.m3",
+          "weight_bp": 10000
+        }
+      ]
+    }
+  ]
+}

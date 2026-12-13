@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf9ec">
+<title>知识树 · 课程思维导图</title>
+<link rel="stylesheet" href="./knowledge-tree.css">
+<script src="./book-filter.js"></script>
+<script src="./knowledge-tree.js" defer></script>
+</head>
+<body>
+<header>
+  <nav aria-label="主要导航">
+    <a class="brand" href="./index.html"><i></i>小伴</a>
+    <a href="./index.html">家长选课</a>
+    <a href="./debug.html">单题练习</a>
+    <a href="./knowledge.html">知识星图</a>
+    <a aria-current="page" href="./knowledge-tree.html" title="课程思维导图">知识树</a>
+  </nav>
+  <span id="books" hidden></span>
+  <span id="profile">课程思维导图</span>
+</header>
+<main id="scene">
+  <svg id="tree" role="tree" aria-label="知识树">
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M1,1.5 L9,5 L1,8.5 Z"></path>
+      </marker>
+      <marker id="arrow-hl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M1,1.5 L9,5 L1,8.5 Z"></path>
+      </marker>
+    </defs>
+    <g id="world">
+      <g id="bands"></g>
+      <g id="links"></g>
+      <g id="arcs"></g>
+      <g id="nodes"></g>
+    </g>
+  </svg>
+
+  <div id="tools">
+    <div id="depth" role="group" aria-label="展开到哪一层">
+      <button type="button" data-depth="1">单元</button>
+      <button type="button" data-depth="2">小节</button>
+      <button type="button" data-depth="3">知识点</button>
+    </div>
+    <button id="find" type="button" aria-label="搜索知识点"><i></i><span>搜索</span></button>
+  </div>
+
+  <div id="key" aria-label="图例">
+    <div id="relations" role="group" aria-label="知识点之间的关系">
+      <span class="key-item"><svg viewBox="0 0 34 14"><path class="k-branch" d="M1,11 C14,11 18,3 33,3"></path></svg>从属</span>
+      <span class="key-item"><svg viewBox="0 0 34 14"><rect class="k-band" x="1" y="1" width="32" height="12" rx="5"></rect><circle class="k-dot" cx="9" cy="7" r="2.2"></circle><circle class="k-dot" cx="17" cy="7" r="2.2"></circle><circle class="k-dot" cx="25" cy="7" r="2.2"></circle></svg>并列</span>
+      <button type="button" class="key-item" data-relation="prerequisite" aria-pressed="true"><svg viewBox="0 0 34 14"><path class="k-pre" d="M2,7 H27"></path><path class="k-pre-head" d="M25,3 L32,7 L25,11 Z"></path></svg>先学 → 后学</button>
+      <button type="button" class="key-item" data-relation="related" aria-pressed="true"><svg viewBox="0 0 34 14"><path class="k-rel" d="M2,7 H32"></path></svg>相关</button>
+    </div>
+  </div>
+
+  <div id="zoom" aria-label="缩放">
+    <button id="plus" type="button" aria-label="放大">＋</button>
+    <button id="minus" type="button" aria-label="缩小">−</button>
+    <button id="reset" type="button" aria-label="看全貌"><svg viewBox="0 0 20 20"><path d="M3,8 V3 H8 M12,3 H17 V8 M17,12 V17 H12 M8,17 H3 V12"></path></svg></button>
+  </div>
+
+  <aside id="panel" hidden aria-label="知识点详情">
+    <button id="panel-close" type="button" aria-label="关闭详情">×</button>
+    <div id="panel-body"></div>
+  </aside>
+
+  <div id="tip" hidden role="tooltip"></div>
+  <p id="status" role="status"></p>
+</main>
+<dialog id="search" aria-label="搜索知识点">
+  <form method="dialog"><input type="search" id="query" placeholder="搜索单元、课文或知识点" aria-label="搜索单元、课文或知识点" autocomplete="off"><button aria-label="关闭搜索">×</button></form>
+  <div id="matches"></div>
+</dialog>
+</body>
+</html>

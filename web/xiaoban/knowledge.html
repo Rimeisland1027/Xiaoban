@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN" data-page="knowledge"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070c0d"><title>知识星图 · 小伴</title>
+<link rel="stylesheet" href="./knowledge.css"><script src="./book-filter.js"></script><script src="./knowledge.js" defer></script><style>
+#daily {position:fixed;left:clamp(12px,3vw,46px);top:90px;z-index:4;color:#edf7ef}
+#daily summary {cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:10px;border-radius:24px;padding:10px 16px;background:#122421;border:1px solid #42645b;font-size:14px}
+#daily summary:after {content:"⌄";color:#91dabc}
+#daily[open] summary:after {content:"⌃"}
+#daily-body {margin-top:8px;width:min(370px,calc(100vw - 24px));max-height:calc(100dvh - 235px);overflow:auto;background:#101e1dfc;border:1px solid #38554b;border-radius:18px;padding:20px;box-shadow:0 18px 56px #0008;line-height:1.65;font-size:14px}
+#daily-body h2 {font-size:19px;margin:0 0 8px;color:#a3ebce}
+#daily-body p {margin:5px 0 14px;color:#b7cfc7}
+#daily-body section {padding:10px 0;border-top:1px solid #324942}
+#daily-body small {display:block;color:#b7cfc7;font-size:12px}
+#daily-body strong {color:#ffcb85}
+@media(max-width:760px){#daily{top:112px}#daily-body{max-height:calc(100dvh - 250px)}}
+</style></head>
+<body><main><div id="workspace" hidden>
+<canvas id="canvas" tabindex="0" aria-label="知识星图，缩小看全景，放大自动出细节；点击分类可固定展开，滚轮缩放，Home 返回全景"></canvas>
+<header><nav aria-label="主要导航"><a class="brand" href="./index.html">小伴</a><a href="./index.html">家长选课</a><a href="./debug.html">单题练习</a><a aria-current="page" href="./knowledge.html">知识星图</a><a href="./knowledge-tree.html" title="课程思维导图">知识树</a></nav>
+<div class="filters">
+<span id="profile"></span><span id="books" hidden></span><span id="demo" hidden>演示</span>
+<span id="lod-badge" class="lod-badge" aria-live="polite">星系</span>
+<details id="filters">
+  <summary>筛选</summary>
+  <form class="filter-body" id="filter-form" aria-label="筛选知识点">
+    <input id="search" type="search" placeholder="搜索知识点" aria-label="搜索知识点">
+    <fieldset id="profiles" hidden><legend>学生档案</legend><div class="choices"></div></fieldset>
+    <fieldset id="subject-choices"><legend>科目</legend><div class="choices"></div></fieldset>
+    <fieldset id="kind-choices"><legend>类型</legend><div class="choices"></div></fieldset>
+    <fieldset id="level-choices"><legend>掌握度</legend><div class="choices"></div></fieldset>
+    <button id="clear" type="button">清除筛选</button>
+  </form>
+</details>
+</div></header>
+<details id="daily" hidden><summary id="daily-count">今日复习</summary><div id="daily-body"></div></details>
+<div id="empty" hidden><p id="empty-copy"></p><button id="clear-empty">清除筛选</button></div>
+<aside id="details" hidden aria-label="知识点详情"><button id="dismiss" aria-label="关闭详情">×</button><div id="detail" aria-live="polite"></div></aside>
+<p class="asset-credit">星球贴图 Solar System Scope，CC BY 4.0</p>
+<nav id="subject-dock" class="subject-dock" aria-label="快速跳转学科" hidden>
+  <button type="button" data-subject="chinese">语文</button>
+  <button type="button" data-subject="math">数学</button>
+  <button type="button" data-subject="english">英语</button>
+  <button type="button" data-action="overview">全景</button>
+</nav>
+</div><p id="status" role="status"></p></main></body></html>

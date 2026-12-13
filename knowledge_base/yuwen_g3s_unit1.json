@@ -1,0 +1,3268 @@
+{
+  "schema_version": "1.0",
+  "meta": {
+    "generated_for": "AI伴学机器人·复习检测可行性测试",
+    "source": "教材PDF（统编版2024修订）+ 公开教案课时口径",
+    "difficulty_labels": {
+      "1": "难度1·识记入门",
+      "2": "难度2·基础巩固",
+      "3": "难度3·理解运用",
+      "4": "难度4·分析综合",
+      "5": "难度5·迁移表达"
+    },
+    "tutor_level_map": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 3
+    },
+    "question_types": [
+      "choice",
+      "judge",
+      "fill",
+      "short_answer",
+      "oral"
+    ]
+  },
+  "unit": {
+    "unit_id": "YW-G3S-U1",
+    "subject": "语文",
+    "grade": "三年级",
+    "volume": "上册",
+    "edition": "统编版（2024年修订，依据用户提供教材PDF）",
+    "unit_no": 1,
+    "theme": "学校生活",
+    "intro": "美丽的校园，成长的摇篮，梦想启航的地方。",
+    "elements": [
+      "阅读时，关注有新鲜感的词语和句子。",
+      "体会习作的乐趣。"
+    ],
+    "pages": "1-12",
+    "lessons": [
+      {
+        "lesson_id": "YW-G3S-U1-L01",
+        "lesson_no": 1,
+        "title": "大青树下的小学",
+        "lesson_type": "精读课文",
+        "author": "吴然（选作课文时有改动）",
+        "textbook_pages": "2-4",
+        "aliases": [
+          "大青树下的小学",
+          "第1课",
+          "1课",
+          "大青树",
+          "我们的民族小学"
+        ],
+        "periods": [
+          {
+            "period_id": "YW-G3S-U1-L01-P1",
+            "period_no": 1,
+            "goal": "认识“坝、汉”等10个生字，会写“晨、绒”等13个字和16个词语；正确流利朗读课文，学习第1自然段，边读边想象上学路上的画面，初步感受学校的特别。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L01-P1-M1",
+                "name": "会认字：坝、汉、艳、扮、扬、读、摔、跤、凤、洁",
+                "category": "识字写字",
+                "textbook_pages": "4",
+                "knowledge_points": [
+                  "10个会认字的字音：坝bà、汉hàn、艳yàn、扮bàn、扬yáng、读dú、摔shuāi、跤jiāo、凤fèng、洁jié",
+                  "易错音：摔是翘舌音shuāi；跤读jiāo不读jiǎo；凤读fèng不读fēng",
+                  "结合词语认字：坪坝、汉族、鲜艳、打扮、飘扬、朗读、摔跤、凤尾竹、洁白"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "reading",
+                    "stem": "请看屏幕，读出框里的字。",
+                    "answer": "bà",
+                    "explanation": "“坝”读bà，“坪坝”指平坦的场地。它是土字旁，和堤坝的“坝”是同一个字。",
+                    "hint": "它是土字旁，想想堤坝的“坝”。",
+                    "weak_tag": "字音-易错声韵",
+                    "remediation": "带读“坪坝、堤坝”3遍，再出2道同声母字音辨析题。",
+                    "qid": "YW-G3S-U1-L01-P1-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1,
+                    "reading": [
+                      {
+                        "word": "坝",
+                        "char": "坝",
+                        "pinyin": "bà"
+                      }
+                    ]
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "下面四个生字中，读音是翘舌音（声母是zh、ch、sh、r）的是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "摔",
+                      "shuāi"
+                    ],
+                    "explanation": "摔读shuāi，声母sh是翘舌音；汉hàn、艳yàn、洁jié都不是翘舌音。",
+                    "hint": "翘舌音要把舌头翘起来，sh—u—āi。",
+                    "weak_tag": "字音-平翘舌",
+                    "remediation": "对比练读“摔—赛、山—三”，再出2道平翘舌辨析题。",
+                    "options": {
+                      "A": "汉",
+                      "B": "艳",
+                      "C": "摔",
+                      "D": "洁"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "reading",
+                    "stem": "请看屏幕，读出框里的字。",
+                    "answer": "jiāo",
+                    "explanation": "跤读jiāo，摔跤是一种体育活动。声母是j，不是q。",
+                    "hint": "声母是j，不是q。",
+                    "weak_tag": "字音-拼写",
+                    "remediation": "拼读j-i-āo→jiāo，组词“摔跤、跌跤”各读2遍。",
+                    "qid": "YW-G3S-U1-L01-P1-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2,
+                    "reading": [
+                      {
+                        "word": "跤",
+                        "char": "跤",
+                        "pinyin": "jiāo"
+                      }
+                    ]
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "reading",
+                    "stem": "请看屏幕，从上到下读出每行框里的字。",
+                    "answer": "bà fèng jié",
+                    "explanation": "坝bà、凤fèng、洁jié。A的“坝”、B的“凤”、C的“洁”注错了。",
+                    "hint": "先排除“凤fēng”和“洁jí”。",
+                    "weak_tag": "字音-综合辨析",
+                    "remediation": "把三个词连读3遍，再做一组注音判断题。",
+                    "qid": "YW-G3S-U1-L01-P1-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2,
+                    "reading": [
+                      {
+                        "word": "坪坝",
+                        "char": "坝",
+                        "pinyin": "bà"
+                      },
+                      {
+                        "word": "凤尾竹",
+                        "char": "凤",
+                        "pinyin": "fèng"
+                      },
+                      {
+                        "word": "洁白",
+                        "char": "洁",
+                        "pinyin": "jié"
+                      }
+                    ]
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "reading",
+                    "stem": "请看屏幕，读出框里的字。",
+                    "answer": "bàn",
+                    "explanation": "“扮”读bàn。右边虽然是“分”，但它是提手旁的字，打扮要用手整理穿戴，这样记就不会读错啦。",
+                    "hint": "看看“扮”的偏旁是什么？",
+                    "weak_tag": "字音-读半边",
+                    "remediation": "讲形声字“扮=扌+分”，带读“打扮、装扮、扮演”，再出2道形近字读音题。",
+                    "qid": "YW-G3S-U1-L01-P1-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3,
+                    "reading": [
+                      {
+                        "word": "扮",
+                        "char": "扮",
+                        "pinyin": "bàn"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L01-P1-M2",
+                "name": "会写字：晨、绒、球、汉、艳、服、装、扮、静、停、孔、雀、粗",
+                "category": "识字写字",
+                "textbook_pages": "4",
+                "knowledge_points": [
+                  "13个会写字的字形与组词（2024修订版写字表）",
+                  "易错部件：绒右边是“戎”不是“戒”；静=青+争；雀上“小”下“隹”",
+                  "形近字辨析：晨—城—成；壮—状；雀—鹊"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“晨”字可以组成下面哪个词？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "早晨",
+                      "晨"
+                    ],
+                    "explanation": "“晨”是日字头，和太阳、时间有关，早晨就是一天的开始。城、成、辰读音相近但意思不同。",
+                    "hint": "“晨”上面是个“日”。",
+                    "weak_tag": "字形-形近字",
+                    "remediation": "对比组词“晨—城—成”，各写2遍。",
+                    "options": {
+                      "A": "城楼",
+                      "B": "早晨",
+                      "C": "成功",
+                      "D": "星辰"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "judge",
+                    "stem": "“绒球花”的“绒”，右边是“戎”，不是“戒”。",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "√",
+                      "是"
+                    ],
+                    "explanation": "绒=纟+戎。“戎”比“戒”少一撇，写的时候要看仔细。",
+                    "hint": "数一数右边有没有那一撇。",
+                    "weak_tag": "字形-易错部件",
+                    "remediation": "书空“绒”字2遍，强调右边是“戎”。",
+                    "qid": "YW-G3S-U1-L01-P1-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "“静”字左边是____，右边是____。",
+                    "answer": "青、争",
+                    "accept": [
+                      "青",
+                      "争",
+                      "青 争",
+                      "青争"
+                    ],
+                    "explanation": "静=青+争，安静的静。左边“青”表音，右边是“争”。",
+                    "hint": "安静的“静”，左边念qīng。",
+                    "weak_tag": "字形-结构",
+                    "remediation": "拆字卡“青+争=静”，组词“安静、平静、冷静”。",
+                    "qid": "YW-G3S-U1-L01-P1-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "下面词语书写完全正确的一组是？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "服装 孔雀 粗壮"
+                    ],
+                    "explanation": "服装的“装”、孔雀的“雀”、粗壮的“壮”都要写对：壮是“丬+士”，不是“状”。",
+                    "hint": "想想“形状”的“状”和“粗壮”的“壮”哪里不一样。",
+                    "weak_tag": "字形-同音字",
+                    "remediation": "对比“壮—状”组词，听写“服装、孔雀、粗壮”。",
+                    "options": {
+                      "A": "服壮 孔雀 粗壮",
+                      "B": "服装 孔鹊 粗壮",
+                      "C": "服装 孔雀 粗状",
+                      "D": "服装 孔雀 粗壮"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "用“艳”和“装”各组一个词，再选其中一个词说一句话。",
+                    "answer": "示例：艳—鲜艳；装—服装。句子：同学们穿着鲜艳的服装来到学校。",
+                    "accept": [
+                      "鲜艳",
+                      "艳丽",
+                      "服装",
+                      "装扮",
+                      "军装",
+                      "安装"
+                    ],
+                    "explanation": "“艳”可以组“鲜艳、艳丽”，“装”可以组“服装、装扮”。造句时把词语放进完整的句子里，比如“鲜艳的服装把学校打扮得绚丽多彩”。",
+                    "hint": "先组词，再想想谁穿着什么样的服装。",
+                    "weak_tag": "字义-组词造句",
+                    "remediation": "给“艳、装”各组2词，再用其中一个仿说一句话。",
+                    "qid": "YW-G3S-U1-L01-P1-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L01-P1-M3",
+                "name": "词语积累与理解（词语表16词）",
+                "category": "词语积累",
+                "textbook_pages": "4",
+                "knowledge_points": [
+                  "词语表：早晨、穿戴、鲜艳、服装、打扮、敬爱、国旗、敬礼、安静、树枝、好奇、孔雀、招引、粗壮、枝干、影子",
+                  "反义词：安静—热闹；近义词：鲜艳—艳丽、招引—吸引",
+                  "语境理解：绚丽多彩、招引、粗壮"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“安静”的反义词是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "热闹"
+                    ],
+                    "explanation": "安静是没有声音、不吵闹，反义词是热闹。宁静、平静和安静意思相近。",
+                    "hint": "下课后的操场是安静的还是热闹的？",
+                    "weak_tag": "词义-反义词",
+                    "remediation": "对读“安静—热闹、安静—宁静”，再出2道反义词题。",
+                    "options": {
+                      "A": "宁静",
+                      "B": "平静",
+                      "C": "热闹",
+                      "D": "冷静"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M3-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "照样子填一填：鲜艳的服装 → 鲜艳的____。",
+                    "answer": "花朵（示例）",
+                    "accept": [
+                      "花朵",
+                      "红领巾",
+                      "颜色",
+                      "国旗",
+                      "服装",
+                      "羽毛"
+                    ],
+                    "explanation": "“鲜艳”形容色彩鲜明美丽，可以形容花朵、红领巾、国旗等颜色好看的事物。",
+                    "hint": "想一想，什么东西的颜色很鲜明好看？",
+                    "weak_tag": "词义-搭配",
+                    "remediation": "用“鲜艳的（ ）”再口头搭配3个词语。",
+                    "qid": "YW-G3S-U1-L01-P1-M3-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "“招引来许多小鸟”中“招引”的意思是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "吸引"
+                    ],
+                    "explanation": "招引就是吸引、引来的意思。同学们做游戏，把小鸟都吸引来了。",
+                    "hint": "小鸟是被游戏“引”来的。",
+                    "weak_tag": "词义-语境理解",
+                    "remediation": "用“招引”说一句话，再换个近义词“吸引”对比读。",
+                    "options": {
+                      "A": "招待",
+                      "B": "吸引",
+                      "C": "招手",
+                      "D": "寻找"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M3-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“那鲜艳的服装，把学校打扮得绚丽多彩”中“绚丽多彩”形容的是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "同学们服装色彩鲜艳美丽"
+                    ],
+                    "explanation": "绚丽多彩指色彩华丽、丰富。课文里是说各民族同学的服装颜色鲜艳，把学校打扮得很美。",
+                    "hint": "这个词前面说的是“鲜艳的服装”。",
+                    "weak_tag": "词义-语境理解",
+                    "remediation": "联系上下文再读这句话，用“绚丽多彩”描述一幅画面。",
+                    "options": {
+                      "A": "学校里的花很多",
+                      "B": "同学们服装色彩鲜艳美丽",
+                      "C": "天空的颜色",
+                      "D": "同学们的作业"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M3-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "从“安静、好奇、粗壮”中选一个词，说一句话描述你的学校或教室。",
+                    "answer": "示例：上课时，教室里十分安静。/ 操场边有一棵粗壮的大树。",
+                    "accept": [
+                      "安静",
+                      "好奇",
+                      "粗壮"
+                    ],
+                    "explanation": "示例：上课时教室里十分安静；我对新图书很好奇；操场边有一棵粗壮的大树。把词语用进完整的句子里就棒啦。",
+                    "hint": "先选词，再想学校里什么地方能用上它。",
+                    "weak_tag": "词语-运用",
+                    "remediation": "三个词各说一句话，机器人记录是否通顺。",
+                    "qid": "YW-G3S-U1-L01-P1-M3-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L01-P1-M4",
+                "name": "第1自然段：上学路上的画面",
+                "category": "课文理解",
+                "textbook_pages": "2",
+                "knowledge_points": [
+                  "第1自然段写早晨上学路上和来到学校的情景",
+                  "五个民族：汉族、傣族、景颇族、阿昌族、德昂族",
+                  "三个“从……”、三个“向……”的句式；穿戴不同，都成了好朋友"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "课文第1自然段写的是什么时候的情景？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "早晨上学时"
+                    ],
+                    "explanation": "第1自然段写早晨，同学们从山坡上、坪坝里、小路上走来上学的情景。",
+                    "hint": "找一找开头的“早晨”两个字。",
+                    "weak_tag": "内容-段落定位",
+                    "remediation": "再读第1自然段，圈出表示时间的词。",
+                    "options": {
+                      "A": "上课时",
+                      "B": "下课时",
+                      "C": "早晨上学时",
+                      "D": "放学后"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M4-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "走来的小学生，有汉族的，有____族的，有景颇族的，还有阿昌族和____族的。",
+                    "answer": "傣、德昂",
+                    "accept": [
+                      "傣",
+                      "德昂",
+                      "傣 德昂",
+                      "傣族 德昂族"
+                    ],
+                    "explanation": "课文写了五个民族：汉族、傣族、景颇族、阿昌族、德昂族。傣读dǎi。",
+                    "hint": "第一个空读dǎi，泼水节就是这个民族的节日。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "五个民族名称连读2遍，再按课文顺序填空。",
+                    "qid": "YW-G3S-U1-L01-P1-M4-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "“向小鸟打招呼，向老师问好，向国旗敬礼”连用三个“向……”，写出了同学们？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "a",
+                      "很有礼貌、活泼可爱"
+                    ],
+                    "explanation": "三个“向……”写出同学们一路上有礼貌、快快乐乐的样子，读起来很有节奏。",
+                    "hint": "打招呼、问好、敬礼，都是有礼貌的表现。",
+                    "weak_tag": "句式-排比初步",
+                    "remediation": "连读三个“向……”短语，体会节奏，再仿说一组。",
+                    "options": {
+                      "A": "很有礼貌、活泼可爱",
+                      "B": "走路很慢",
+                      "C": "不喜欢上学",
+                      "D": "声音很大"
+                    },
+                    "qid": "YW-G3S-U1-L01-P1-M4-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "short_answer",
+                    "stem": "大家穿戴不同，来到学校后怎么样了？用课文里的话回答。",
+                    "answer": "都成了好朋友。",
+                    "accept": [
+                      "都成了好朋友",
+                      "成了好朋友",
+                      "好朋友"
+                    ],
+                    "explanation": "课文说“大家穿戴不同，来到学校，都成了好朋友”。不同民族的同学团结友爱。",
+                    "hint": "答案就在第1自然段中间。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "定位原句齐读，再问“这说明什么”。",
+                    "qid": "YW-G3S-U1-L01-P1-M4-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "想象上学路上的画面：从山坡上、坪坝里、开满绒球花和太阳花的小路上，走来了许多小学生。用自己的话说说，他们是什么样子的？",
+                    "answer": "要点：穿着鲜艳的民族服装；高高兴兴、有说有笑；小路上开着绒球花和太阳花，风景很美。",
+                    "accept": [
+                      "服装",
+                      "鲜艳",
+                      "高兴",
+                      "绒球花",
+                      "太阳花"
+                    ],
+                    "explanation": "可以这样说：同学们穿着鲜艳的民族服装，高高兴兴地走在开满绒球花和太阳花的小路上，一路说说笑笑。",
+                    "hint": "从穿着、心情、路边景色三个方面想。",
+                    "weak_tag": "想象-画面表达",
+                    "remediation": "给三个关键词（服装、心情、景色），再完整说一段话。",
+                    "qid": "YW-G3S-U1-L01-P1-M4-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_id": "YW-G3S-U1-L01-P2",
+            "period_no": 2,
+            "goal": "品读第2-4自然段，关注有新鲜感的词句并与同学交流；了解学校的特别之处，体会自豪赞美之情；能借助提示说自己学校的一个场景。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L01-P2-M1",
+                "name": "第2-3自然段：上课与下课",
+                "category": "课文理解",
+                "textbook_pages": "2-3",
+                "knowledge_points": [
+                  "铜钟“当，当当”敲响表示上课；不同民族学生在同一间教室学习",
+                  "上课窗外安静：树枝不摇、鸟儿不叫、蝴蝶停花朵上，好像听读课文；猴子好奇地听",
+                  "下课：跳孔雀舞、摔跤、做游戏，招引小鸟，松鼠看热闹"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "上课的钟声是从哪里传来的？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "大青树上的铜钟"
+                    ],
+                    "explanation": "“当，当当！当，当当！”大青树上的铜钟敲响了，提醒大家上课了。",
+                    "hint": "课题里就有这棵树的名字。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "读第2自然段，找出钟声来源。",
+                    "options": {
+                      "A": "教学楼的大钟",
+                      "B": "大青树上的铜钟",
+                      "C": "老师的哨子",
+                      "D": "校园广播"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "judge",
+                    "stem": "下课后，大家在大青树下跳孔雀舞、摔跤、做游戏。",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "√",
+                      "是"
+                    ],
+                    "explanation": "这是课文第3自然段写的下课情景，连小鸟和松鼠都赶来看热闹。",
+                    "hint": "想想下课了大家做什么。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "读出下课活动三项，再各配一个动作词。",
+                    "qid": "YW-G3S-U1-L01-P2-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "上课了，窗外十分安静：树枝____了，鸟儿____了，蝴蝶停在____上。",
+                    "answer": "不摇、不叫、花朵",
+                    "accept": [
+                      "不摇",
+                      "不叫",
+                      "花朵",
+                      "不摇了 不叫了 花朵"
+                    ],
+                    "explanation": "原文：树枝不摇了，鸟儿不叫了，蝴蝶停在花朵上，好像都在听同学们读课文。",
+                    "hint": "三个空都在“窗外十分安静”后面。",
+                    "weak_tag": "内容-按原文填空",
+                    "remediation": "背诵这个句子，再默填一遍。",
+                    "qid": "YW-G3S-U1-L01-P2-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“这些山林里的朋友，是那样好奇地听着”中“山林里的朋友”指的是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "猴子等小动物"
+                    ],
+                    "explanation": "指跑来的两只猴子，还有小鸟、蝴蝶这些山林里的小动物，它们好像也在听同学们读课文。",
+                    "hint": "前一句说“最有趣的是，跑来了两只……”。",
+                    "weak_tag": "内容-指代理解",
+                    "remediation": "回读前后句，圈出“朋友”指代的动物。",
+                    "options": {
+                      "A": "其他学校的同学",
+                      "B": "老师",
+                      "C": "猴子等小动物",
+                      "D": "家长"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "为什么小动物们都来听同学们读课文、看大家做游戏？这说明这是一所怎样的学校？",
+                    "answer": "要点：同学们读书声好听、读得认真；学校美丽欢乐，人和动物友好相处。",
+                    "accept": [
+                      "好听",
+                      "认真",
+                      "美丽",
+                      "欢乐",
+                      "友好",
+                      "和谐"
+                    ],
+                    "explanation": "因为同学们朗读的声音真好听，学校又美丽又欢乐，小动物和人是好朋友。这真是一所可爱、祥和的学校。",
+                    "hint": "从“声音真好听”和“好朋友”想起。",
+                    "weak_tag": "主旨-初步体会",
+                    "remediation": "用“因为……所以……”再说一遍，体会人与动物和谐。",
+                    "qid": "YW-G3S-U1-L01-P2-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L01-P2-M2",
+                "name": "语文要素：有新鲜感的词句",
+                "category": "语文要素",
+                "textbook_pages": "2-4",
+                "knowledge_points": [
+                  "什么是有新鲜感的词句：没见过的、觉得新奇有趣的、写法特别的",
+                  "拟人句：“窗外十分安静……好像都在听同学们读课文”",
+                  "排比：三个“向……”、三个“从……”",
+                  "积累方法：多读几遍、抄写下来、分类积累"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "读到有新鲜感的词句，最好的做法是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "多读几遍，抄写积累下来"
+                    ],
+                    "explanation": "交流平台告诉我们：遇到有新鲜感的词句，多读几遍，然后抄写下来，慢慢就变成自己的语言了。",
+                    "hint": "好记性不如烂笔头。",
+                    "weak_tag": "语文要素-积累习惯",
+                    "remediation": "准备摘抄本，本课摘抄2句新鲜感句子。",
+                    "options": {
+                      "A": "跳过去不管",
+                      "B": "多读几遍，抄写积累下来",
+                      "C": "只看一遍",
+                      "D": "马上忘掉"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "“窗外十分安静，树枝不摇了，鸟儿不叫了，蝴蝶停在花朵上，好像都在听同学们读课文。”理解正确的是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "用拟人写法写出窗外安静，衬托同学们读书认真、声音好听"
+                    ],
+                    "explanation": "把树枝、鸟儿、蝴蝶当作人来写，好像都在安静地听读课文，说明同学们读得认真、声音好听。",
+                    "hint": "“好像都在听”——真的会听吗？这是一种写法。",
+                    "weak_tag": "句子赏析-拟人",
+                    "remediation": "再读句子，说说把什么当作人写，再找一句类似的。",
+                    "options": {
+                      "A": "小动物们真的会读书",
+                      "B": "窗外很吵闹",
+                      "C": "用拟人写法写出窗外安静，衬托同学们读书认真、声音好听",
+                      "D": "同学们读书声音太小"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "把物当作人来写的句子：蝴蝶停在花朵上，好像都在____同学们读课文。",
+                    "answer": "听",
+                    "accept": [
+                      "听",
+                      "听着"
+                    ],
+                    "explanation": "“听”是人的动作，这里说蝴蝶“听”同学们读课文，这就是拟人的写法，很有新鲜感。",
+                    "hint": "蝴蝶好像在做什么人的动作？",
+                    "weak_tag": "句子赏析-拟人",
+                    "remediation": "用“好像都在……”仿说一个拟人句。",
+                    "qid": "YW-G3S-U1-L01-P2-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "和“向小鸟打招呼，向老师问好，向国旗敬礼”写法相同（连用三个结构相似的短语）的句子是？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "从山坡上，从坪坝里，从一条条小路上，走来了许多小学生"
+                    ],
+                    "explanation": "三个“从……”和三个“向……”一样，结构相似、意思相关、语气一致，这样的句子读起来很有节奏，叫排比。",
+                    "hint": "找一找连用三个“从”的句子。",
+                    "weak_tag": "句式-排比辨析",
+                    "remediation": "对比朗读两组排比，圈出重复的字。",
+                    "options": {
+                      "A": "这就是我们可爱的小学",
+                      "B": "上课了，大家朗读课文",
+                      "C": "铜钟敲响了",
+                      "D": "从山坡上，从坪坝里，从一条条小路上，走来了许多小学生"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "从课文里找一句你觉得最有新鲜感的句子读出来，并说说它新鲜在哪里。",
+                    "answer": "示例：“凤尾竹的影子，在洁白的墙上摇晃……”——把影子写得像会动的小精灵，画面很美。",
+                    "accept": [
+                      "凤尾竹",
+                      "影子",
+                      "摇晃",
+                      "好奇",
+                      "朋友"
+                    ],
+                    "explanation": "示例：我喜欢“凤尾竹的影子，在洁白的墙上摇晃……”，影子在墙上轻轻晃动，画面安静又美丽，让我好像看到了那面墙。",
+                    "hint": "可以从“把物当人写”“没见过的事物”“画面特别美”去想。",
+                    "weak_tag": "语文要素-新鲜感表达",
+                    "remediation": "摘抄一句并仿说“我喜欢……因为……”。",
+                    "qid": "YW-G3S-U1-L01-P2-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L01-P2-M3",
+                "name": "第4自然段：学校的特别之处与场景仿说",
+                "category": "表达运用",
+                "textbook_pages": "3-4",
+                "knowledge_points": [
+                  "学校特别之处：民族多、边疆环境（大青树、铜钟、凤尾竹）、动物朋友",
+                  "结尾“这就是我们可爱的小学，一所边疆的小学”表达自豪与赞美",
+                  "课后仿说：选一个场景（教室里、操场上、花坛边、图书室里、教学楼前、大树下）说自己的学校"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "这所可爱的小学在哪里？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "边疆"
+                    ],
+                    "explanation": "课文最后说“这就是我们可爱的小学，一所边疆的小学”。边疆就是靠近国界的地方。",
+                    "hint": "答案在最后一个自然段。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "读最后一段，圈出“边疆”。",
+                    "options": {
+                      "A": "大城市中心",
+                      "B": "边疆",
+                      "C": "海边",
+                      "D": "山顶"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M3-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "古老的铜钟，挂在大青树____的枝干上。凤尾竹的影子，在____的墙上摇晃……",
+                    "answer": "粗壮、洁白",
+                    "accept": [
+                      "粗壮",
+                      "洁白",
+                      "粗壮 洁白"
+                    ],
+                    "explanation": "原文：古老的铜钟，挂在大青树粗壮的枝干上。凤尾竹的影子，在洁白的墙上摇晃……",
+                    "hint": "形容枝干用“粗壮”，形容墙用“洁白”。",
+                    "weak_tag": "内容-按原文填空",
+                    "remediation": "朗读并背诵最后一段，再填空。",
+                    "qid": "YW-G3S-U1-L01-P2-M3-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "short_answer",
+                    "stem": "用自己的话说一说，这所学校有哪些特别的地方？（至少两点）",
+                    "answer": "要点：①不同民族的同学在同一间教室学习；②边疆学校，有大青树、铜钟、凤尾竹；③小动物来听课、看热闹，人和动物友好相处。",
+                    "accept": [
+                      "民族",
+                      "大青树",
+                      "铜钟",
+                      "凤尾竹",
+                      "动物",
+                      "边疆"
+                    ],
+                    "explanation": "特别之处：民族多、环境特别（大青树、铜钟、凤尾竹）、小动物是“朋友”。说出两点就很棒。",
+                    "hint": "从“同学、环境、动物”三方面想。",
+                    "weak_tag": "内容-概括",
+                    "remediation": "用“特别在……”的句式逐条说。",
+                    "qid": "YW-G3S-U1-L01-P2-M3-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“这就是我们可爱的小学，一所边疆的小学”表达了作者怎样的感情？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "自豪与赞美"
+                    ],
+                    "explanation": "“可爱”直接夸学校，再强调“一所边疆的小学”，满是自豪。作者为这所学校感到骄傲。",
+                    "hint": "“可爱”是夸还是贬？",
+                    "weak_tag": "主旨-情感体会",
+                    "remediation": "带着自豪的语气再读最后一段。",
+                    "options": {
+                      "A": "难过",
+                      "B": "自豪与赞美",
+                      "C": "生气",
+                      "D": "害怕"
+                    },
+                    "qid": "YW-G3S-U1-L01-P2-M3-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "选一个场景（操场上、大树下、教室里……），仿照课文说说你的学校：什么时候，同学们在哪里做什么，周围怎么样。",
+                    "answer": "示例：下课了，操场上真热闹。同学们有的跳绳，有的拍皮球，欢笑声把树上的小鸟都吸引来了。",
+                    "accept": [
+                      "下课",
+                      "上课",
+                      "操场",
+                      "教室",
+                      "大树下"
+                    ],
+                    "explanation": "示例：下课了，操场上真热闹，同学们有的跳绳，有的踢毽子，连小鸟也飞来看热闹。说清时间、地点、做什么，再加一句周围的景物就更好了。",
+                    "hint": "先选场景，再说“谁在做什么”，最后加一句周围怎么样。",
+                    "weak_tag": "表达-场景仿说",
+                    "remediation": "给场景词卡，按“时间+地点+活动+周围”四步再说一段。",
+                    "qid": "YW-G3S-U1-L01-P2-M3-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "YW-G3S-U1-L02",
+        "lesson_no": 2,
+        "title": "花的学校",
+        "lesson_type": "精读课文",
+        "author": "印度·泰戈尔（译者郑振铎，选自《新月集》，选作课文时有改动）",
+        "textbook_pages": "5-6",
+        "aliases": [
+          "花的学校",
+          "第2课",
+          "2课",
+          "泰戈尔"
+        ],
+        "periods": [
+          {
+            "period_id": "YW-G3S-U1-L02-P1",
+            "period_no": 1,
+            "goal": "认识“荒、笛”等5个生字，读准多音字“假”，会写“落、荒”等13个字和12个词语；了解泰戈尔；朗读课文，学习第1-2自然段，想象花儿跳舞狂欢的画面。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L02-P1-M1",
+                "name": "会认字与多音字“假”",
+                "category": "识字写字",
+                "textbook_pages": "6",
+                "knowledge_points": [
+                  "5个会认字：荒huāng、笛dí、罚fá、假jià、裳shang（轻声）",
+                  "多音字“假”：jià放假、假期；jiǎ真假、假装（据义定音）",
+                  "“衣裳”的“裳”读轻声"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“荒野”的“荒”读？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "huāng"
+                    ],
+                    "explanation": "荒读huāng，荒野就是荒凉的野外。注意中间有介母u。",
+                    "hint": "h-u-āng→huāng。",
+                    "weak_tag": "字音-易错韵母",
+                    "remediation": "拼读huāng三遍，组词“荒野、荒山”。",
+                    "options": {
+                      "A": "huān",
+                      "B": "fāng",
+                      "C": "huāng",
+                      "D": "huáng"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "“放假”的“假”读？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "jià"
+                    ],
+                    "explanation": "表示假期读jià，如放假、假期；表示不真实读jiǎ，如真假、假装。",
+                    "hint": "放假是“假期”的意思。",
+                    "weak_tag": "多音字-据义定音",
+                    "remediation": "对比读“放假jià—真假jiǎ”，各组2词。",
+                    "options": {
+                      "A": "jiǎ",
+                      "B": "jià",
+                      "C": "jiā",
+                      "D": "xiá"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "“真假”的“假”读____，“假期”的“假”读____。",
+                    "answer": "jiǎ、jià",
+                    "accept": [
+                      "jiǎ",
+                      "jià",
+                      "jia3 jia4",
+                      "jiǎ jià"
+                    ],
+                    "explanation": "据义定音：不真实读jiǎ，按照规定休息的时间读jià。",
+                    "hint": "先想词语的意思，再定读音。",
+                    "weak_tag": "多音字-据义定音",
+                    "remediation": "出3个词语让学生据义选音。",
+                    "qid": "YW-G3S-U1-L02-P1-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“衣裳”的“裳”在词语里读？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "轻声shang"
+                    ],
+                    "explanation": "“裳”单字读cháng，但在“衣裳”里读轻声shang，要读得又轻又短。",
+                    "hint": "这个词第二个字读得轻一点。",
+                    "weak_tag": "字音-轻声",
+                    "remediation": "带读“衣裳、窗户、月亮”等轻声词。",
+                    "options": {
+                      "A": "cháng",
+                      "B": "shǎng",
+                      "C": "táng",
+                      "D": "轻声shang"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "用“假”的两个读音各组一个词，说说你是怎么根据意思选读音的。",
+                    "answer": "示例：jià—放假（假期）；jiǎ—假装（不真实）。表示假期读jià，表示不真实读jiǎ。",
+                    "accept": [
+                      "放假",
+                      "假期",
+                      "暑假",
+                      "真假",
+                      "假装",
+                      "假如"
+                    ],
+                    "explanation": "假期义读jià：放假、暑假；不真实义读jiǎ：真假、假如。先想意思再定音，就不会错。",
+                    "hint": "一个和“休息”有关，一个和“不真”有关。",
+                    "weak_tag": "多音字-运用",
+                    "remediation": "给“假”组4词并标音，错1个再练2个。",
+                    "qid": "YW-G3S-U1-L02-P1-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L02-P1-M2",
+                "name": "会写字：落、荒、笛、舞、狂、罚、假、互、所、够、猜、扬、臂",
+                "category": "识字写字",
+                "textbook_pages": "6",
+                "knowledge_points": [
+                  "13个会写字的字形与组词",
+                  "易错字：舞笔画多（中间四竖）；罚=罒+讠+刂；荒中间是“亡”",
+                  "偏旁表义：狂是反犬旁；臂是月字底（和身体有关）"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“狂风”的“狂”是什么偏旁？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "反犬旁（犭）"
+                    ],
+                    "explanation": "狂是反犬旁犭，右边是“王”。反犬旁的字多和动物有关，狂风像发疯的野兽一样猛。",
+                    "hint": "看看左边是不是“犭”。",
+                    "weak_tag": "字形-偏旁",
+                    "remediation": "书空“狂”，组词“狂风、狂欢、疯狂”。",
+                    "options": {
+                      "A": "王字旁",
+                      "B": "反犬旁（犭）",
+                      "C": "双人旁",
+                      "D": "提手旁"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "judge",
+                    "stem": "“罚”字上面是“罒”，下面是“讠”和“刂”。",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "√",
+                      "是"
+                    ],
+                    "explanation": "罚=罒+讠+刂，上下结构。写的时候上面扁一点，下面左右紧凑。",
+                    "hint": "上面像一张网“罒”。",
+                    "weak_tag": "字形-结构",
+                    "remediation": "拆字卡“罒+讠+刂=罚”，写2遍。",
+                    "qid": "YW-G3S-U1-L02-P1-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "“臂”的下半部分是____字底，和身体有关。",
+                    "answer": "月（肉月）",
+                    "accept": [
+                      "月",
+                      "肉月",
+                      "月字底"
+                    ],
+                    "explanation": "臂是月字底，月字底的字多和身体部位有关，如臂、腿、脚。双臂就是两只胳膊。",
+                    "hint": "和“腿、脚”的下面是同一个部件。",
+                    "weak_tag": "字形-偏旁表义",
+                    "remediation": "归类“月字底”身体字：臂、腿、脚、肚。",
+                    "qid": "YW-G3S-U1-L02-P1-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "下面词语书写完全正确的一组是？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "荒野 能够 双臂"
+                    ],
+                    "explanation": "荒野的“荒”是草字头；能够的“够”右边是“多”；双臂的“臂”下面是“月”。墙壁的“壁”下面是“土”，别混淆。",
+                    "hint": "臂和壁，一个和身体有关，一个和墙有关。",
+                    "weak_tag": "字形-形近字",
+                    "remediation": "对比“臂—壁”组词，听写3词。",
+                    "options": {
+                      "A": "慌野 能够 双臂",
+                      "B": "荒野 能勾 双臂",
+                      "C": "荒野 能够 双壁",
+                      "D": "荒野 能够 双臂"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "用“狂欢”或“互相”说一句话，再用“猜”组两个词。",
+                    "answer": "示例：六一节那天，我们在操场上狂欢。/ 同学们互相帮助。猜—猜出、猜测。",
+                    "accept": [
+                      "狂欢",
+                      "互相",
+                      "猜出",
+                      "猜测",
+                      "猜想",
+                      "猜谜"
+                    ],
+                    "explanation": "示例：花儿在绿草上跳舞、狂欢；同学之间要互相帮助。“猜”可以组“猜出、猜测、猜谜”。",
+                    "hint": "先想一个热闹的场面，再组词。",
+                    "weak_tag": "字义-组词造句",
+                    "remediation": "两个词各说一句话，“猜”组2词。",
+                    "qid": "YW-G3S-U1-L02-P1-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L02-P1-M3",
+                "name": "词语理解与作者常识",
+                "category": "词语积累",
+                "textbook_pages": "5-6",
+                "knowledge_points": [
+                  "词语表12词：阵雨、荒野、跳舞、狂欢、功课、放假、互相、狂风、急急忙忙、自然、能够、双臂",
+                  "湿润—潮湿（近义）、湿润—干燥（反义）、急急忙忙—慢慢腾腾",
+                  "泰戈尔（1861—1941）：印度作家、诗人，1913年获诺贝尔文学奖，《飞鸟集》《园丁集》等五十多部诗集，本文选自《新月集》"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "《花的学校》的作者是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "泰戈尔"
+                    ],
+                    "explanation": "作者是印度诗人泰戈尔，译者郑振铎。吴然是《大青树下的小学》的作者。",
+                    "hint": "他是印度人，得过诺贝尔文学奖。",
+                    "weak_tag": "文学常识-作者",
+                    "remediation": "作者卡片：泰戈尔—印度—《新月集》。",
+                    "options": {
+                      "A": "吴然",
+                      "B": "袁枚",
+                      "C": "泰戈尔",
+                      "D": "孙中山"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M3-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "泰戈尔是哪国诗人？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "印度"
+                    ],
+                    "explanation": "泰戈尔（1861—1941）是印度作家、诗人，1913年获诺贝尔文学奖。",
+                    "hint": "资料袋里写着他的国籍。",
+                    "weak_tag": "文学常识-作者",
+                    "remediation": "读资料袋，记住“印度、1913、诺贝尔”。",
+                    "options": {
+                      "A": "中国",
+                      "B": "印度",
+                      "C": "英国",
+                      "D": "日本"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M3-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "本文选自泰戈尔的散文诗集《____》。",
+                    "answer": "新月集",
+                    "accept": [
+                      "新月集",
+                      "《新月集》"
+                    ],
+                    "explanation": "本文选自《新月集》。泰戈尔还出版过《飞鸟集》《园丁集》等五十多部诗集。",
+                    "hint": "和月亮有关的名字。",
+                    "weak_tag": "文学常识-作品",
+                    "remediation": "三部诗集名称连读：新月集、飞鸟集、园丁集。",
+                    "qid": "YW-G3S-U1-L02-P1-M3-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“湿润”的近义词和反义词分别是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "潮湿—干燥"
+                    ],
+                    "explanation": "湿润指潮湿润泽，近义词潮湿，反义词干燥。六月的阵雨过后，东风是湿润的。",
+                    "hint": "雨后空气是湿湿的还是干干的？",
+                    "weak_tag": "词义-近反义",
+                    "remediation": "对读“湿润—潮湿—干燥”，再出2组近反义题。",
+                    "options": {
+                      "A": "干燥—潮湿",
+                      "B": "温暖—寒冷",
+                      "C": "潮湿—干燥",
+                      "D": "荒野—热闹"
+                    },
+                    "qid": "YW-G3S-U1-L02-P1-M3-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "用资料袋里的信息说说，泰戈尔为什么了不起？（说两点）",
+                    "answer": "要点：①1913年获诺贝尔文学奖（亚洲第一位）；②出版《飞鸟集》《园丁集》等五十多部诗集。",
+                    "accept": [
+                      "诺贝尔",
+                      "1913",
+                      "飞鸟集",
+                      "园丁集",
+                      "五十多部"
+                    ],
+                    "explanation": "泰戈尔1913年获得诺贝尔文学奖，是亚洲第一位获此奖的作家；他出版了五十多部诗集，享誉世界。",
+                    "hint": "一个大奖，很多诗集。",
+                    "weak_tag": "文学常识-信息提取",
+                    "remediation": "用“他……还……”把两点连起来说。",
+                    "qid": "YW-G3S-U1-L02-P1-M3-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_id": "YW-G3S-U1-L02-P2",
+            "period_no": 2,
+            "goal": "品读第3-9自然段，想象画面，体会拟人写法的新鲜感；仿照“雨一来，他们便放假了”写句子。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L02-P2-M1",
+                "name": "课文内容与想象画面",
+                "category": "课文理解",
+                "textbook_pages": "5",
+                "knowledge_points": [
+                  "四个画面：①阵雨落下花儿跳舞狂欢（1-2）②地下学校做功课、雨来放假（3-5）③穿紫黄白衣裳冲出来（6）④急急忙忙回家找妈妈（7-9）",
+                  "花的学校在地下；放学以前出来游戏会被老师罚",
+                  "花孩子的家在天上、星星住的地方；扬起双臂扑向妈妈"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“我”觉得花朵们的学校在哪里？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "地下"
+                    ],
+                    "explanation": "“妈妈，我真的觉得那些花朵是在地下的学校里上学。”这是孩子奇妙的想象。",
+                    "hint": "第3自然段开头就写了。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "读第3自然段，圈出地点词。",
+                    "options": {
+                      "A": "天上",
+                      "B": "地下",
+                      "C": "山里",
+                      "D": "河边"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "雨一来，他们便____了。",
+                    "answer": "放假",
+                    "accept": [
+                      "放假",
+                      "放假了"
+                    ],
+                    "explanation": "雨一来，花孩子们便放假了，可以冲出来自由自在地玩耍。",
+                    "hint": "和“上学”相反。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "读第5自然段，再口头填空。",
+                    "qid": "YW-G3S-U1-L02-P2-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "花孩子们冲出来时，穿的衣裳有哪些颜色？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "a",
+                      "紫的、黄的、白的"
+                    ],
+                    "explanation": "原文：花孩子们便穿了紫的、黄的、白的衣裳，冲了出来。",
+                    "hint": "第6自然段，三种颜色。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "圈出三个颜色词，再按原文填空。",
+                    "options": {
+                      "A": "紫的、黄的、白的",
+                      "B": "红的、绿的、蓝的",
+                      "C": "只有紫色",
+                      "D": "只有白色"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“他们的家是在天上，在星星所住的地方。”花孩子们急急忙忙赶回家，是为了？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "回到妈妈身边"
+                    ],
+                    "explanation": "“我自然能够猜得出他们是对谁扬起双臂来”——花孩子们扬起双臂扑向妈妈，就像“我”爱自己的妈妈一样。",
+                    "hint": "扬起双臂是要抱谁？",
+                    "weak_tag": "内容-推断",
+                    "remediation": "读最后三个自然段，找“妈妈”出现的地方。",
+                    "options": {
+                      "A": "去上学",
+                      "B": "去做功课",
+                      "C": "回到妈妈身边",
+                      "D": "去跳舞"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "课文写了哪几个画面？按顺序说出两三个。",
+                    "answer": "要点：①阵雨落下，花儿在绿草上跳舞、狂欢；②花孩子们在地下学校做功课，雨一来就放假；③穿各色衣裳冲出来；④急急忙忙回家找妈妈。",
+                    "accept": [
+                      "跳舞",
+                      "狂欢",
+                      "做功课",
+                      "放假",
+                      "冲出来",
+                      "妈妈"
+                    ],
+                    "explanation": "四个画面：跳舞狂欢→做功课放假→穿衣裳冲出来→回家找妈妈。按顺序说出两三个就很棒。",
+                    "hint": "从“雨前、雨中、雨后”想开去。",
+                    "weak_tag": "内容-概括",
+                    "remediation": "给四幅插图排序，再各配一句话。",
+                    "qid": "YW-G3S-U1-L02-P2-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L02-P2-M2",
+                "name": "拟人句与新鲜感",
+                "category": "语文要素",
+                "textbook_pages": "5-6",
+                "knowledge_points": [
+                  "拟人：东风走过荒野、吹着风笛；树枝碰触、雷云拍大手；花跑出来跳舞狂欢",
+                  "把物当人写，活泼有新鲜感",
+                  "“雨一来，他们便放假了”的童趣理解"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“湿润的东风走过荒野，在竹林中吹着风笛。”这句话把东风当作什么来写？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "人"
+                    ],
+                    "explanation": "东风会“走”、会“吹笛子”，这是把风当作人来写，叫拟人，读起来很有新鲜感。",
+                    "hint": "谁会走、会吹笛子？",
+                    "weak_tag": "句子赏析-拟人",
+                    "remediation": "圈出“走、吹”两个动词，再读句子。",
+                    "options": {
+                      "A": "植物",
+                      "B": "机器",
+                      "C": "人",
+                      "D": "动物"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "judge",
+                    "stem": "“雷云拍着大手”是把雷云当作人来写，写出雷声轰响的样子。",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "√",
+                      "是"
+                    ],
+                    "explanation": "雷云不会真的拍手，这是拟人，把轰隆的雷声想象成鼓掌欢迎花孩子。",
+                    "hint": "拍手是谁的动作？",
+                    "weak_tag": "句子赏析-拟人",
+                    "remediation": "说说“拍着大手”让你听到什么声音。",
+                    "qid": "YW-G3S-U1-L02-P2-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "一群一群的花从无人知道的地方突然____出来，在绿草上____，狂欢。",
+                    "answer": "跑、跳舞",
+                    "accept": [
+                      "跑",
+                      "跳舞",
+                      "跑 跳舞"
+                    ],
+                    "explanation": "原文：一群一群的花从无人知道的地方突然跑出来，在绿草上跳舞，狂欢。“跑、跳舞”都是人的动作，把花写活了。",
+                    "hint": "花会“跑”吗？这是把它当人写。",
+                    "weak_tag": "句子赏析-拟人",
+                    "remediation": "背诵第2自然段，圈出拟人动词。",
+                    "qid": "YW-G3S-U1-L02-P2-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "对“雨一来，他们便放假了”理解正确的是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "有了雨的滋润，花儿自由自在生长开放，像孩子放假一样快乐"
+                    ],
+                    "explanation": "雨水滋润大地，花儿竞相开放，就像孩子放假冲出校门一样快乐。这是充满童趣的想象。",
+                    "hint": "雨后花儿开得怎么样？",
+                    "weak_tag": "句子理解-想象",
+                    "remediation": "联系生活看雨后花开的图片，再说感受。",
+                    "options": {
+                      "A": "花儿害怕下雨",
+                      "B": "有了雨的滋润，花儿自由自在生长开放，像孩子放假一样快乐",
+                      "C": "下雨了花儿不能开放",
+                      "D": "花儿不喜欢上学"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "“树枝在林中互相碰触着，绿叶在狂风里簌簌地响，雷云拍着大手。”这句话新鲜在哪里？你仿佛看到、听到什么？",
+                    "answer": "要点：拟人（碰触、拍大手）；仿佛看到树枝摇动互相碰触，听到绿叶沙沙响、雷声轰隆，像在鼓掌欢迎花孩子。",
+                    "accept": [
+                      "拟人",
+                      "碰触",
+                      "拍",
+                      "沙沙",
+                      "雷声",
+                      "鼓掌"
+                    ],
+                    "explanation": "树枝“碰触”、雷云“拍大手”都是拟人。我仿佛看到狂风中树枝摇摆，听到绿叶簌簌、雷声轰响，像大自然在鼓掌欢迎花孩子们。",
+                    "hint": "从“写法+看到的+听到的”三方面说。",
+                    "weak_tag": "句子赏析-想象表达",
+                    "remediation": "给“看到/听到/想到”三个支架再说一段。",
+                    "qid": "YW-G3S-U1-L02-P2-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L02-P2-M3",
+                "name": "仿写“一……便……”",
+                "category": "表达运用",
+                "textbook_pages": "6",
+                "knowledge_points": [
+                  "句式“一……便……”：条件一发生就怎么样",
+                  "仿写提示：清风一吹，他们……；蝴蝶一来，他们……",
+                  "把事物当活泼的孩子来想象"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "照“雨一来，他们便放假了”的样子，下面哪句最合适？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "a",
+                      "清风一吹，他们便跳起舞来"
+                    ],
+                    "explanation": "清风一吹，花儿随风摇摆，像跳起舞来，和课文一样把花当活泼的孩子写。",
+                    "hint": "风吹过来，花儿会怎么样？",
+                    "weak_tag": "句式-仿写辨析",
+                    "remediation": "对比四个选项，说说哪个最有童趣。",
+                    "options": {
+                      "A": "清风一吹，他们便跳起舞来",
+                      "B": "清风一吹，他们便上课了",
+                      "C": "清风一吹，他们便哭了",
+                      "D": "清风一吹，他们便睡着了"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M3-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "照样子补全：蝴蝶一来，他们便____。",
+                    "answer": "示例：露出笑脸 / 迎上去 / 跳起舞来",
+                    "accept": [
+                      "笑脸",
+                      "迎上去",
+                      "跳舞",
+                      "开心",
+                      "招手",
+                      "点头"
+                    ],
+                    "explanation": "示例：蝴蝶一来，他们便露出笑脸。把花儿当孩子写，想象合理、有趣就可以。",
+                    "hint": "蝴蝶来了，花儿会怎么欢迎它？",
+                    "weak_tag": "句式-仿写",
+                    "remediation": "给“蝴蝶/蜜蜂/阳光”三个开头各仿说一句。",
+                    "qid": "YW-G3S-U1-L02-P2-M3-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "仿写“一……便……”时，哪种想法最符合课文的写法？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "把事物当作活泼的孩子来想象"
+                    ],
+                    "explanation": "课文把花儿当孩子写。仿写时也要展开想象，把事物当人写，句子才有新鲜感。",
+                    "hint": "课文里的花儿会做什么？",
+                    "weak_tag": "表达-拟人想象",
+                    "remediation": "先想“把什么当孩子”，再套句式。",
+                    "options": {
+                      "A": "写真实的科学道理",
+                      "B": "只能写下雨",
+                      "C": "把事物当作活泼的孩子来想象",
+                      "D": "必须写学校"
+                    },
+                    "qid": "YW-G3S-U1-L02-P2-M3-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "short_answer",
+                    "stem": "仿照“雨一来，他们便放假了”，自己写一句“____一____，他们便____”。",
+                    "answer": "示例：清风一吹，他们便跳起优美的舞蹈。/ 阳光一照，他们便露出笑脸。",
+                    "accept": [
+                      "清风一吹",
+                      "蝴蝶一来",
+                      "蜜蜂一来",
+                      "阳光一照",
+                      "便"
+                    ],
+                    "explanation": "示例：清风一吹，他们便跳起舞来；蜜蜂一来，他们便捧出香甜的花粉。句式正确、有想象就棒。",
+                    "hint": "先填“谁一怎么样”，再想“他们便怎么样”。",
+                    "weak_tag": "句式-仿写",
+                    "remediation": "按句式支架再说两句，机器人记录是否通顺有想象。",
+                    "qid": "YW-G3S-U1-L02-P2-M3-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "发挥想象：花的学校里还会发生什么有趣的事？用“一……便……”说一句话。",
+                    "answer": "示例：下课铃一响，花孩子们便冲出教室，在草地上做游戏。",
+                    "accept": [
+                      "一",
+                      "便",
+                      "花孩子",
+                      "想象"
+                    ],
+                    "explanation": "示例：上课铃一响，花孩子们便跑进教室坐得端端正正；老师一提问，他们便举起小手。想象合理有趣、用上句式就好。",
+                    "hint": "想想学校里的铃声、老师、同学，花孩子会怎么做。",
+                    "weak_tag": "表达-想象迁移",
+                    "remediation": "给“铃声/老师/考试”词卡，各仿说一句。",
+                    "qid": "YW-G3S-U1-L02-P2-M3-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "YW-G3S-U1-L03",
+        "lesson_no": 3,
+        "title": "不懂就要问",
+        "lesson_type": "略读课文",
+        "author": "选自《新学制小学教科书高级国语读本第一册》（有改动）",
+        "textbook_pages": "7-8",
+        "aliases": [
+          "不懂就要问",
+          "第3课",
+          "3课",
+          "孙中山"
+        ],
+        "periods": [
+          {
+            "period_id": "YW-G3S-U1-L03-P1",
+            "period_no": 1,
+            "goal": "运用略读方法默读课文，粗知大意；认识“背、诵”等12个生字，读准多音字“背、圈”；了解私塾、戒尺等词语；梳理故事，体会孙中山勤学好问的品质。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L03-P1-M1",
+                "name": "略读方法与生字词",
+                "category": "识字写字",
+                "textbook_pages": "7-8",
+                "knowledge_points": [
+                  "略读课文（课题带*）：读得粗略一些，了解大意就行；个别字词不认识没关系",
+                  "12个会认字：背、诵、例、圈、段、糊、涂、呆、戒、厉、挨、楚",
+                  "多音字：背bèi背诵/bēi背包；圈quān圆圈/juàn羊圈",
+                  "时代词：私塾（旧时学堂）、戒尺（体罚用木板）、照例、糊里糊涂、霎时、鸦雀无声、厉声、一字不漏"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "略读课文应该怎么读？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "读得粗略一些，了解课文大意就行"
+                    ],
+                    "explanation": "略读课文可以读得粗略一些，了解大意就行；个别字不认识、词语不理解也没关系。",
+                    "hint": "课题带星号*的就是略读课文。",
+                    "weak_tag": "阅读方法-略读",
+                    "remediation": "回顾阅读提示，用略读法再读一遍课题带*的课文。",
+                    "options": {
+                      "A": "每个字都必须查字典",
+                      "B": "读得粗略一些，了解课文大意就行",
+                      "C": "必须背诵全文",
+                      "D": "只读第一句"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "“背诵”的“背”读？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "bèi"
+                    ],
+                    "explanation": "“背”是多音字：背诵、后背读bèi；背包、背着读bēi。",
+                    "hint": "和“后背”同一个读音。",
+                    "weak_tag": "多音字-据义定音",
+                    "remediation": "对比“背bèi书—背bēi包”，各组2词。",
+                    "options": {
+                      "A": "bēi",
+                      "B": "bèi",
+                      "C": "bè",
+                      "D": "pèi"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "“圈”是多音字：在“圈出一段”中读____，在“羊圈”中读____。",
+                    "answer": "quān、juàn",
+                    "accept": [
+                      "quān",
+                      "juàn",
+                      "quan1 juan4",
+                      "quān juàn"
+                    ],
+                    "explanation": "圈quān：圆圈、圈出；圈juàn：羊圈、猪圈（养牲畜的棚栏）。",
+                    "hint": "画圈读quān，羊住的地方读juàn。",
+                    "weak_tag": "多音字-据义定音",
+                    "remediation": "给“圆圈、圈出、羊圈、猪圈”注音。",
+                    "qid": "YW-G3S-U1-L03-P1-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“私塾”和“戒尺”分别指什么？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "旧时的学堂；先生体罚学生用的木板"
+                    ],
+                    "explanation": "私塾是旧时家庭、宗族或教师自己设立的教学处所；戒尺是旧时先生体罚学生用的木板。孙中山小时候就在私塾读书。",
+                    "hint": "一百多年前的“学校”和“木板”。",
+                    "weak_tag": "词义-时代词",
+                    "remediation": "看私塾、戒尺图片，用自己的话解释。",
+                    "options": {
+                      "A": "一种书；一种玩具",
+                      "B": "学校操场；老师的教鞭",
+                      "C": "旧时的学堂；先生体罚学生用的木板",
+                      "D": "私人的书；戒严的尺子"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "“课堂里霎时变得鸦雀无声。”“霎时”和“鸦雀无声”各是什么意思？这句话写出了什么？",
+                    "answer": "要点：霎时=一下子、极短时间；鸦雀无声=连乌鸦麻雀的声音都没有，形容非常安静；同学们被孙中山的提问吓呆了，课堂一下子安静下来。",
+                    "accept": [
+                      "霎时",
+                      "一下子",
+                      "鸦雀无声",
+                      "安静",
+                      "吓呆"
+                    ],
+                    "explanation": "霎时是一下子；鸦雀无声形容非常安静。孙中山突然提问，同学们都吓呆了，课堂一下子静得一点声音都没有。",
+                    "hint": "鸦雀=乌鸦和麻雀。",
+                    "weak_tag": "词义-成语理解",
+                    "remediation": "用“霎时”“鸦雀无声”各说一句话。",
+                    "qid": "YW-G3S-U1-L03-P1-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L03-P1-M2",
+                "name": "故事内容梳理（事情发展顺序）",
+                "category": "课文理解",
+                "textbook_pages": "7-8",
+                "knowledge_points": [
+                  "事情发展顺序：背书不懂（起因）→壮胆提问（经过）→一字不漏背出、先生收戒尺→详细讲解（结果）",
+                  "孙中山流利背书但不懂意思；壮着胆子提问",
+                  "同学吓呆、课堂鸦雀无声；先生拿戒尺厉声问“你会背了吗”"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "课文讲的是谁小时候的故事？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "孙中山"
+                    ],
+                    "explanation": "讲的是孙中山小时候在私塾读书、不懂就问的故事。孙中山是伟大的革命家。",
+                    "hint": "课题下面的插图就是他。",
+                    "weak_tag": "内容-人物",
+                    "remediation": "看插图认人物，读课题。",
+                    "options": {
+                      "A": "泰戈尔",
+                      "B": "袁枚",
+                      "C": "孙中山",
+                      "D": "吴然"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "孙中山小时候在哪里读书？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "私塾"
+                    ],
+                    "explanation": "孙中山小时候在私塾读书。那时候先生念、学生跟着念，书里的意思先生从来不讲。",
+                    "hint": "第一自然段第一句。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "读第一句，圈出地点。",
+                    "options": {
+                      "A": "大学",
+                      "B": "私塾",
+                      "C": "幼儿园",
+                      "D": "家里自学"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "孙中山想：这样糊里糊涂地背，有什么____呢？于是，他____着胆子站起来提问。",
+                    "answer": "用、壮",
+                    "accept": [
+                      "用",
+                      "壮",
+                      "用 壮"
+                    ],
+                    "explanation": "原文：这样糊里糊涂地背，有什么用呢？于是，他壮着胆子站起来问。“壮着胆子”说明提问需要勇气。",
+                    "hint": "第一个空是“用处”的“用”。",
+                    "weak_tag": "内容-按原文填空",
+                    "remediation": "读第2自然段，再填空。",
+                    "qid": "YW-G3S-U1-L03-P1-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "先生拿着戒尺走到孙中山跟前，厉声问了什么？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "“你会背了吗？”"
+                    ],
+                    "explanation": "先生厉声问：“你会背了吗？”孙中山一字不漏地背了出来，先生才收起戒尺给他讲解。",
+                    "hint": "先生先检查他会不会背。",
+                    "weak_tag": "内容-信息提取",
+                    "remediation": "分角色读先生和孙中山的对话。",
+                    "options": {
+                      "A": "“你为什么要提问？”",
+                      "B": "“你读懂了吗？”",
+                      "C": "“你想挨打吗？”",
+                      "D": "“你会背了吗？”"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "choice",
+                    "stem": "按事情发展顺序给故事排序：①先生详细讲解 ②孙中山流利背书但不懂意思 ③孙中山壮胆提问 ④孙中山一字不漏背出，先生收起戒尺。正确顺序是？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "a",
+                      "②③④①",
+                      "2341"
+                    ],
+                    "explanation": "事情发展顺序：背书不懂（起因）→壮胆提问（经过）→背出收戒尺→先生讲解（结果）。",
+                    "hint": "先背书，再提问，然后呢？",
+                    "weak_tag": "内容-顺序梳理",
+                    "remediation": "用“先……接着……然后……最后……”复述故事。",
+                    "options": {
+                      "A": "②③④①",
+                      "B": "①②③④",
+                      "C": "③②①④",
+                      "D": "②①③④"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L03-P1-M3",
+                "name": "人物品质与中心句",
+                "category": "课文理解",
+                "textbook_pages": "8",
+                "knowledge_points": [
+                  "中心句：“学问学问，不懂就要问。为了弄清楚道理，就是挨打也值得。”",
+                  "孙中山：勤学好问、敢于提问、读书认真",
+                  "联系实际：遇到不懂的问题主动问"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "fill",
+                    "stem": "孙中山说：“学问学问，不懂就要____。”",
+                    "answer": "问",
+                    "accept": [
+                      "问",
+                      "就要问"
+                    ],
+                    "explanation": "学问学问，不懂就要问。这是课文的中心句，也是孙中山的学习态度。",
+                    "hint": "课题就是这句话的前半部分。",
+                    "weak_tag": "中心句-积累",
+                    "remediation": "背诵中心句，说说意思。",
+                    "qid": "YW-G3S-U1-L03-P1-M3-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "孙中山为什么向先生提问？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "他不懂书里的意思，想弄明白"
+                    ],
+                    "explanation": "孙中山背熟了书却不懂意思，他觉得糊里糊涂地背没有用，所以壮着胆子提问。",
+                    "hint": "他背下来了，可是……？",
+                    "weak_tag": "内容-原因推断",
+                    "remediation": "用“因为……所以……”说原因。",
+                    "options": {
+                      "A": "他想捣乱",
+                      "B": "他不懂书里的意思，想弄明白",
+                      "C": "他不想背书",
+                      "D": "他想回家"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M3-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "“为了弄清楚道理，就是挨打也值得”说明孙中山？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "a",
+                      "把弄懂道理看得比挨打更重要，勤学好问"
+                    ],
+                    "explanation": "孙中山把弄懂道理看得最重要，哪怕挨打也要问，这种勤学好问的精神值得学习。",
+                    "hint": "他觉得什么最重要？",
+                    "weak_tag": "主旨-人物品质",
+                    "remediation": "用“我觉得孙中山……因为……”说话。",
+                    "options": {
+                      "A": "把弄懂道理看得比挨打更重要，勤学好问",
+                      "B": "喜欢挨打",
+                      "C": "不怕疼",
+                      "D": "想惹先生生气"
+                    },
+                    "qid": "YW-G3S-U1-L03-P1-M3-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "judge",
+                    "stem": "孙中山能一字不漏地背出那段书，说明他背书很认真、记得很熟。",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "√",
+                      "是"
+                    ],
+                    "explanation": "“一字不漏”说明他读了几遍就认真记住了，背书很用心。",
+                    "hint": "一字不漏是什么意思？",
+                    "weak_tag": "内容-细节理解",
+                    "remediation": "用“一字不漏”说一句话。",
+                    "qid": "YW-G3S-U1-L03-P1-M3-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "如果你在学习上遇到不懂的问题，你会怎么做？结合孙中山的故事说一说。",
+                    "answer": "要点：主动问老师、家长、同学或查资料；不怕难为情；弄懂为止。",
+                    "accept": [
+                      "问",
+                      "老师",
+                      "查",
+                      "弄懂",
+                      "主动"
+                    ],
+                    "explanation": "示例：我会像孙中山一样主动提问，问老师、问家长，或者查书，直到弄懂为止。不懂就问才是好习惯。",
+                    "hint": "想想可以问谁、用什么办法。",
+                    "weak_tag": "迁移-联系实际",
+                    "remediation": "设定一个“不懂的问题”情境，练习提问句式。",
+                    "qid": "YW-G3S-U1-L03-P1-M3-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "YW-G3S-U1-L04",
+        "lesson_no": 4,
+        "title": "口语交际：我的暑假生活",
+        "lesson_type": "口语交际",
+        "author": "",
+        "textbook_pages": "9",
+        "aliases": [
+          "我的暑假生活",
+          "口语交际",
+          "暑假生活"
+        ],
+        "periods": [
+          {
+            "period_id": "YW-G3S-U1-L04-P1",
+            "period_no": 1,
+            "goal": "选择别人可能感兴趣的内容讲暑假里的新鲜事；借助图片或实物把经历讲清楚；先给家人讲一讲听建议，再和同学交流。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L04-P1-M1",
+                "name": "选材：讲别人感兴趣的新鲜事",
+                "category": "口语交际",
+                "textbook_pages": "9",
+                "knowledge_points": [
+                  "话题：我的暑假生活，分享新鲜事",
+                  "选择别人可能感兴趣的内容讲",
+                  "新鲜事不限于旅游：第一次做的事、特别的经历（如学做农活、第一次坐摩天轮）"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "这次口语交际的话题是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "我的暑假生活"
+                    ],
+                    "explanation": "话题是“我的暑假生活”，和同学分享暑假里的新鲜事。",
+                    "hint": "和刚过去的假期有关。",
+                    "weak_tag": "交际-审题",
+                    "remediation": "读话题，说一件暑假里的事。",
+                    "options": {
+                      "A": "我的学校",
+                      "B": "我的暑假生活",
+                      "C": "猜猜他是谁",
+                      "D": "我的妈妈"
+                    },
+                    "qid": "YW-G3S-U1-L04-P1-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "选择讲什么内容时，最重要的是？",
+                    "answer": "A",
+                    "accept": [
+                      "A",
+                      "a",
+                      "别人可能感兴趣"
+                    ],
+                    "explanation": "要选择别人可能感兴趣的内容讲，新鲜、特别的经历大家才爱听。",
+                    "hint": "想想同学听了会不会觉得有趣。",
+                    "weak_tag": "交际-选材",
+                    "remediation": "列出3件暑假事，选最有趣的一件。",
+                    "options": {
+                      "A": "别人可能感兴趣",
+                      "B": "越长越好",
+                      "C": "越难越好",
+                      "D": "必须是去旅游"
+                    },
+                    "qid": "YW-G3S-U1-L04-P1-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "judge",
+                    "stem": "只有去很远的地方旅游才算新鲜事，学做农活不值得讲。",
+                    "answer": "错",
+                    "accept": [
+                      "错",
+                      "错误",
+                      "×",
+                      "不是"
+                    ],
+                    "explanation": "课本里的例子就有“跟爷爷奶奶学做农活”。第一次做的事、特别的经历都是新鲜事。",
+                    "hint": "课本里的小朋友讲了什么？",
+                    "weak_tag": "交际-选材",
+                    "remediation": "说说自己第一次做过的事。",
+                    "qid": "YW-G3S-U1-L04-P1-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "下面哪个内容最可能让同学感兴趣？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "我第一次坐摩天轮，从空中往下看，人和车都变小了"
+                    ],
+                    "explanation": "第一次坐摩天轮是新鲜特别的经历，还有具体的感受，同学一定爱听。",
+                    "hint": "哪个是“第一次”？",
+                    "weak_tag": "交际-选材",
+                    "remediation": "用“我第一次……”说一件新鲜事。",
+                    "options": {
+                      "A": "我每天写作业",
+                      "B": "我暑假天天睡觉",
+                      "C": "我第一次坐摩天轮，从空中往下看，人和车都变小了",
+                      "D": "我不知道讲什么"
+                    },
+                    "qid": "YW-G3S-U1-L04-P1-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "你暑假里经历了什么新鲜事？选一件别人可能感兴趣的，用一两句话说说为什么选它。",
+                    "answer": "要点：说出具体经历；说明别人感兴趣的理由（新鲜、特别、有趣）。",
+                    "accept": [
+                      "第一次",
+                      "新鲜",
+                      "有趣",
+                      "特别"
+                    ],
+                    "explanation": "示例：我选“第一次学游泳”，因为很多同学还没学会，一定想知道我是怎么学会的。",
+                    "hint": "先说事，再说“大家为什么爱听”。",
+                    "weak_tag": "交际-选材表达",
+                    "remediation": "按“事+理由”两句式再说一遍。",
+                    "qid": "YW-G3S-U1-L04-P1-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L04-P1-M2",
+                "name": "表达方法：讲清楚，借助图片实物",
+                "category": "口语交际",
+                "textbook_pages": "9",
+                "knowledge_points": [
+                  "借助图片或实物讲，帮助别人理解",
+                  "把经历讲清楚：时间、人物、地点、经过、感受",
+                  "先给家人讲一讲，听听建议再交流"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "交流时，可以借助什么帮助别人理解你讲的内容？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "图片或实物"
+                    ],
+                    "explanation": "借助图片或实物讲，别人更容易听明白。比如讲摘茄子，可以带上茄子或照片。",
+                    "hint": "课本里的两个要求之一。",
+                    "weak_tag": "交际-表达方法",
+                    "remediation": "为要讲的内容选一张图片或一件实物。",
+                    "options": {
+                      "A": "什么都不用",
+                      "B": "只唱歌",
+                      "C": "图片或实物",
+                      "D": "只跳舞"
+                    },
+                    "qid": "YW-G3S-U1-L04-P1-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "judge",
+                    "stem": "想好内容后，可以先试着给家人讲一讲，听听他们的建议。",
+                    "answer": "对",
+                    "accept": [
+                      "对",
+                      "正确",
+                      "√",
+                      "是"
+                    ],
+                    "explanation": "先讲给家人听，听听建议再修改，正式交流时就能讲得更好。",
+                    "hint": "这是课本里的小建议。",
+                    "weak_tag": "交际-准备",
+                    "remediation": "把要讲的内容先讲给家人听一遍。",
+                    "qid": "YW-G3S-U1-L04-P1-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "和同学交流的时候，要把自己的经历讲____。",
+                    "answer": "清楚",
+                    "accept": [
+                      "清楚",
+                      "讲清楚"
+                    ],
+                    "explanation": "把经历讲清楚：什么时候、和谁、在哪里、发生了什么、有什么感受。",
+                    "hint": "别人听明白了吗？",
+                    "weak_tag": "交际-表达要求",
+                    "remediation": "用“时间+人物+地点+经过+感受”五要素练说。",
+                    "qid": "YW-G3S-U1-L04-P1-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "讲“我跟爷爷奶奶学做农活”时，带什么实物或图片最好？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "摘的茄子或锄草的照片"
+                    ],
+                    "explanation": "讲摘茄子、锄草，带上茄子或劳动照片，同学一看就明白。",
+                    "hint": "讲什么就带什么。",
+                    "weak_tag": "交际-借助实物",
+                    "remediation": "为“学做农活”选合适的实物并说明理由。",
+                    "options": {
+                      "A": "一个书包",
+                      "B": "摘的茄子或锄草的照片",
+                      "C": "一本语文书",
+                      "D": "一个玩具"
+                    },
+                    "qid": "YW-G3S-U1-L04-P1-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "试着讲清楚“第一次坐摩天轮”：什么时候、和谁、在哪里、发生了什么、你有什么感受。",
+                    "answer": "要点：暑假里和妈妈去游乐园；第一次坐摩天轮；从空中往下看，视野开阔，人和车都变小了；又紧张又兴奋。",
+                    "accept": [
+                      "摩天轮",
+                      "妈妈",
+                      "空中",
+                      "变小",
+                      "开阔",
+                      "兴奋"
+                    ],
+                    "explanation": "示例：暑假里妈妈带我去游乐园，我第一次坐摩天轮。从空中往下看，视野一下子开阔了，地上的人和车都变小了，我又紧张又兴奋。",
+                    "hint": "按五个要素一个一个说。",
+                    "weak_tag": "交际-完整表达",
+                    "remediation": "按五要素支架再讲一遍，录音回听。",
+                    "qid": "YW-G3S-U1-L04-P1-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "YW-G3S-U1-L05",
+        "lesson_no": 5,
+        "title": "习作：猜猜他是谁",
+        "lesson_type": "习作",
+        "author": "",
+        "textbook_pages": "10",
+        "aliases": [
+          "猜猜他是谁",
+          "习作",
+          "作文"
+        ],
+        "periods": [
+          {
+            "period_id": "YW-G3S-U1-L05-P1",
+            "period_no": 1,
+            "goal": "审题：写一个同学，不出现名字，让别人读了能猜出；选一两点特别的地方（外貌、性格、爱好、品质）说一说。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L05-P1-M1",
+                "name": "审题与抓特点选材",
+                "category": "习作方法",
+                "textbook_pages": "10",
+                "knowledge_points": [
+                  "写一个同学，用几句话或一段话",
+                  "不能出现名字，让别人读了能猜出是谁",
+                  "选一两点特别的地方：外貌、性格、爱好、品质",
+                  "课本例：头发又黑又硬向上竖（外貌）、特别爱笑（性格）、关心人主动帮忙（品质）、酷爱踢足球（爱好）"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "这次习作要求写谁？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "一个同学"
+                    ],
+                    "explanation": "习作“猜猜他是谁”：选择一个同学，用几句话或一段话写一写他。",
+                    "hint": "题目里的“他”是谁？",
+                    "weak_tag": "习作-审题",
+                    "remediation": "读习作要求，圈出“一个同学”。",
+                    "options": {
+                      "A": "老师",
+                      "B": "妈妈",
+                      "C": "一个同学",
+                      "D": "小动物"
+                    },
+                    "qid": "YW-G3S-U1-L05-P1-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "judge",
+                    "stem": "写的时候可以在文中直接写出他的名字。",
+                    "answer": "错",
+                    "accept": [
+                      "错",
+                      "错误",
+                      "×",
+                      "不是"
+                    ],
+                    "explanation": "不能出现名字，但要让别人读了就能猜出是谁，这样游戏才有趣。",
+                    "hint": "写出名字还怎么猜？",
+                    "weak_tag": "习作-审题",
+                    "remediation": "复述要求：不出现名字，让人猜出。",
+                    "qid": "YW-G3S-U1-L05-P1-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "要让别人猜出你写的是谁，最重要的是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "抓住他特别的地方写"
+                    ],
+                    "explanation": "抓住一两点特别的地方写，比如外貌、性格、爱好、品质，别人才能猜出来。",
+                    "hint": "他和别人不一样的地方。",
+                    "weak_tag": "习作-抓特点",
+                    "remediation": "说一个同学的两个特别之处。",
+                    "options": {
+                      "A": "写得越长越好",
+                      "B": "抓住他特别的地方写",
+                      "C": "用上很多成语",
+                      "D": "写他的名字"
+                    },
+                    "qid": "YW-G3S-U1-L05-P1-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“他的头发又黑又硬，一根根向上竖着”是从哪方面写特点的？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "外貌"
+                    ],
+                    "explanation": "头发是外貌。课本例子还写了性格（爱笑）、品质（关心人）、爱好（踢足球）。",
+                    "hint": "头发长什么样，是看到的还是性格？",
+                    "weak_tag": "习作-角度辨析",
+                    "remediation": "把四个例句按外貌/性格/爱好/品质分类。",
+                    "options": {
+                      "A": "性格",
+                      "B": "爱好",
+                      "C": "品质",
+                      "D": "外貌"
+                    },
+                    "qid": "YW-G3S-U1-L05-P1-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "你想写哪个同学（不用说名字）？他有哪些特别的地方？选一两点说一说。",
+                    "answer": "要点：选定对象；说出一两点特别之处（外貌、性格、爱好、品质任一方面）。",
+                    "accept": [
+                      "外貌",
+                      "性格",
+                      "爱好",
+                      "品质",
+                      "特别"
+                    ],
+                    "explanation": "示例：我想写我的同桌，他特别爱笑，一个小笑话就能让他笑个不停；他还酷爱踢足球，操场上总能看到他。",
+                    "hint": "从外貌、性格、爱好、品质里选一两点。",
+                    "weak_tag": "习作-选材表达",
+                    "remediation": "按“他……特别……”句式说两点。",
+                    "qid": "YW-G3S-U1-L05-P1-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_id": "YW-G3S-U1-L05-P2",
+            "period_no": 2,
+            "goal": "写话：开头空两格；写好读给同学听，看能否猜出，根据反馈修改；贴墙报互猜。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L05-P2-M1",
+                "name": "写法格式与评改交流",
+                "category": "习作方法",
+                "textbook_pages": "10",
+                "knowledge_points": [
+                  "开头空两格；几句话或一段话",
+                  "写好读给同学听，看能不能猜出；贴墙报互猜",
+                  "根据反馈修改：抓更独特的地方，加具体事例"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "fill",
+                    "stem": "写的时候，注意开头要空____格。",
+                    "answer": "两",
+                    "accept": [
+                      "两",
+                      "2",
+                      "两格"
+                    ],
+                    "explanation": "开头空两格是写话的基本格式。",
+                    "hint": "每个自然段开头都空两格。",
+                    "weak_tag": "习作-格式",
+                    "remediation": "在方格纸上练写开头空两格。",
+                    "qid": "YW-G3S-U1-L05-P2-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "写好以后，最好的检查办法是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "读给同学听，看他们能不能猜出写的是谁"
+                    ],
+                    "explanation": "读给同学听，大家能猜出说明写出了特点；猜不出就改一改。也可以贴墙报互猜。",
+                    "hint": "游戏的目的是“猜出”。",
+                    "weak_tag": "习作-评改",
+                    "remediation": "读给家长/同学听，收集“猜出/没猜出”反馈。",
+                    "options": {
+                      "A": "马上交上去",
+                      "B": "自己看一遍就行",
+                      "C": "读给同学听，看他们能不能猜出写的是谁",
+                      "D": "数一数有多少字"
+                    },
+                    "qid": "YW-G3S-U1-L05-P2-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "judge",
+                    "stem": "只能写同学的外貌，不能写性格和爱好。",
+                    "answer": "错",
+                    "accept": [
+                      "错",
+                      "错误",
+                      "×",
+                      "不是"
+                    ],
+                    "explanation": "外貌、性格、爱好、品质都可以写，选一两点特别的地方就行。",
+                    "hint": "课本例子写了哪几个方面？",
+                    "weak_tag": "习作-选材",
+                    "remediation": "回顾四个例句的角度。",
+                    "qid": "YW-G3S-U1-L05-P2-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“他特别爱笑，一个小笑话就能让他笑个不停”是从哪方面写的？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "性格"
+                    ],
+                    "explanation": "爱笑是性格特点。加上“一个小笑话就笑个不停”的具体表现，人物就活了。",
+                    "hint": "爱笑是样子还是脾气？",
+                    "weak_tag": "习作-角度辨析",
+                    "remediation": "用具体事例写一个性格特点。",
+                    "options": {
+                      "A": "外貌",
+                      "B": "性格",
+                      "C": "穿着",
+                      "D": "家庭"
+                    },
+                    "qid": "YW-G3S-U1-L05-P2-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "同学听了你的习作没猜出来，可能是什么原因？你打算怎么改？",
+                    "answer": "要点：特点不够特别、太普通或写得笼统；改：抓更独特的地方，加具体事例（如“有一次……”）。",
+                    "accept": [
+                      "特点",
+                      "特别",
+                      "具体",
+                      "事例",
+                      "笼统"
+                    ],
+                    "explanation": "可能特点太普通（如“他有一双眼睛”），或写得笼统。改：抓独一无二的地方，加一件具体的小事，让人物活起来。",
+                    "hint": "想想“他和别人不一样的地方”写出来没有。",
+                    "weak_tag": "习作-修改",
+                    "remediation": "对照“特别+具体”两条标准修改习作。",
+                    "qid": "YW-G3S-U1-L05-P2-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_id": "YW-G3S-U1-L06",
+        "lesson_no": 6,
+        "title": "语文园地一",
+        "lesson_type": "语文园地",
+        "author": "",
+        "textbook_pages": "11-12",
+        "aliases": [
+          "语文园地一",
+          "语文园地",
+          "园地一"
+        ],
+        "periods": [
+          {
+            "period_id": "YW-G3S-U1-L06-P1",
+            "period_no": 1,
+            "goal": "交流平台：积累有新鲜感的词句；词句段运用：发现身体部位成语的特点，练习用重音朗读表达句子的意思。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L06-P1-M1",
+                "name": "交流平台：积累有新鲜感的词句",
+                "category": "语文要素",
+                "textbook_pages": "11",
+                "knowledge_points": [
+                  "单元语文要素：阅读时，关注有新鲜感的词语和句子",
+                  "做法：多读几遍，抄写下来；课内外都可以积累",
+                  "例句：“窗外十分安静……”“我愿意我是一个更夫，整夜在街上走，提了灯去追逐影子。”"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "本单元阅读时我们要特别关注什么？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "有新鲜感的词语和句子"
+                    ],
+                    "explanation": "单元导语告诉我们：阅读时，关注有新鲜感的词语和句子。",
+                    "hint": "篇章页上的两句话之一。",
+                    "weak_tag": "语文要素-单元目标",
+                    "remediation": "读篇章页，说出两个语文要素。",
+                    "options": {
+                      "A": "生字的笔画",
+                      "B": "有新鲜感的词语和句子",
+                      "C": "课文的页数",
+                      "D": "作者的年龄"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "读到有新鲜感的词句，交流平台建议我们怎么做？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "多读几遍，然后抄写下来"
+                    ],
+                    "explanation": "多读几遍，抄写下来，积累多了，说话写话就能用上。",
+                    "hint": "交流平台里小朋友的做法。",
+                    "weak_tag": "语文要素-积累方法",
+                    "remediation": "建摘抄本，摘抄本单元2句。",
+                    "options": {
+                      "A": "读一遍就够",
+                      "B": "多读几遍，然后抄写下来",
+                      "C": "跳过去",
+                      "D": "只看不读"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "judge",
+                    "stem": "只有课文里的词句才值得积累，课外书里的不用管。",
+                    "answer": "错",
+                    "accept": [
+                      "错",
+                      "错误",
+                      "×",
+                      "不是"
+                    ],
+                    "explanation": "课内外阅读中遇到的有新鲜感的词句都值得积累。交流平台举的“更夫”句就是课外的。",
+                    "hint": "“更夫”那句出自哪里？",
+                    "weak_tag": "语文要素-积累范围",
+                    "remediation": "从课外书找一句新鲜感句子摘抄。",
+                    "qid": "YW-G3S-U1-L06-P1-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "short_answer",
+                    "stem": "“我愿意我是一个更夫，整夜在街上走，提了灯去追逐影子。”这句话新鲜在哪里？",
+                    "answer": "要点：想象奇特（想当更夫、提灯追影子）；把影子当作可以追逐的东西，充满童趣。",
+                    "accept": [
+                      "更夫",
+                      "影子",
+                      "想象",
+                      "追逐",
+                      "童趣"
+                    ],
+                    "explanation": "更夫是旧时夜里打更报时的人。想当更夫、提灯追影子，想象奇特又有趣，让人一读就记住。",
+                    "hint": "更夫是做什么的？追影子好玩吗？",
+                    "weak_tag": "句子赏析-新鲜感",
+                    "remediation": "说说“新鲜”的理由，再摘抄。",
+                    "qid": "YW-G3S-U1-L06-P1-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "从你最近读的课外书（或课文）里说一句你觉得有新鲜感的话，说说新鲜在哪里。",
+                    "answer": "要点：引用句子；说出理由（写法特别/没见过/想象有趣）。",
+                    "accept": [
+                      "新鲜",
+                      "因为",
+                      "好像",
+                      "想象"
+                    ],
+                    "explanation": "示例：我喜欢“凤尾竹的影子在洁白的墙上摇晃”，因为影子会“摇晃”，画面安静又美。说出句子和理由就棒。",
+                    "hint": "先说句子，再说“我觉得新鲜，因为……”。",
+                    "weak_tag": "语文要素-积累表达",
+                    "remediation": "按“句子+理由”支架再说一遍。",
+                    "qid": "YW-G3S-U1-L06-P1-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L06-P1-M2",
+                "name": "词句段运用：身体部位成语",
+                "category": "词语积累",
+                "textbook_pages": "11",
+                "knowledge_points": [
+                  "八个成语：摇头晃脑、披头散发、张牙舞爪、提心吊胆、面红耳赤、手忙脚乱、眼疾手快、口干舌燥",
+                  "共同特点：都含有身体部位名称",
+                  "拓展：眉开眼笑、手舞足蹈、交头接耳、指手画脚"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“摇头晃脑”里含有的身体部位是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "头和脑"
+                    ],
+                    "explanation": "摇头晃脑：头、脑。形容自得其乐或自以为是的样子。",
+                    "hint": "摇的是什么？晃的是什么？",
+                    "weak_tag": "成语-身体部位",
+                    "remediation": "圈出成语中的身体部位字。",
+                    "options": {
+                      "A": "手和脚",
+                      "B": "头和脑",
+                      "C": "眼和口",
+                      "D": "心和胆"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "把成语补充完整：面红____赤、口干____燥。",
+                    "answer": "耳、舌",
+                    "accept": [
+                      "耳",
+                      "舌",
+                      "耳 舌"
+                    ],
+                    "explanation": "面红耳赤（脸和耳朵都红了，形容着急、害羞或生气）；口干舌燥（口舌都干了，形容说话太多）。",
+                    "hint": "脸红时哪里也红？说话多了哪里干？",
+                    "weak_tag": "成语-积累",
+                    "remediation": "补全8个成语并各读2遍。",
+                    "qid": "YW-G3S-U1-L06-P1-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "摇头晃脑、披头散发、张牙舞爪、提心吊胆……这八个成语的共同特点是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "都含有身体部位名称"
+                    ],
+                    "explanation": "都含身体部位：头、脑、发、牙、爪、心、胆、面、耳、手、脚、眼、口、舌。",
+                    "hint": "找一找每个成语里的身体字。",
+                    "weak_tag": "成语-规律发现",
+                    "remediation": "圈出8个成语的身体部位字，再分类。",
+                    "options": {
+                      "A": "都是寓言故事",
+                      "B": "都描写天气",
+                      "C": "都含有身体部位名称",
+                      "D": "都出自古诗"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "形容非常担心害怕，应该用哪个成语？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "提心吊胆"
+                    ],
+                    "explanation": "提心吊胆形容十分担心害怕。眼疾手快形容动作敏捷；口干舌燥形容说话多；摇头晃脑形容自得其乐。",
+                    "hint": "心和胆都提起来了，是不是很害怕？",
+                    "weak_tag": "成语-运用",
+                    "remediation": "用4个成语各说一句话。",
+                    "options": {
+                      "A": "眼疾手快",
+                      "B": "口干舌燥",
+                      "C": "摇头晃脑",
+                      "D": "提心吊胆"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "照样子再写两个含身体部位的成语，并选一个说说意思。",
+                    "answer": "示例：眉开眼笑、手舞足蹈、交头接耳、指手画脚、张口结舌。释义正确即可。",
+                    "accept": [
+                      "眉开眼笑",
+                      "手舞足蹈",
+                      "交头接耳",
+                      "指手画脚",
+                      "张口结舌",
+                      "挤眉弄眼"
+                    ],
+                    "explanation": "示例：眉开眼笑（眉头舒展、眼含笑意，形容高兴）；手舞足蹈（双手舞动、双脚跳动，形容高兴到极点）。",
+                    "hint": "想想带“眉、眼、手、脚、口、耳”的成语。",
+                    "weak_tag": "成语-拓展",
+                    "remediation": "再积累2个身体部位成语并释义。",
+                    "qid": "YW-G3S-U1-L06-P1-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L06-P1-M3",
+                "name": "词句段运用：用重音朗读表达意思",
+                "category": "表达运用",
+                "textbook_pages": "11",
+                "knowledge_points": [
+                  "朗读时把重点词语读得重一些（重音），能更好表达句子的意思",
+                  "三句练习：“妈妈，我真的觉得……”“书里说的是什么意思，他一点儿也不懂。”“学问学问，不懂就要问……”",
+                  "重音位置不同，强调的意思不同"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "怎样朗读能更好地表达句子的意思？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "把重点词语读得重一些、突出一些"
+                    ],
+                    "explanation": "把重点词语读得重一些、慢一些，就能突出句子的意思，这叫重音。",
+                    "hint": "想强调哪个词，就读重哪个。",
+                    "weak_tag": "朗读-重音",
+                    "remediation": "示范重读，学生跟读体会。",
+                    "options": {
+                      "A": "每个字都一样重",
+                      "B": "把重点词语读得重一些、突出一些",
+                      "C": "读得越快越好",
+                      "D": "越小声越好"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M3-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "“妈妈，我真的觉得那些花朵是在地下的学校里上学。”要强调“真的”和“地下的学校”，应该？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "把这两个词语读得重一些"
+                    ],
+                    "explanation": "重读“真的”突出孩子认真的想象，重读“地下的学校”突出学校的特别。",
+                    "hint": "想强调就重读。",
+                    "weak_tag": "朗读-重音",
+                    "remediation": "练读这句话，标出重音词。",
+                    "options": {
+                      "A": "读得轻一些",
+                      "B": "跳过不读",
+                      "C": "把这两个词语读得重一些",
+                      "D": "唱出来"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M3-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "“书里说的是什么意思，他一点儿也不懂。”朗读时强调“____”，能突出孙中山完全不懂。",
+                    "answer": "一点儿",
+                    "accept": [
+                      "一点儿",
+                      "一点也不懂",
+                      "不懂"
+                    ],
+                    "explanation": "重读“一点儿”（或“一点儿也不懂”），强调完全不懂，为下文提问做铺垫。",
+                    "hint": "哪个词说明“完全”不懂？",
+                    "weak_tag": "朗读-重音",
+                    "remediation": "标注重音再朗读。",
+                    "qid": "YW-G3S-U1-L06-P1-M3-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "读“学问学问，不懂就要问。为了弄清楚道理，就是挨打也值得。”重读哪组词语最能突出孙中山的态度？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "“不懂就要问”“挨打也值得”"
+                    ],
+                    "explanation": "重读“不懂就要问”“挨打也值得”，突出孙中山勤学好问、把弄懂道理看得最重要的态度。",
+                    "hint": "哪两个短语最能表现他的决心？",
+                    "weak_tag": "朗读-重音",
+                    "remediation": "带着敬佩的语气重读两个短语。",
+                    "options": {
+                      "A": "“学问”“道理”",
+                      "B": "“为了”“就是”",
+                      "C": "“不懂就要问”“挨打也值得”",
+                      "D": "“笑了笑”"
+                    },
+                    "qid": "YW-G3S-U1-L06-P1-M3-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "试着朗读“妈妈，我真的觉得那些花朵是在地下的学校里上学”，把你想强调的词语读重一点，再说说为什么这样读。",
+                    "answer": "要点：重读“真的”“地下的学校”；理由：突出孩子认真、想象特别。",
+                    "accept": [
+                      "真的",
+                      "地下",
+                      "学校",
+                      "强调"
+                    ],
+                    "explanation": "示例：我重读“真的”和“地下的学校”，因为这样能让人感受到孩子是认真想象的，花朵的学校很特别。",
+                    "hint": "先读，再说“我重读……因为……”。",
+                    "weak_tag": "朗读-重音表达",
+                    "remediation": "录音回听，检查重音是否突出。",
+                    "qid": "YW-G3S-U1-L06-P1-M3-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "period_id": "YW-G3S-U1-L06-P2",
+            "period_no": 2,
+            "goal": "给兴趣小组取响亮的名字（体现活动内容、有个性）；朗读并背诵古诗《所见》。",
+            "modules": [
+              {
+                "module_id": "YW-G3S-U1-L06-P2-M1",
+                "name": "综合实践：给兴趣小组取名字",
+                "category": "综合实践",
+                "textbook_pages": "12",
+                "knowledge_points": [
+                  "例：篮球侠、巧手剪纸组、探索者小队、黑白棋社、鲲鹏航模队",
+                  "取名要点：①体现活动内容 ②有个性、响亮、让人记住",
+                  "吸引有相同爱好的同学一起开展活动"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "“巧手剪纸组”的活动内容是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "剪纸"
+                    ],
+                    "explanation": "名字里有“剪纸”，活动内容就是剪纸；“巧手”夸大家手巧。",
+                    "hint": "名字里藏着活动内容。",
+                    "weak_tag": "综合实践-读名字",
+                    "remediation": "读5个名字，说活动内容。",
+                    "options": {
+                      "A": "篮球",
+                      "B": "航模",
+                      "C": "剪纸",
+                      "D": "下棋"
+                    },
+                    "qid": "YW-G3S-U1-L06-P2-M1-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "choice",
+                    "stem": "给兴趣小组取名字，要注意什么？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "体现活动特点，还要有个性"
+                    ],
+                    "explanation": "名字要体现活动内容，还要有个性、响亮，让人一看就记住，吸引相同爱好的同学。",
+                    "hint": "课本里两个小朋友的发现。",
+                    "weak_tag": "综合实践-取名方法",
+                    "remediation": "用“内容+个性”两条标准评价名字。",
+                    "options": {
+                      "A": "越难写越好",
+                      "B": "体现活动特点，还要有个性",
+                      "C": "必须四个字",
+                      "D": "必须有“队”字"
+                    },
+                    "qid": "YW-G3S-U1-L06-P2-M1-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "choice",
+                    "stem": "“鲲鹏航模队”里最有个性、让人印象深刻的词是？",
+                    "answer": "D",
+                    "accept": [
+                      "D",
+                      "d",
+                      "鲲鹏"
+                    ],
+                    "explanation": "“鲲鹏”是传说中的大鸟，用在航模队名字里，又响亮又有想象力，特别有个性。",
+                    "hint": "哪个词不是普通的活动名称？",
+                    "weak_tag": "综合实践-个性词语",
+                    "remediation": "找5个名字里的个性词：侠、巧手、鲲鹏、黑白、探索者。",
+                    "options": {
+                      "A": "航模",
+                      "B": "队",
+                      "C": "小组",
+                      "D": "鲲鹏"
+                    },
+                    "qid": "YW-G3S-U1-L06-P2-M1-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "short_answer",
+                    "stem": "班里要成立跳绳兴趣小组，请你取一个响亮的名字，并说说好在哪里。",
+                    "answer": "示例：飞燕跳绳队、闪电跳绳组、小袋鼠跳绳社。理由：体现跳绳，又有个性。",
+                    "accept": [
+                      "跳绳",
+                      "绳",
+                      "飞燕",
+                      "闪电",
+                      "袋鼠",
+                      "个性"
+                    ],
+                    "explanation": "示例：“飞燕跳绳队”——“跳绳”点明活动，“飞燕”形容跳得轻快，有个性又好记。",
+                    "hint": "先想跳绳的特点（轻快、高、快），再配个有个性的词。",
+                    "weak_tag": "综合实践-创意取名",
+                    "remediation": "按“活动+个性词”再取2个名字。",
+                    "qid": "YW-G3S-U1-L06-P2-M1-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "oral",
+                    "stem": "你想成立什么兴趣小组？取个名字，向同学介绍，吸引大家加入。",
+                    "answer": "要点：小组内容明确；名字体现内容+个性；介绍有吸引力。",
+                    "accept": [
+                      "小组",
+                      "名字",
+                      "加入",
+                      "欢迎"
+                    ],
+                    "explanation": "示例：我想成立“百灵鸟合唱队”，喜欢唱歌的同学快来，让我们一起唱出最好听的歌！",
+                    "hint": "说清“什么小组+名字+为什么加入”。",
+                    "weak_tag": "综合实践-表达",
+                    "remediation": "按三句话支架练说。",
+                    "qid": "YW-G3S-U1-L06-P2-M1-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              },
+              {
+                "module_id": "YW-G3S-U1-L06-P2-M2",
+                "name": "日积月累：古诗《所见》",
+                "category": "古诗积累",
+                "textbook_pages": "12",
+                "knowledge_points": [
+                  "《所见》[清]袁枚：牧童骑黄牛，歌声振林樾。意欲捕鸣蝉，忽然闭口立。",
+                  "字词：樾yuè树荫；意欲=想要；振=回荡",
+                  "诗意：牧童骑牛唱歌，想捉鸣蝉忽然闭口站立；表现牧童天真活泼",
+                  "朗读背诵"
+                ],
+                "questions": [
+                  {
+                    "difficulty": 1,
+                    "type": "choice",
+                    "stem": "《所见》的作者是？",
+                    "answer": "B",
+                    "accept": [
+                      "B",
+                      "b",
+                      "清代袁枚"
+                    ],
+                    "explanation": "《所见》是清代诗人袁枚写的。",
+                    "hint": "朝代是“清”。",
+                    "weak_tag": "古诗-作者",
+                    "remediation": "作者卡片：袁枚—清代。",
+                    "options": {
+                      "A": "唐代李白",
+                      "B": "清代袁枚",
+                      "C": "宋代苏轼",
+                      "D": "印度泰戈尔"
+                    },
+                    "qid": "YW-G3S-U1-L06-P2-M2-Q1",
+                    "difficulty_label": "难度1·识记入门",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 2,
+                    "type": "fill",
+                    "stem": "牧童骑黄牛，歌声振____。",
+                    "answer": "林樾",
+                    "accept": [
+                      "林樾",
+                      "林越"
+                    ],
+                    "explanation": "歌声振林樾：嘹亮的歌声在林中回荡。樾读yuè，指树荫。",
+                    "hint": "樾是树荫的意思，读yuè。",
+                    "weak_tag": "古诗-背诵",
+                    "remediation": "背诵前两句，注意“樾”的读音。",
+                    "qid": "YW-G3S-U1-L06-P2-M2-Q2",
+                    "difficulty_label": "难度2·基础巩固",
+                    "tutor_level": 1
+                  },
+                  {
+                    "difficulty": 3,
+                    "type": "fill",
+                    "stem": "意欲捕鸣蝉，忽然____。",
+                    "answer": "闭口立",
+                    "accept": [
+                      "闭口立",
+                      "闭口"
+                    ],
+                    "explanation": "忽然闭口立：马上停止唱歌，一声不响地站在树下。",
+                    "hint": "想捉蝉，就不能出声。",
+                    "weak_tag": "古诗-背诵",
+                    "remediation": "背诵后两句，配动作。",
+                    "qid": "YW-G3S-U1-L06-P2-M2-Q3",
+                    "difficulty_label": "难度3·理解运用",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 4,
+                    "type": "choice",
+                    "stem": "“意欲捕鸣蝉”中“意欲”的意思是？",
+                    "answer": "C",
+                    "accept": [
+                      "C",
+                      "c",
+                      "想要"
+                    ],
+                    "explanation": "意欲就是想要。牧童想要捕捉树上鸣叫的知了。",
+                    "hint": "欲=想要。",
+                    "weak_tag": "古诗-字义",
+                    "remediation": "用“意欲”说一句话。",
+                    "options": {
+                      "A": "意见",
+                      "B": "意义",
+                      "C": "想要",
+                      "D": "愿意去"
+                    },
+                    "qid": "YW-G3S-U1-L06-P2-M2-Q4",
+                    "difficulty_label": "难度4·分析综合",
+                    "tutor_level": 2
+                  },
+                  {
+                    "difficulty": 5,
+                    "type": "short_answer",
+                    "stem": "牧童本来在干什么？后来为什么“忽然闭口立”？用自己的话说说这首诗的意思。",
+                    "answer": "要点：牧童骑在黄牛背上唱歌，歌声在林中回荡；忽然想捉树上鸣叫的知了，怕惊动它，就闭口站立。表现牧童的天真活泼。",
+                    "accept": [
+                      "骑",
+                      "黄牛",
+                      "唱歌",
+                      "蝉",
+                      "知了",
+                      "闭口",
+                      "捉"
+                    ],
+                    "explanation": "牧童骑在黄牛背上，嘹亮的歌声在林中回荡。忽然想要捕捉树上鸣叫的知了，就马上停止唱歌，一声不响地站在树下。多天真可爱的牧童！",
+                    "hint": "前两句在做什么，后两句想做什么。",
+                    "weak_tag": "古诗-诗意",
+                    "remediation": "看插图用自己的话讲古诗故事。",
+                    "qid": "YW-G3S-U1-L06-P2-M2-Q5",
+                    "difficulty_label": "难度5·迁移表达",
+                    "tutor_level": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "lessons": 6,
+      "periods": 10,
+      "modules": 25,
+      "questions": 125
+    },
+    "usage": {
+      "lookup": "家长输入“第X课/第X课时”→ 按 lesson_no + period_no 定位 modules；也可用 aliases 模糊匹配课名。",
+      "difficulty": "每模块5题按 difficulty 1→5 由易到难；建议从1开始，答对升级、答错降级并讲解。",
+      "grading": "客观题用 accept 列表做归一化匹配（参照 tutor_engine._norm）；oral/short_answer 按 answer 要点人工/AI评判。",
+      "mastery": "掌握度建议记录在 module_id 粒度（question 粒度可选），字段沿用 tutor.db mastery：good/fuzzy/weak + 艾宾浩斯调度。",
+      "weak_loop": "答错→读 explanation 讲解→用 hint 提示再试→仍错则按 remediation 巩固，并标记 weak_tag 进入知识体系薄弱点。",
+      "tutor_bridge": "import_to_tutor.py 可将全部题目导入现有 tutor.db 的 knowledge_points 表（subject=语文）。"
+    }
+  }
+}

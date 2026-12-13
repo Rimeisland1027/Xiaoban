@@ -1,0 +1,16 @@
+--- a/core/providers/vad/silero.py
++++ b/core/providers/vad/silero.py
+@@ -131,6 +131,13 @@
+                             quiet_ms = self.english_cap_ms
+                 quiet_samples = quiet_ms * SAMPLE_RATE_HZ // 1000
+                 min_voiced_samples = MIN_VOICED_MS * SAMPLE_RATE_HZ // 1000
++                if (getattr(conn, "single_reading", False)
++                        and getattr(conn, "tutor_stage", None) in ("review", "debug")
++                        and getattr(conn, "tutor_answer_mode", None) == "reading"):
++                    # The trigger already needs two positive windows. Count the
++                    # triggering window and one more, so a 96 ms syllable survives.
++                    min_voiced_samples = 2 * WINDOW_SAMPLES
++                    quiet_samples = min(quiet_samples, 600 * SAMPLE_RATE_HZ // 1000)
+                 abandon_samples = ABANDON_MS * SAMPLE_RATE_HZ // 1000
+                 max_idle_samples = MAX_IDLE_MS * SAMPLE_RATE_HZ // 1000
+ 

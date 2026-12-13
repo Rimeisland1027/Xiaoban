@@ -1,0 +1,55 @@
+# 二进制与构建产物
+*.bin
+*.elf
+*.map
+build/
+dist/
+
+# 数据库与模型
+*.db
+*.sqlite
+*.sqlite3
+*.pt
+*.onnx
+
+# 音频与图像缓存
+*.wav
+*.mp3
+*.pcm
+*.opus
+
+# 第三方资料
+*.pdf
+*.doc
+*.docx
+*.pptx
+*.xlsx
+
+# 运行与缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+tmp/
+work/
+logs/
+*.log
+
+# 本机配置与凭据
+.env
+*.local
+server/env-8092.sh
+**/data/.config.yaml
+bindings.json
+llm.json
+*.pem
+*.key
+
+# 编辑器与工具
+.claude/
+.infinite-canvas/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

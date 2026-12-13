@@ -1,0 +1,69 @@
+--- a/core/connection.py
++++ b/core/connection.py
+@@ -33,7 +33,7 @@
+ from core.utils.dialogue import Message, Dialogue
+ from core.providers.asr.dto.dto import InterfaceType
+ from core.handle.textHandle import handleTextMessage
+-from core.handle.sleepHandle import sleep_if_idle
++from core.handle.sleepHandle import sleep_if_idle, waiting_in_tutor_session
+ from core.providers.tools.unified_tool_handler import UnifiedToolHandler
+ from plugins_func.loadplugins import auto_import_modules
+ from plugins_func.register import Action, ActionResponse, all_function_registry, module_func_map
+@@ -292,6 +292,16 @@
+                     self.logger.bind(tag=TAG).error(
+                         f"强制关闭连接时出错: {close_error}"
+                     )
++
++            finally:
++                debug_id = getattr(self, "tutor_debug_id", None)
++                if debug_id:
++                    from core.handle.tutorFlow import _debug_action
++                    try:
++                        async with asyncio.timeout(2):
++                            await _debug_action(self, debug_id, "cancel")
++                    except (OSError, TimeoutError):
++                        pass
+ 
+     async def _save_and_close(self, ws):
+         """保存记忆并关闭连接"""
+@@ -1759,13 +1769,20 @@
+ 
+     async def _check_timeout(self):
+         """检查连接超时"""
++        keepalive_due = 0.0
+         try:
+             while not self.stop_event.is_set():
+                 if await sleep_if_idle(self):
+                     break
+-                if getattr(self, "tutor_stage", None) == "review":
++                if waiting_in_tutor_session(self):
++                    now = time.monotonic()
++                    if now >= keepalive_due:
++                        # The ESP32's audio channel also tracks incoming application frames.
++                        await self.websocket.send('{"type":"tutor_keepalive"}')
++                        keepalive_due = now + 45
+                     await asyncio.sleep(0.25)
+                     continue
++                keepalive_due = 0.0
+                 last_activity_time = self.last_activity_time
+                 if self.need_bind:
+                     last_activity_time = self.first_activity_time
+--- a/core/providers/vad/silero.py
++++ b/core/providers/vad/silero.py
+@@ -3,6 +3,7 @@
+ import numpy as np
+ import onnxruntime
+ from config.logger import setup_logging
++from core.handle.sleepHandle import waiting_in_tutor_session
+ from core.providers.asr.dto.dto import InterfaceType
+ from core.providers.vad.base import VADProviderBase
+ 
+@@ -157,7 +158,7 @@
+                                 conn.vad_idle_samples = 0
+                         elif conn.vad_silence_samples >= quiet_samples:
+                             conn.client_voice_stop = True
+-                    else:
++                    elif not waiting_in_tutor_session(conn):
+                         conn.vad_idle_samples += WINDOW_SAMPLES
+                         if conn.vad_idle_samples >= max_idle_samples:
+                             # 一直没人说话：按空回合收尾，交给服务端的“我没听清”兜底

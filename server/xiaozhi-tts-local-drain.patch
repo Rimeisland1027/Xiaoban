@@ -1,0 +1,17 @@
+--- a/core/handle/sendAudioHandle.py
++++ b/core/handle/sendAudioHandle.py
+@@ -68,6 +68,14 @@ async def _wait_for_audio_completion(conn: "ConnectionHandler"):
+         )
+         await rate_controller.queue_empty_event.wait()
+ 
++        # A compatible device waits for its own playback queue before listening.
++        if (
++            (getattr(conn, "features", None) or {}).get("tts_local_drain") is True
++            and not conn.conn_from_mqtt_gateway
++            and not conn.close_after_chat
++        ):
++            return
++
+         if send_delay_ms > 0:
+             # 自定义节奏：等待最后帧在客户端播放完成
+             playback_time = 2 * rate_controller.interval_ms / 1000.0

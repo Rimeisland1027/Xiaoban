@@ -1,0 +1,17 @@
+[Unit]
+Description=Xiaoban parent selection + tutor API (8092)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/banxue
+ExecStart=/opt/banxue-venv/bin/python /opt/banxue/xiaoban_service.py
+Restart=always
+RestartSec=2
+Environment=PYTHONUNBUFFERED=1
+StandardOutput=append:/opt/banxue/xiaoban.log
+StandardError=append:/opt/banxue/xiaoban.log
+
+[Install]
+WantedBy=multi-user.target

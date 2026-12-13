@@ -1,0 +1,58 @@
+# Apply after server/xiaozhi-reading-asr.patch on the Xiaozhi server source.
+# Pass a per-turn Chinese hint for Chinese reading and character-choice review.
+--- a/core/providers/asr/base.py
++++ b/core/providers/asr/base.py
+@@ -98,9 +98,14 @@
+             if conn.voiceprint_provider and combined_pcm_data:
+                 wav_data = self._pcm_to_wav(combined_pcm_data)
+ 
+-            # 定义ASR任务
++            # 生字读音题和汉字选项题使用本轮中文提示，不修改共享识别器配置。
++            chinese_character_answer = (
++                getattr(conn, "tutor_stage", None) == "review"
++                and getattr(conn, "tutor_answer_mode", None) in ("reading", "chinese_character_choice")
++            )
+             asr_task = self.speech_to_text_wrapper(
+-                asr_audio_task, conn.session_id
++                asr_audio_task, conn.session_id,
++                language_hint="zh" if chinese_character_answer else None,
+             )
+ 
+             if conn.voiceprint_provider and wav_data:
+@@ -240,6 +245,8 @@
+         """WAV文件路径"""
+         temp_path: Optional[str]
+         """临时WAV文件路径"""
++        language_hint: Optional[str] = None
++        """当前答题轮次的语种提示"""
+ 
+     def get_current_artifacts(self) -> Optional["ASRProviderBase.AudioArtifacts"]:
+         return self._current_artifacts
+@@ -281,7 +288,7 @@
+         return file_path
+ 
+     async def speech_to_text_wrapper(
+-        self, pcm_data: List[bytes], session_id: str
++        self, pcm_data: List[bytes], session_id: str, *, language_hint: Optional[str] = None
+     ) -> Tuple[Optional[str], Optional[str]]:
+         file_path = None
+         temp_path = None
+@@ -308,6 +315,7 @@
+                     pcm_bytes=combined_pcm_data,
+                     file_path=file_path,
+                     temp_path=temp_path,
++                    language_hint=language_hint,
+                 )
+ 
+             text, _ = await self.speech_to_text(
+--- a/core/providers/asr/fun_local.py
++++ b/core/providers/asr/fun_local.py
+@@ -85,7 +85,7 @@
+                     self.model.generate,
+                     input=artifacts.pcm_bytes,
+                     cache={},
+-                    language=self.language,
++                    language=artifacts.language_hint or self.language,
+                     use_itn=True,
+                     batch_size_s=60,
+                 )

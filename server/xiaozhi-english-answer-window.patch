@@ -1,0 +1,31 @@
+--- a/core/providers/vad/silero.py
++++ b/core/providers/vad/silero.py
+@@ -50,6 +50,9 @@
+         self.reading_silence_ms = int(
+             config.get("reading_silence_duration_ms", 1000)
+         )
++        self.english_silence_ms = int(
++            config.get("english_silence_duration_ms", 2000)
++        )
+ 
+     def _init_connection_state(self, conn):
+         """为连接初始化独立的 VAD 状态"""
+@@ -87,11 +90,13 @@
+                 and conn.asr.interface_type != InterfaceType.STREAM
+             )
+             if batch_auto:
+-                reading = (
+-                    getattr(conn, "tutor_stage", None) in ("review", "debug")
+-                    and getattr(conn, "tutor_answer_mode", None) == "reading"
+-                )
+-                quiet_ms = self.reading_silence_ms if reading else self.auto_silence_ms
++                quiet_ms = self.auto_silence_ms
++                if getattr(conn, "tutor_stage", None) in ("review", "debug"):
++                    answer_mode = getattr(conn, "tutor_answer_mode", None)
++                    if answer_mode == "reading":
++                        quiet_ms = self.reading_silence_ms
++                    elif answer_mode == "english":
++                        quiet_ms = self.english_silence_ms
+                 quiet_samples = quiet_ms * SAMPLE_RATE_HZ // 1000
+                 min_voiced_samples = MIN_VOICED_MS * SAMPLE_RATE_HZ // 1000
+                 abandon_samples = ABANDON_MS * SAMPLE_RATE_HZ // 1000
