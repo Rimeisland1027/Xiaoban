@@ -1,3 +1,5 @@
+[![tests](https://github.com/Rimeisland1027/Xiaoban/actions/workflows/tests.yml/badge.svg)](https://github.com/Rimeisland1027/Xiaoban/actions/workflows/tests.yml)
+
 # Xiaoban — a patient voice tutor for primary-school kids
 
 Xiaoban is a round-screen ESP32-S3 companion robot for primary-school children. A parent picks a lesson on the web page; the child wakes the robot and says “start review”. Xiaoban asks the questions, listens according to the type of question, grades the spoken answer, asks at most one follow-up when something is missing, and writes the result into a personal knowledge graph that drives the next review.
