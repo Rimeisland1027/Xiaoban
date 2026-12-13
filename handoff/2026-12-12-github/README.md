@@ -21,7 +21,7 @@
 
 | 文件 | 内容 |
 |---|---|
-| `handoff/2026-12-03-yuwen-full-integration/xiaoban-dev__src__xiaozhi-server__data__.config.yaml` | 真实 DeepSeek key（值已省略）、天气插件 key（值已省略），以及大量上游示例 key 占位 |
+| `handoff/2026-12-03-yuwen-full-integration/xiaoban-dev__src__xiaozhi-server__data__.config.yaml` | 真实 DeepSeek key `sk-26cd980c…`、天气插件 key `a861d0d5…`，以及大量上游示例 key 占位 |
 | `handoff/2026-12-03-yuwen-integration/runtime/env-8092.sh.before` | 本机调试 token、设备 ID |
 | `handoff/2026-12-03-math-and-launcher/env-8092.sh` | 同上 |
 | `handoff/2026-12-03-reading-type/env-8092.sh.before-card-url` | 同上 |
@@ -90,7 +90,17 @@ Xiaoban/
 - 如果先用了 Git LFS 再改成普通提交，历史里会留下 LFS 指针，清理要重写历史。
 - 本轮的扫描不完整（见上），清单是下限，不是全量。
 
-## 本轮做了什么
+## 评估时做了什么（2026-12-12）
 
 - 查了仓库状态、`gh` 登录、本机 git、工作区体积、大文件、密钥与数据库分布、上游许可证。
-- **没有初始化 git、没有推送、没有删除任何文件。**
+- 当时没有初始化 git、没有推送、没有删除任何文件。
+
+## 执行结果（2026-12-13 13:40）
+
+- 在桌面另建干净副本 `Xiaoban-repo`，从远端克隆后按白名单复制，提交 `619bd92` 推到 `Rimeisland1027/Xiaoban` 的 `main`。仓库仍是私有，Apache-2.0。
+- 入库 476 个文件、约 19 MB：`server/`、`knowledge_base/`（题库与配图）、`web/xiaoban/`、`firmware/xiaozhi_tutor/` 的 boards/main/server 源码、`firmware/xiaozhi_wake_xiaoban/` 源码、`tools/`、`tutor/*.py`、`docs/*.md`、`handoff/*.md`、根目录文档。
+- 新增 `README.md`、`NOTICE`、`.gitignore`、`docs/技术边界.md`、`server/env-8092.example.sh`。
+- 排除：教材与课标 PDF、固件镜像、模型权重、音频缓存、学生答题库、`work/`、`tmp/`、Chrome 配置、`node_modules`。
+- 清理三处凭据：`HANDOFF_小伴_20261122.md` 的服务器 root 口令、`小伴本机开发环境-20261128.md` 的本机调试口令、`2026-12-12-github/README.md` 里的 key 前缀。清理后重扫，无 `sk-`、无口令、无私钥。
+- 远端另有一条 `cursor/peripheral-v02-p0-a1de` 分支，不是本轮推的，未动。
+- 仓库地址：https://github.com/Rimeisland1027/Xiaoban
