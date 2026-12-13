@@ -29,6 +29,10 @@
 - `docs/architecture/repository-map.md` 重写为「本地与仓库同构」：列出 tracked 路径、本地独有路径、E 盘运行副本的同步关系、交接约定。
 - 旧的 `work/rebuild_repo.py` 不再使用。
 
+## Notion
+
+目录规范页：https://app.notion.com/p/4352eafc9ddc8167ba35e3d8eba55a24
+
 ## 验证
 
 | 项 | 结果 |
