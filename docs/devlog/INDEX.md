@@ -152,6 +152,7 @@ Daily records and per-topic hand-offs. Content is Chinese; paths are English.
 - [2026-12-13-review-boundary/](2026-12-13-review-boundary/)
 - [2026-12-14-math-screen/](2026-12-14-math-screen/)
 - [2026-12-14-english-screen/](2026-12-14-english-screen/)
+- [2026-12-14-english-listening/](2026-12-14-english-listening/)
 - [evidence/](evidence/)
 - [files/](files/)
 - [logs/](logs/)

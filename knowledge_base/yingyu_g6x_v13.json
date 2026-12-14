@@ -3622,7 +3622,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“My ruler is longer than yours.” 谁的尺子更长？用中文说。",
-                      "screen_text": "听句子：“My ruler is longer than yours.” 谁的尺子更长？用中文说。"
+                      "screen_text": "谁的尺子更长？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "我的尺子更长（说话人的尺子）。",
@@ -5385,7 +5385,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“The mouse is smaller than the cat.” 哪个动物更小？用中文说。",
-                      "screen_text": "听句子：“The mouse is smaller than the cat.” 哪个动物更小？用中文说。"
+                      "screen_text": "哪个动物更小？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "老鼠。",
@@ -10379,7 +10379,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“I watched a football game last night.” 他什么时候看的球赛？用中文说。",
-                      "screen_text": "听句子：“I watched a football game last night.” 他什么时候看的球赛？用中文说。"
+                      "screen_text": "他什么时候看的球赛？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "昨天晚上。",
@@ -10517,7 +10517,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“We visited our grandparents last weekend.” 他们什么时候去看望了祖父母？用中文说。",
-                      "screen_text": "听句子：“We visited our grandparents last weekend.” 他们什么时候去看望了祖父母？用中文说。"
+                      "screen_text": "他们什么时候去看望了祖父母？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "上周末。",

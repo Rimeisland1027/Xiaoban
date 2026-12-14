@@ -82,6 +82,21 @@ class G6xScreenTests(unittest.TestCase):
         self.assertIn("How tall are you?", payload["display_text"])
         self.assertIn("你会怎么用英语回答", payload["display_text"])
 
+    def test_english_listening_items_show_only_chinese_question(self):
+        expected = {
+            "EN6X-U1-03-5": ("谁的尺子更长？用中文说。", "My ruler is longer than yours."),
+            "EN6X-U1-06-5": ("哪个动物更小？用中文说。", "The mouse is smaller than the cat."),
+            "EN6X-U2-06-3": ("他什么时候看的球赛？用中文说。", "I watched a football game last night."),
+            "EN6X-U2-06-4": ("他们什么时候去看望了祖父母？用中文说。", "We visited our grandparents last weekend."),
+        }
+        for qid, (screen, heard) in expected.items():
+            with self.subTest(qid=qid):
+                question = service._qindex[qid]
+                payload = service.question_payload(question)
+                self.assertEqual(payload["display_text"], screen)
+                self.assertNotIn(heard, payload["display_text"])
+                self.assertIn(heard, service.speech_stem(question))
+
     def test_payload_falls_back_to_spoken_stem_if_screen_text_is_missing(self):
         for qid in ("MA6X-01-Q01", "EN6X-U1-01-1"):
             with self.subTest(qid=qid):
