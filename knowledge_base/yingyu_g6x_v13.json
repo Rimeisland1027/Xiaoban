@@ -1951,7 +1951,7 @@
                     },
                     "presentation": {
                       "spoken_text": "体检时，你量出的身高是 1.5 米。同学用英语问你：“How tall are you?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "体检时，你量出的身高是 1.5 米。同学用英语问你：“How tall are you?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m 1.5 metres.",
@@ -2091,7 +2091,7 @@
                     },
                     "presentation": {
                       "spoken_text": "新同学 Amy 站在你旁边，你想知道她有多高。你会用英语怎么问她？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "新同学 Amy 站在你旁边，你想知道她有多高。你会用英语怎么问她？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "How tall are you?",
@@ -2240,7 +2240,7 @@
                     },
                     "presentation": {
                       "spoken_text": "在博物馆里，Mike 问：“How tall is it?” Zhang Peng 回答：“Maybe 4 metres.” 这只恐龙大约有多高？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "在博物馆里，Mike 问：“How tall is it?” Zhang Peng 回答：“Maybe 4 metres.” 这只恐龙大约有多高？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "大约 4 米。",
@@ -2392,7 +2392,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你身高 1.6 米，弟弟身高 1.2 米。妈妈用英语问：“How tall are you? And how tall is your brother?” 请用英语分别回答这两问。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你身高 1.6 米，弟弟身高 1.2 米。妈妈用英语问：“How tall are you? And how tall is your brother?” 请用英语分别回答这两问。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m 1.6 metres. He’s 1.2 metres.",
@@ -2582,7 +2582,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你身高 1.5 米，同桌身高 1.4 米。用英语对同桌说：我比你高。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你身高 1.5 米，同桌身高 1.4 米。用英语对同桌说：我比你高。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m taller than you.",
@@ -2725,7 +2725,7 @@
                     },
                     "presentation": {
                       "spoken_text": "爷爷今年 70 岁，奶奶今年 68 岁。用英语说一说：爷爷比奶奶年纪大。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "爷爷今年 70 岁，奶奶今年 68 岁。用英语说一说：爷爷比奶奶年纪大。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Grandpa is older than Grandma.",
@@ -2866,7 +2866,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Zhang Peng 说：“I’m 1.65 metres.” John 说：“I’m 1.61 metres.” Zhang Peng 又说：“Oh! I’m taller.” John 说：“You’re older than me, too.” 谁更高？谁年龄更大？请分别用中文回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Zhang Peng 说：“I’m 1.65 metres.” John 说：“I’m 1.61 metres.” Zhang Peng 又说：“Oh! I’m taller.” John 说：“You’re older than me, too.” 谁更高？谁年龄更大？请分别用中文回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Zhang Peng 更高；Zhang Peng 年龄也更大。",
@@ -3622,7 +3622,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“My ruler is longer than yours.” 谁的尺子更长？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "听句子：“My ruler is longer than yours.” 谁的尺子更长？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "我的尺子更长（说话人的尺子）。",
@@ -3758,7 +3758,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Zhang Peng 说：“Wu Binbin is taller than John.” 吴斌斌和约翰，谁更高？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Zhang Peng 说：“Wu Binbin is taller than John.” 吴斌斌和约翰，谁更高？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "吴斌斌更高。",
@@ -3897,7 +3897,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你的体重是 40 千克。同学用英语问：“How heavy are you?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你的体重是 40 千克。同学用英语问：“How heavy are you?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m 40 kilograms.",
@@ -4035,7 +4035,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你想知道朋友 Jim 有多重，用英语怎么问他？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你想知道朋友 Jim 有多重，用英语怎么问他？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "How heavy are you?",
@@ -4177,7 +4177,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Wu Binbin 问：“How heavy are you?” Mike 答：“I’m 48 kilograms.” Wu Binbin 说：“Yes, you’re heavier. I’m 46 kilograms.” 谁更重？他有多重？请分别用中文回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Wu Binbin 问：“How heavy are you?” Mike 答：“I’m 48 kilograms.” Wu Binbin 说：“Yes, you’re heavier. I’m 46 kilograms.” 谁更重？他有多重？请分别用中文回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Mike 更重；48 千克。",
@@ -4365,7 +4365,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你穿 36 码的鞋。同学用英语问：“What size are your shoes?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你穿 36 码的鞋。同学用英语问：“What size are your shoes?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "My shoes are size 36. / Size 36.",
@@ -4506,7 +4506,7 @@
                     },
                     "presentation": {
                       "spoken_text": "在鞋店里，你想知道同学 Mike 穿多大码的鞋。你会用英语怎么问他？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "在鞋店里，你想知道同学 Mike 穿多大码的鞋。你会用英语怎么问他？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "What size are your shoes?",
@@ -4645,7 +4645,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Wu Binbin 说：“Your feet are bigger than mine. My shoes are size 37.” Mike 在中国穿 40 码的鞋。谁的鞋码更大？Wu Binbin 穿几码？请分别用中文回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Wu Binbin 说：“Your feet are bigger than mine. My shoes are size 37.” Mike 在中国穿 40 码的鞋。谁的鞋码更大？Wu Binbin 穿几码？请分别用中文回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Mike 的鞋码更大；Wu Binbin 穿 37 码。",
@@ -5385,7 +5385,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“The mouse is smaller than the cat.” 哪个动物更小？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "听句子：“The mouse is smaller than the cat.” 哪个动物更小？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "老鼠。",
@@ -6315,7 +6315,7 @@
                     },
                     "presentation": {
                       "spoken_text": "老师说 big。请你用 big 的比较级（“更大”）说一句话，比一比大象和猫。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "老师说 big。请你用 big 的比较级（“更大”）说一句话，比一比大象和猫。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "The elephant is bigger than the cat.",
@@ -6454,7 +6454,7 @@
                     },
                     "presentation": {
                       "spoken_text": "今天 35 度，昨天 30 度。用英语说：今天比昨天更热。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "今天 35 度，昨天 30 度。用英语说：今天比昨天更热。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Today is hotter than yesterday.",
@@ -6595,7 +6595,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你今天很开心，比昨天还开心。用英语说：我今天比昨天更开心。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你今天很开心，比昨天还开心。用英语说：我今天比昨天更开心。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m happier today than yesterday.",
@@ -6728,7 +6728,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mr Zebra 比 Mr Deer 更强壮。用英语说出这句话。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mr Zebra 比 Mr Deer 更强壮。用英语说出这句话。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Mr Zebra is stronger than Mr Deer.",
@@ -7376,7 +7376,7 @@
                     },
                     "presentation": {
                       "spoken_text": "周一早上，爷爷用英语问你：“How was your weekend?” 你周末过得很好。你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "周一早上，爷爷用英语问你：“How was your weekend?” 你周末过得很好。你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "It was good.",
@@ -7524,7 +7524,7 @@
                     },
                     "presentation": {
                       "spoken_text": "周一见到同学 Amy，你想知道她周末过得怎么样。你会用英语怎么问？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "周一见到同学 Amy，你想知道她周末过得怎么样。你会用英语怎么问？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "How was your weekend?",
@@ -7664,7 +7664,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 问 Chen Jie：“How was your weekend?” Chen Jie 说：“It was fine, thanks.” Chen Jie 的周末过得怎么样？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 问 Chen Jie：“How was your weekend?” Chen Jie 说：“It was fine, thanks.” Chen Jie 的周末过得怎么样？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "还不错。",
@@ -7807,7 +7807,7 @@
                     },
                     "presentation": {
                       "spoken_text": "上周末你在家打扫了自己的房间。朋友用英语问：“What did you do last weekend?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "上周末你在家打扫了自己的房间。朋友用英语问：“What did you do last weekend?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I cleaned my room.",
@@ -7947,7 +7947,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你想知道同桌昨天做了什么。你会用英语怎么问？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你想知道同桌昨天做了什么。你会用英语怎么问？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "What did you do yesterday?",
@@ -8075,7 +8075,7 @@
                     },
                     "presentation": {
                       "spoken_text": "用英语说说你上周末做过的两件事，每件事都用 I 加动词过去式来说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "用英语说说你上周末做过的两件事，每件事都用 I 加动词过去式来说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "例：I watched TV. I washed my clothes.",
@@ -8209,7 +8209,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 问：“What did you do?” Grandpa 说：“Well, I stayed at home with your grandma. We drank tea in the afternoon and watched TV.” 爷爷上周末做了哪些事？至少说出两件，用中文。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 问：“What did you do?” Grandpa 说：“Well, I stayed at home with your grandma. We drank tea in the afternoon and watched TV.” 爷爷上周末做了哪些事？至少说出两件，用中文。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "待在家里、喝茶、看电视（任两件）。",
@@ -8351,7 +8351,7 @@
                     },
                     "presentation": {
                       "spoken_text": "朋友用英语问你：“Did you see a film last weekend?” 你上周末没有看电影。先用英语回答这个问句。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "朋友用英语问你：“Did you see a film last weekend?” 你上周末没有看电影。先用英语回答这个问句。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "No, I didn’t.",
@@ -8493,7 +8493,7 @@
                     },
                     "presentation": {
                       "spoken_text": "上周末你看了一部电影，很喜欢。朋友用英语问：“Did you like it?” 你会怎么用英语肯定回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "上周末你看了一部电影，很喜欢。朋友用英语问：“Did you like it?” 你会怎么用英语肯定回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Yes, I did.",
@@ -8631,7 +8631,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你想知道朋友昨天有没有看电视。你会用英语怎么问？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你想知道朋友昨天有没有看电视。你会用英语怎么问？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Did you watch TV yesterday?",
@@ -8773,7 +8773,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Amy 问：“Did you see a film?” John 说：“No, I had a cold. I stayed at home all weekend and slept.” John 看电影了吗？他周末做了什么？请分别用中文回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Amy 问：“Did you see a film?” John 说：“No, I had a cold. I stayed at home all weekend and slept.” John 看电影了吗？他周末做了什么？请分别用中文回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "没有；他感冒了，整个周末在家睡觉。",
@@ -9232,7 +9232,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 问 Chen Jie：“What did you do?” Chen Jie 说：“I stayed at home and watched TV.” Chen Jie 做了哪两件事？请分别用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 问 Chen Jie：“What did you do?” Chen Jie 说：“I stayed at home and watched TV.” Chen Jie 做了哪两件事？请分别用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "待在家里；看电视。",
@@ -9400,7 +9400,7 @@
                     },
                     "presentation": {
                       "spoken_text": "昨天你在家洗了自己的衣服。用英语说出这件事。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "昨天你在家洗了自己的衣服。用英语说出这件事。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I washed my clothes.",
@@ -9821,7 +9821,7 @@
                     },
                     "presentation": {
                       "spoken_text": "昨天晚上你读了一本书。用英语说出这件事。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "昨天晚上你读了一本书。用英语说出这件事。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I read a book last night.",
@@ -9955,7 +9955,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 问：“What did John do yesterday?” Amy 答：“He slept. He had a cold.” John 昨天做了什么？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 问：“What did John do yesterday?” Amy 答：“He slept. He had a cold.” John 昨天做了什么？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "睡觉（他感冒了）。",
@@ -10379,7 +10379,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“I watched a football game last night.” 他什么时候看的球赛？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "听句子：“I watched a football game last night.” 他什么时候看的球赛？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "昨天晚上。",
@@ -10517,7 +10517,7 @@
                     },
                     "presentation": {
                       "spoken_text": "听句子：“We visited our grandparents last weekend.” 他们什么时候去看望了祖父母？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "听句子：“We visited our grandparents last weekend.” 他们什么时候去看望了祖父母？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "上周末。",
@@ -11782,7 +11782,7 @@
                     },
                     "presentation": {
                       "spoken_text": "上周末你去看望了爷爷奶奶。用英语说出这件事，动词要用过去式。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "上周末你去看望了爷爷奶奶。用英语说出这件事，动词要用过去式。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I visited my grandparents last weekend.",
@@ -12375,7 +12375,7 @@
                     },
                     "presentation": {
                       "spoken_text": "同学走路一瘸一拐的，你想知道他出了什么事。你会用英语怎么问？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "同学走路一瘸一拐的，你想知道他出了什么事。你会用英语怎么问？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "What happened?",
@@ -12519,7 +12519,7 @@
                     },
                     "presentation": {
                       "spoken_text": "上周六你从自行车上摔了下来，伤了一只脚。同学用英语问：“What happened?” 请用英语说出这两件事：摔下车、伤了脚。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "上周六你从自行车上摔了下来，伤了一只脚。同学用英语问：“What happened?” 请用英语说出这两件事：摔下车、伤了脚。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I fell off my bike and hurt my foot.",
@@ -12704,7 +12704,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Amy 问：“What happened?” John 说：“I fell off my bike last Saturday and hurt my foot.” John 是什么时候出事的？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Amy 问：“What happened?” John 说：“I fell off my bike last Saturday and hurt my foot.” John 是什么时候出事的？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "上周六。",
@@ -12855,7 +12855,7 @@
                     },
                     "presentation": {
                       "spoken_text": "同学刚过完假期回来，你想知道他去了哪里。你会用英语怎么问？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "同学刚过完假期回来，你想知道他去了哪里。你会用英语怎么问？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Where did you go?",
@@ -12997,7 +12997,7 @@
                     },
                     "presentation": {
                       "spoken_text": "劳动节假期你去了新疆的天山。同学问：“Where did you go?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "劳动节假期你去了新疆的天山。同学问：“Where did you go?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I went to Mt. Tianshan.",
@@ -13136,7 +13136,7 @@
                     },
                     "presentation": {
                       "spoken_text": "寒假你和家人一起去了三亚。同学问：“Where did you go over the winter holiday?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "寒假你和家人一起去了三亚。同学问：“Where did you go over the winter holiday?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "My family and I went to Sanya.",
@@ -13271,7 +13271,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Sarah 问：“Where did you go over the winter holiday?” Amy 说：“My family and I went to Sanya.” Amy 寒假去了哪里？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Sarah 问：“Where did you go over the winter holiday?” Amy 说：“My family and I went to Sanya.” Amy 寒假去了哪里？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "三亚。",
@@ -13419,7 +13419,7 @@
                     },
                     "presentation": {
                       "spoken_text": "同学说他寒假去了海南。你想知道他是怎么去的，用英语怎么问？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "同学说他寒假去了海南。你想知道他是怎么去的，用英语怎么问？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "How did you go there?",
@@ -13559,7 +13559,7 @@
                     },
                     "presentation": {
                       "spoken_text": "寒假你们一家坐飞机去了海南。同学问：“How did you go there?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "寒假你们一家坐飞机去了海南。同学问：“How did you go there?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "We went there by plane.",
@@ -13701,7 +13701,7 @@
                     },
                     "presentation": {
                       "spoken_text": "上周六你们一家坐公共汽车去了森林公园。朋友问：“How did you go to the forest park?” 你会怎么用英语回答？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "上周六你们一家坐公共汽车去了森林公园。朋友问：“How did you go to the forest park?” 你会怎么用英语回答？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "We went there by bus.",
@@ -13837,7 +13837,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Sarah 说：“Hainan is far from here. How did you go there?” Amy 说：“We went there by plane.” Amy 一家是怎么去海南的？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Sarah 说：“Hainan is far from here. How did you go there?” Amy 说：“We went there by plane.” Amy 一家是怎么去海南的？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "坐飞机。",
@@ -14403,7 +14403,7 @@
                     },
                     "presentation": {
                       "spoken_text": "上周六你去了一个森林公园，在那里骑了自行车。朋友先问：“Where did you go last Saturday?” 又问：“What did you do there?” 请用英语分别回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "上周六你去了一个森林公园，在那里骑了自行车。朋友先问：“Where did you go last Saturday?” 又问：“What did you do there?” 请用英语分别回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I went to a forest park. I rode a bike.",
@@ -14867,7 +14867,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Amy 问：“How was your summer holiday, Binbin?” Wu Binbin 说：“It was good. I went swimming every weekend and took lots of pictures.” Wu Binbin 暑假做了哪两件事？请分别用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Amy 问：“How was your summer holiday, Binbin?” Wu Binbin 说：“It was good. I went swimming every weekend and took lots of pictures.” Wu Binbin 暑假做了哪两件事？请分别用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "游泳；拍照。",
@@ -15035,7 +15035,7 @@
                     },
                     "presentation": {
                       "spoken_text": "假期在海边，你吃了新鲜的海鲜和水果。用英语说：我吃了新鲜的食物。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "假期在海边，你吃了新鲜的海鲜和水果。用英语说：我吃了新鲜的食物。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I ate fresh food.",
@@ -16462,7 +16462,7 @@
                     },
                     "presentation": {
                       "spoken_text": "昨天下午你喝了一些果汁。用英语说出这件事。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "昨天下午你喝了一些果汁。用英语说出这件事。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I drank some juice yesterday afternoon.",
@@ -17026,7 +17026,7 @@
                     },
                     "presentation": {
                       "spoken_text": "爸爸说，二十年前他的学校没有体育馆；现在你们学校有一座新体育馆。请用英语说两句话：先说过去没有，再说现在有。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "爸爸说，二十年前他的学校没有体育馆；现在你们学校有一座新体育馆。请用英语说两句话：先说过去没有，再说现在有。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "There was no gym twenty years ago. Now there is a new gym.",
@@ -17207,7 +17207,7 @@
                     },
                     "presentation": {
                       "spoken_text": "爷爷上学的时候，学校里没有电脑。用英语说出这件事。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "爷爷上学的时候，学校里没有电脑。用英语说出这件事。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "There were no computers.",
@@ -17349,7 +17349,7 @@
                     },
                     "presentation": {
                       "spoken_text": "吴老师说：以前他的学校很小，没有图书馆。用英语说：以前没有图书馆。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "吴老师说：以前他的学校很小，没有图书馆。用英语说：以前没有图书馆。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "There was no library.",
@@ -17491,7 +17491,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Grandpa 说：“Wow, a library! There was no library in my old school.” 又说：“There was only one small building on a hill.” 爷爷以前的学校有图书馆吗？学校是什么样的？请分别用中文回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Grandpa 说：“Wow, a library! There was no library in my old school.” 又说：“There was only one small building on a hill.” 爷爷以前的学校有图书馆吗？学校是什么样的？请分别用中文回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "没有图书馆；只有山上的一座小楼。",
@@ -17659,7 +17659,7 @@
                     },
                     "presentation": {
                       "spoken_text": "以前你们学校没有食堂，现在新建了一个食堂。用英语说：现在我们学校有一个食堂。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "以前你们学校没有食堂，现在新建了一个食堂。用英语说：现在我们学校有一个食堂。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Now there is a dining hall in our school.",
@@ -17808,7 +17808,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你以前很安静，现在上课很活跃。请用英语说两句话：先说以前，再说现在。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你以前很安静，现在上课很活跃。请用英语说两句话：先说以前，再说现在。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Before, I was quiet. Now, I’m very active in class.",
@@ -17987,7 +17987,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你以前个子矮，骑不好自行车；现在你每天都去骑车。请用英语说两句话：先说以前不能，再说现在。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你以前个子矮，骑不好自行车；现在你每天都去骑车。请用英语说两句话：先说以前不能，再说现在。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I couldn’t ride my bike well. Now I go cycling every day.",
@@ -18169,7 +18169,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 说：“Before, I was quiet. Now, I’m very active in class.” Mike 以前和现在各是什么样？请分别用中文回答。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 说：“Before, I was quiet. Now, I’m very active in class.” Mike 以前和现在各是什么样？请分别用中文回答。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "以前很安静；现在上课很活跃。",
@@ -18338,7 +18338,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你以前不喜欢冬天，觉得太冷；现在你喜欢冬天，因为爱上了滑冰。请用英语说两句话：先说以前，再说现在。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你以前不喜欢冬天，觉得太冷；现在你喜欢冬天，因为爱上了滑冰。请用英语说两句话：先说以前，再说现在。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I didn’t like winter before. Now I like winter.",
@@ -18937,7 +18937,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Wu Binbin 的爸爸说：“There was no gym in my school twenty years ago.” 爸爸的学校什么时候没有体育馆？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Wu Binbin 的爸爸说：“There was no gym in my school twenty years ago.” 爸爸的学校什么时候没有体育馆？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "二十年前。",
@@ -19362,7 +19362,7 @@
                     },
                     "presentation": {
                       "spoken_text": "现在你每天都去骑自行车锻炼。用英语说出这件事。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "现在你每天都去骑自行车锻炼。用英语说出这件事。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I go cycling every day.",
@@ -19500,7 +19500,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Wu Binbin 说：“I didn’t like winter before. I thought it was too cold, and I couldn’t go cycling.” 又说：“Now I love to ice-skate, so I like winter.” 他现在为什么喜欢冬天？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Wu Binbin 说：“I didn’t like winter before. I thought it was too cold, and I couldn’t go cycling.” 又说：“Now I love to ice-skate, so I like winter.” 他现在为什么喜欢冬天？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "因为他现在爱上了滑冰。",
@@ -20229,7 +20229,7 @@
                     },
                     "presentation": {
                       "spoken_text": "一个蛋孵出了小鸡。请用英语说两句话：先说它以前是一个蛋，再说它现在是一只小鸡。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "一个蛋孵出了小鸡。请用英语说两句话：先说它以前是一个蛋，再说它现在是一只小鸡。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "It was an egg. Now it is a chick.",
@@ -20414,7 +20414,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Chen Jie 以前个子矮，现在 1.5 米高了。请用英语说两句话：先说以前，再说现在。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Chen Jie 以前个子矮，现在 1.5 米高了。请用英语说两句话：先说以前，再说现在。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Chen Jie was short. Now she is 1.5 metres tall.",
@@ -20593,7 +20593,7 @@
                     },
                     "presentation": {
                       "spoken_text": "早上在下雨，现在出太阳了。请用英语说两句话：先说早上，再说现在。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "早上在下雨，现在出太阳了。请用英语说两句话：先说早上，再说现在。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "It was raining this morning. Now it is sunny.",
@@ -21239,7 +21239,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 在农场的篮子里看到一个鸡蛋。用英语说出“一个鸡蛋”，注意用对 a 还是 an。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 在农场的篮子里看到一个鸡蛋。用英语说出“一个鸡蛋”，注意用对 a 还是 an。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "an egg",
@@ -21373,7 +21373,7 @@
                     },
                     "presentation": {
                       "spoken_text": "农场门口挂着一把伞。用英语说出“一把伞”，注意用对 a 还是 an。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "农场门口挂着一把伞。用英语说出“一把伞”，注意用对 a 还是 an。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "an umbrella",
@@ -21505,7 +21505,7 @@
                     },
                     "presentation": {
                       "spoken_text": "果园的地上有很多苹果。用英语说出“一些苹果”。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "果园的地上有很多苹果。用英语说出“一些苹果”。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "some apples",
@@ -21645,7 +21645,7 @@
                     },
                     "presentation": {
                       "spoken_text": "桌上放着一个梨。用英语说出“一个梨”，注意用对 a 还是 an。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "桌上放着一个梨。用英语说出“一个梨”，注意用对 a 还是 an。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "a pear",
@@ -21788,7 +21788,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 交了一个新朋友 Bill。Bill 是男孩，个子矮，有点胖。请帮 Mike 用英语描述 Bill 的样子。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 交了一个新朋友 Bill。Bill 是男孩，个子矮，有点胖。请帮 Mike 用英语描述 Bill 的样子。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "He’s short and heavy.",
@@ -21929,7 +21929,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mrs Booth 很瘦，留着长头发。请用英语说两句话描述她：先说瘦，再说长头发。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mrs Booth 很瘦，留着长头发。请用英语说两句话描述她：先说瘦，再说长头发。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "She’s thin. She has long hair.",
@@ -22113,7 +22113,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 说：“Bill is my new friend. He’s short and heavy.” Bill 长什么样？请说出两个特点，用中文。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 说：“Bill is my new friend. He’s short and heavy.” Bill 长什么样？请说出两个特点，用中文。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "个子矮；有点胖（重）。",
@@ -22289,7 +22289,7 @@
                     },
                     "presentation": {
                       "spoken_text": "农场的 Mr Brown 每天都去钓鱼。用英语说：他每天去钓鱼。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "农场的 Mr Brown 每天都去钓鱼。用英语说：他每天去钓鱼。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "He goes fishing every day.",
@@ -22425,7 +22425,7 @@
                     },
                     "presentation": {
                       "spoken_text": "农场的 Mrs Brown 每天都做清洁。用英语说：她每天做清洁。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "农场的 Mrs Brown 每天都做清洁。用英语说：她每天做清洁。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "She does the cleaning every day.",
@@ -22560,7 +22560,7 @@
                     },
                     "presentation": {
                       "spoken_text": "农场的小朋友 Tom 每天晚上都演奏音乐。用英语说：他每天演奏音乐。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "农场的小朋友 Tom 每天晚上都演奏音乐。用英语说：他每天演奏音乐。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "He plays music every day.",
@@ -22703,7 +22703,7 @@
                     },
                     "presentation": {
                       "spoken_text": "看，Bill 现在正在打乒乓球。用英语说出他正在做的事。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "看，Bill 现在正在打乒乓球。用英语说出他正在做的事。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Bill is playing ping-pong.",
@@ -22844,7 +22844,7 @@
                     },
                     "presentation": {
                       "spoken_text": "农场的树下，几个孩子现在正在喝果汁。用英语说：他们正在喝果汁。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "农场的树下，几个孩子现在正在喝果汁。用英语说：他们正在喝果汁。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "They are drinking juice.",
@@ -22985,7 +22985,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Mike 现在正在果园里摘很多苹果。用英语说：他正在摘苹果。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Mike 现在正在果园里摘很多苹果。用英语说：他正在摘苹果。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "He is picking apples.",
@@ -23440,7 +23440,7 @@
                     },
                     "presentation": {
                       "spoken_text": "用英语按顺序说说你昨天放学后做的三件事。请分别用 First、Then、Finally 开头，动词用过去式。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "用英语按顺序说说你昨天放学后做的三件事。请分别用 First、Then、Finally 开头，动词用过去式。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "例：First, I did my homework. Then I played football. Finally, I watched TV.",
@@ -23885,7 +23885,7 @@
                     },
                     "presentation": {
                       "spoken_text": "三种动物里鲸鱼最大。用英语说：鲸鱼是最大的。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "三种动物里鲸鱼最大。用英语说：鲸鱼是最大的。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "The whale is the biggest.",
@@ -24803,7 +24803,7 @@
                     },
                     "presentation": {
                       "spoken_text": "下周末你打算去看望爷爷奶奶。用英语说出你的计划。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "下周末你打算去看望爷爷奶奶。用英语说出你的计划。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m going to visit my grandparents next weekend.",
@@ -24946,7 +24946,7 @@
                     },
                     "presentation": {
                       "spoken_text": "你收到了告别会的邀请。请用英语回复两句话：先说你会去聚会，再说你在聚会上会唱歌。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "你收到了告别会的邀请。请用英语回复两句话：先说你会去聚会，再说你在聚会上会唱歌。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "I’m going to go to the party. I will sing songs.",
@@ -25125,7 +25125,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Sarah 说：“Me too. One day I’m going to visit the moon.” Sarah 打算将来做什么？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Sarah 说：“Me too. One day I’m going to visit the moon.” Sarah 打算将来做什么？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "将来要去月球。",
@@ -25262,7 +25262,7 @@
                     },
                     "presentation": {
                       "spoken_text": "好朋友明天要坐飞机去旅行。分别时，你用英语祝他旅途愉快。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "好朋友明天要坐飞机去旅行。分别时，你用英语祝他旅途愉快。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Have a good trip!",
@@ -25397,7 +25397,7 @@
                     },
                     "presentation": {
                       "spoken_text": "同学明天要参加比赛，你用英语祝他好运。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "同学明天要参加比赛，你用英语祝他好运。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Good luck!",
@@ -25531,7 +25531,7 @@
                     },
                     "presentation": {
                       "spoken_text": "好朋友要搬去别的城市上中学了。你希望以后还常联系，用英语怎么说？",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "好朋友要搬去别的城市上中学了。你希望以后还常联系，用英语怎么说？"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "Keep in touch.",
@@ -25669,7 +25669,7 @@
                     },
                     "presentation": {
                       "spoken_text": "Zip 要去美国了。分别时 Zoom 说：“Take care.” Zip 也说：“Take care.” 这句话在这里是什么意思？用中文说。",
-                      "screen_text": "N/A：纯听题，屏幕不显示文字"
+                      "screen_text": "Zip 要去美国了。分别时 Zoom 说：“Take care.” Zip 也说：“Take care.” 这句话在这里是什么意思？用中文说。"
                     },
                     "figure_ref": "N/A：不依赖图，作答所需信息全部在文字里",
                     "reference_answer": "保重（照顾好自己）。",

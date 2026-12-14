@@ -11,7 +11,7 @@
 ## 改动
 
 - `knowledge_base/shuxue_g6x_v13.json`：为这 96 道题补上完整 `presentation.screen_text`，按屏显习惯使用阿拉伯数字和数学符号（如 `127℃`、`-183℃`、`+5克`、`40%`），其余题干、播报文本、参考答案、判分规则未改。另有 104 道原本已有屏显文本，保持不动。
-- `server/xiaoban_service.py`：六下数学题若 `screen_text` 缺失，回退显示题干 `stem`，不再落成“请听题。”；六下英语纯听题仍保留原行为。
+- `server/xiaoban_service.py`：六下题目若 `screen_text` 缺失，回退显示题干 `stem`，不再落成“请听题。”；随后按同日英语屏显交接扩展到六下英语题。
 - `server/test_g6x_math_screen.py`：新增 3 项回归：全部 200 道题有有效屏显、全部出题回包不是“请听题。”、缺失屏显时回退到题干。
 - 只改了屏显字段，`spoken_text` 未变，原有题目语音缓存继续有效，不需要重建音频。
 - 工作区原始副本在 `docs/devlog/2026-12-14-math-screen/before/`，更新脚本为同目录 `update_screen_text.py`。

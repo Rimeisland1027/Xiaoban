@@ -952,9 +952,8 @@ def question_payload(q, done=False, say=''):
         'card_pinyin': card_pinyin,
         'display_text': ('\n'.join(word for word, _, _ in readings) if readings else
                          choice_display_text(q) if is_choice else q.get('screen_text', '') or
-                         (q.get('stem', '') if q.get('_book') == grade6_review.BOOK
-                          and q.get('_subject') == '数学' else '') or
-                         ('请听题。' if q.get('_book') == grade6_review.BOOK else '')),
+                         ((q.get('stem', '') or '请听题。')
+                          if q.get('_book') == grade6_review.BOOK else '')),
         'answer_mode': mode,
         'listen_policy': question_policy(q, readings),
         'evaluation_mode': q.get('_evaluation_mode', ''),
