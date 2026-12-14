@@ -952,6 +952,8 @@ def question_payload(q, done=False, say=''):
         'card_pinyin': card_pinyin,
         'display_text': ('\n'.join(word for word, _, _ in readings) if readings else
                          choice_display_text(q) if is_choice else q.get('screen_text', '') or
+                         (q.get('stem', '') if q.get('_book') == grade6_review.BOOK
+                          and q.get('_subject') == '数学' else '') or
                          ('请听题。' if q.get('_book') == grade6_review.BOOK else '')),
         'answer_mode': mode,
         'listen_policy': question_policy(q, readings),
@@ -1729,12 +1731,12 @@ def retry_payload(q, text, verdict):
 
 
 def evaluate_answer(q, text):
-    t = _norm(text)
-    if '再说一遍' in t or '没听清' in t:
+    if review_commands.is_repeat(text):
         return 'repeat'
-    if '下一题' in t or '换一个' in t:
+    action = review_commands.command(text)
+    if action in ('skip', 'known', 'later'):
         return 'skip'
-    if '我不会' in t or '不知道' in t or '不会' in t:
+    if action == 'help':
         return 'give_up'
     if q.get('_book') == grade6_review.BOOK:
         if reading_items(q):
@@ -1822,7 +1824,8 @@ def answer(text):
     if poem_coach.supported(q):
         saved = s.get('followup') or ''
         run = json.loads(saved[5:]) if saved.startswith('poem:') else {}
-        out = poem_coach.practice(q,run,text,question_payload(q))
+        spoken = '再说一遍' if review_commands.is_repeat(text) else text
+        out = poem_coach.practice(q,run,spoken,question_payload(q))
         if out is not None:
             if not out['done']:
                 put_session(followup='poem:'+json.dumps(run,ensure_ascii=False))
@@ -1833,14 +1836,9 @@ def answer(text):
                 put_session(asked_n=s['asked_n']+1,good_n=s['good_n']+int(verdict=='good'))
             return dict(advance(out['say']+' '),graded_qid=q['qid'],verdict=verdict,first_answer='')
     if q.get('_book') == grade6_review.BOOK:
-        command = _norm(text)
-        if command in {'再说一遍', '没听清', '重复'}:
+        if review_commands.is_repeat(text):
             return dict(question_payload(q), ok=True,
                         say=s.get('followup') or speech_stem(q))
-        if command in {'下一题', '换一个', '跳过'}:
-            return advance('好，换一个。')
-        if command in {'不会', '我不会', '不知道', '我不知道'}:
-            return advance('好，这题先放一放。')
         return answer_grade6(q, text, s)
     try:
         v = evaluate_answer(q, text)
@@ -2061,30 +2059,22 @@ def debug_answer(q, run, text):
 
 
 def _graded_answer(q, run, text):
+    repeat = review_commands.is_repeat(text)
     if poem_coach.supported(q):
-        guided = poem_coach.practice(q,run,text,question_payload(q))
+        guided = poem_coach.practice(q,run,'再说一遍' if repeat else text,question_payload(q))
         if guided is not None:
             return guided
-    normalized = _norm(text)
     if q.get('_book') == grade6_review.BOOK:
-        if normalized in {'再说一遍', '没听清', '重复'}:
+        if repeat:
             return dict(question_payload(q), ok=True, say=run.get('followup') or speech_stem(q))
-        if normalized in {'下一题', '换一个', '跳过'}:
-            return {'ok': True, 'done': True, 'verdict': 'skipped', 'say': '好，这道题先到这里。'}
         verdict, feedback, needs_followup = grade6_feedback(q, text, run)
         if needs_followup:
             run.update(first_answer=text, followup=feedback)
         return dict(question_payload(q), ok=True, done=not needs_followup,
                     verdict=verdict, say=feedback, first_answer=run.get('first_answer') or '')
-    if any(cmd in normalized for cmd in ('再说一遍', '没听清', '重复')):
+    if repeat:
         return dict(question_payload(q), ok=True, say='好，再说一遍：' + speech_stem(q))
-    if normalized in ('下一题', '换一个', '跳过'):
-        return {'ok': True, 'done': True, 'verdict': 'skipped', 'say': '好，这道题先到这里。'}
-    if any(cmd in normalized for cmd in ('我不会', '不知道', '不会')):
-        verdict = 'weak'
-        run['attempt'] = 1
-    else:
-        verdict = judge(q, text)
+    verdict = judge(q, text)
     if verdict == 'good':
         return {'ok': True, 'done': True, 'verdict': 'assisted' if run.get('first_answer') else verdict,
                 'first_answer': run.get('first_answer', ''), 'say': '答对了。'}
