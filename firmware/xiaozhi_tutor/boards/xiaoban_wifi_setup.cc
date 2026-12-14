@@ -247,15 +247,14 @@ private:
         struct Row { const char* keys; int x, y, width, height; };
         // Each row uses the width of the circle available at its outer edge.
         static constexpr Row letters[] = {
-            {"qwertyuiop", 16, 4, 328, 43},
-            {"asdfghjkl", 15, 51, 330, 44},
-            {"zxcvbnm", 21, 99, 318, 44},
+            {"qwertyuiop", 17, 1, 328, 47},
+            {"asdfghjkl", 8, 51, 346, 48},
+            {"zxcvbnm", 25, 102, 312, 48},
         };
         static constexpr Row numbers_and_symbols[] = {
-            {"1234567890", 18, 0, 324, 38},
-            {"!@#$%^&*()-", 10, 41, 340, 38},
-            {"_+=[]{}\\|;:", 15, 82, 330, 38},
-            {"'\",.<>?/`~", 34, 123, 292, 38},
+            {"1234567890", 17, 1, 328, 47},
+            {"!@#$%&*", 8, 51, 346, 48},
+            {"-_.+?", 25, 102, 312, 48},
         };
         lv_obj_clean(keypad_);
         const auto rows = numeric_ ? std::span<const Row>{numbers_and_symbols} : std::span<const Row>{letters};
@@ -269,19 +268,19 @@ private:
             }
         }
         if (!numeric_) {
-            Button(keypad_, uppercase_ ? "小写" : "大写", 68, 174, 42, 25, [](lv_event_t* e) {
+            Button(keypad_, uppercase_ ? "小写" : "大写", 60, 154, 48, 40, [](lv_event_t* e) {
                 auto* self = Self(e);
                 self->uppercase_ = !self->uppercase_;
                 self->DrawKeys();
             }, this);
         }
-        Button(keypad_, numeric_ ? "英文字母" : "数字符号", numeric_ ? 92 : 115, 174, 72, 25, [](lv_event_t* e) {
+        Button(keypad_, numeric_ ? "英文字母" : "数字符号", numeric_ ? 60 : 112, 154, numeric_ ? 126 : 74, 40, [](lv_event_t* e) {
             auto* self = Self(e);
             self->numeric_ = !self->numeric_;
             self->DrawKeys();
         }, this);
-        Key(' ', numeric_ ? 170 : 192, 174, 43, 25);
-        Button(keypad_, "删除", numeric_ ? 218 : 240, 174, 43, 25, [](lv_event_t* e) {
+        Key(' ', 190, 154, 52, 40);
+        Button(keypad_, "删除", 246, 154, 54, 40, [](lv_event_t* e) {
             lv_textarea_delete_char(Self(e)->input_);
         }, this);
     }

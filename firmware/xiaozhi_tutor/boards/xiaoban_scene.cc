@@ -235,7 +235,7 @@ void XiaobanDisplay::BuildScene() {
     lv_obj_set_width(status_bar_, 192);
     lv_obj_set_style_bg_opa(status_bar_, LV_OPA_TRANSP, 0);
     lv_obj_set_style_text_color(status_bar_, lv_color_hex(kMuted), 0);
-    Visible(network_label_, false);
+    Visible(Display::network_label_, false);  // The drawer has its own network label.
     Visible(container_, false);
     lv_obj_move_foreground(low_battery_popup_);
 
