@@ -189,14 +189,14 @@ private:
 
     void Password(const char* message = "") {
         auto* parent = display_->CreateModal();
-        auto* title = Label(parent, reinterpret_cast<const char*>(selected_.ssid), 104, 52, 152, true);
+        auto* title = Label(parent, reinterpret_cast<const char*>(selected_.ssid), 130, 70, 100, true);
         lv_label_set_long_mode(title, LV_LABEL_LONG_DOT);
-        auto* back = Button(parent, LV_SYMBOL_LEFT, 63, 49, 36, 32, [](lv_event_t* e) {
+        auto* back = Button(parent, LV_SYMBOL_LEFT, 96, 69, 32, 27, [](lv_event_t* e) {
             auto* self = Self(e);
             lv_textarea_set_text(self->input_, "");
             self->Networks(std::move(self->networks_), true);
         }, this);
-        auto* connect = Button(parent, LV_SYMBOL_RIGHT, 261, 49, 36, 32, [](lv_event_t* e) {
+        auto* connect = Button(parent, LV_SYMBOL_RIGHT, 232, 69, 32, 27, [](lv_event_t* e) {
             Self(e)->Send(Action::Connect);
         }, this, true);
         for (auto* action : {back, connect}) {
@@ -204,8 +204,8 @@ private:
             lv_obj_set_style_text_font(lv_obj_get_child(action, 0), LV_FONT_DEFAULT, 0);
         }
         input_ = lv_textarea_create(parent);
-        lv_obj_set_pos(input_, 68, 82);
-        lv_obj_set_size(input_, 174, 28);
+        lv_obj_set_pos(input_, 77, 97);
+        lv_obj_set_size(input_, 158, 28);
         lv_obj_set_style_pad_ver(input_, 5, 0);
         lv_obj_set_style_text_font(input_, &font_puhui_16_4, LV_PART_TEXTAREA_PLACEHOLDER);
         lv_textarea_set_one_line(input_, true);
@@ -213,18 +213,18 @@ private:
         lv_textarea_set_password_mode(input_, true);
         lv_textarea_set_password_show_time(input_, 0);
         lv_textarea_set_max_length(input_, 64);
-        Button(parent, "显示", 248, 82, 43, 28, [](lv_event_t* e) {
+        Button(parent, "显示", 239, 97, 44, 28, [](lv_event_t* e) {
             auto* self = Self(e);
             const bool hide = !lv_textarea_get_password_mode(self->input_);
             lv_textarea_set_password_mode(self->input_, hide);
             lv_label_set_text(lv_obj_get_child(lv_event_get_current_target_obj(e), 0), hide ? "显示" : "隐藏");
         }, this);
-        status_ = Label(parent, message, 91, 28, 178);
+        status_ = Label(parent, message, 105, 43, 150);
         lv_obj_set_style_text_color(status_, lv_color_hex(0x7D4839), 0);
         lv_label_set_long_mode(status_, LV_LABEL_LONG_DOT);
         keypad_ = lv_obj_create(parent);
         lv_obj_remove_style_all(keypad_);
-        lv_obj_set_pos(keypad_, 0, 112);
+        lv_obj_set_pos(keypad_, 0, 127);
         lv_obj_set_size(keypad_, 360, 201);
         lv_obj_clear_flag(keypad_, LV_OBJ_FLAG_SCROLLABLE);
         DrawKeys();
@@ -245,16 +245,17 @@ private:
 
     void DrawKeys() {
         struct Row { const char* keys; int x, y, width, height; };
-        // Each row uses the width of the circle available at its outer edge.
+        // Keep all key corners within the estimated touch area (140 px radius).
         static constexpr Row letters[] = {
-            {"qwertyuiop", 17, 1, 328, 47},
-            {"asdfghjkl", 8, 51, 346, 48},
-            {"zxcvbnm", 25, 102, 312, 48},
+            {"qwertyuiop", 53, 0, 256, 41},
+            {"asdfghjkl", 47, 43, 268, 41},
+            {"zxcvbnm", 65, 86, 232, 41},
         };
         static constexpr Row numbers_and_symbols[] = {
-            {"1234567890", 17, 1, 328, 47},
-            {"!@#$%&*", 8, 51, 346, 48},
-            {"-_.+?", 25, 102, 312, 48},
+            {"12345", 53, 0, 256, 30},
+            {"67890", 53, 32, 256, 30},
+            {"!@#$%&", 49, 64, 264, 30},
+            {"*-_.+?", 65, 96, 232, 31},
         };
         lv_obj_clean(keypad_);
         const auto rows = numeric_ ? std::span<const Row>{numbers_and_symbols} : std::span<const Row>{letters};
@@ -268,19 +269,19 @@ private:
             }
         }
         if (!numeric_) {
-            Button(keypad_, uppercase_ ? "小写" : "大写", 60, 154, 48, 40, [](lv_event_t* e) {
+            Button(keypad_, uppercase_ ? "小写" : "大写", 92, 130, 41, 31, [](lv_event_t* e) {
                 auto* self = Self(e);
                 self->uppercase_ = !self->uppercase_;
                 self->DrawKeys();
             }, this);
         }
-        Button(keypad_, numeric_ ? "英文字母" : "数字符号", numeric_ ? 60 : 112, 154, numeric_ ? 126 : 74, 40, [](lv_event_t* e) {
+        Button(keypad_, numeric_ ? "ABC" : "123", numeric_ ? 92 : 136, 130, numeric_ ? 86 : 42, 31, [](lv_event_t* e) {
             auto* self = Self(e);
             self->numeric_ = !self->numeric_;
             self->DrawKeys();
         }, this);
-        Key(' ', 190, 154, 52, 40);
-        Button(keypad_, "删除", 246, 154, 54, 40, [](lv_event_t* e) {
+        Key(' ', 181, 130, 42, 31);
+        Button(keypad_, "删除", 226, 130, 42, 31, [](lv_event_t* e) {
             lv_textarea_delete_char(Self(e)->input_);
         }, this);
     }
