@@ -1,4 +1,5 @@
 #include "xiaoban_display.h"
+#include <algorithm>
 
 #include <esp_log.h>
 #include <esp_sleep.h>
@@ -22,6 +23,24 @@ XiaobanDisplay::XiaobanDisplay(esp_lcd_panel_io_handle_t panel_io, esp_lcd_panel
     : SpiLcdDisplay(panel_io, panel, width, height, offset_x, offset_y,
                     mirror_x, mirror_y, swap_xy, fonts) {
     if (display_ && Lock(3000)) {
+#if DISPLAY_ROTATE_180
+        static_assert(!DISPLAY_MIRROR_X && !DISPLAY_MIRROR_Y && !DISPLAY_SWAP_XY);
+        static_assert(LV_DRAW_BUF_STRIDE_ALIGN <= 2);
+        lv_display_set_user_data(display_, panel_);
+        lv_display_set_flush_cb(display_, [](lv_display_t* disp, const lv_area_t* area, uint8_t* pixels) {
+            auto lcd = static_cast<esp_lcd_panel_handle_t>(lv_display_get_user_data(disp));
+            // Packed RGB565: reversing the bytes rotates the tile and performs
+            // the SPI byte swap in one pass. The port still owns DMA completion.
+            std::reverse(pixels, pixels + 2 * lv_area_get_size(area));
+            if (esp_lcd_panel_draw_bitmap(lcd, DISPLAY_WIDTH - 1 - area->x2,
+                    DISPLAY_HEIGHT - 1 - area->y2, DISPLAY_WIDTH - area->x1,
+                    DISPLAY_HEIGHT - area->y1, pixels) != ESP_OK) {
+                ESP_LOGE(TAG, "LCD tile transfer failed");
+                lv_display_flush_ready(disp);
+            }
+        });
+        ESP_LOGI(TAG, "Software rotation 180, native panel orientation");
+#endif
         BuildScene();
         BuildDrawer();
         Unlock();
@@ -163,7 +182,6 @@ void XiaobanDisplay::IndevRead(lv_indev_t* indev, lv_indev_data_t* data) {
     // CST816 抬手时没有坐标，使用最后一次按下的采样计算滑动方向。
     bool pressed = self->touch_->Read(&self->last_x_, &self->last_y_);
     if (pressed && DISPLAY_ROTATE_180) {
-        // 圆屏旋转 180 度后，触摸坐标也要同步翻转。
         self->last_x_ = self->width_ - 1 - self->last_x_;
         self->last_y_ = self->height_ - 1 - self->last_y_;
     }

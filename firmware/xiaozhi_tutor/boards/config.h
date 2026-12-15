@@ -21,10 +21,10 @@
 
 #define DISPLAY_WIDTH       360
 #define DISPLAY_HEIGHT      360
-/* 屏幕倒装：显示与触摸同时旋转 180 度 */
+// Rotate the RGB565 tiles and touch samples in software. Keep ST77916 in native mode.
 #define DISPLAY_ROTATE_180  1
-#define DISPLAY_MIRROR_X    (DISPLAY_ROTATE_180 != 0)
-#define DISPLAY_MIRROR_Y    (DISPLAY_ROTATE_180 != 0)
+#define DISPLAY_MIRROR_X    false
+#define DISPLAY_MIRROR_Y    false
 #define DISPLAY_SWAP_XY     false
 #define DISPLAY_OFFSET_X    0
 #define DISPLAY_OFFSET_Y    0
