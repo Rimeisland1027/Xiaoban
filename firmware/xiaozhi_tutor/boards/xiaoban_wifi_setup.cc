@@ -16,6 +16,7 @@
 #include <freertos/FreeRTOS.h>
 #include <freertos/event_groups.h>
 #include <freertos/queue.h>
+#include <mbedtls/platform_util.h>
 #include <nvs.h>
 #include <ssid_manager.h>
 
@@ -28,12 +29,15 @@ using XiaobanModal::Label;
 
 enum class Action { Scan, Connect, Back };
 struct Command {
-    Action action;
     char ssid[33];
     char password[65];
     uint8_t bssid[6];
     uint8_t channel;
     wifi_auth_mode_t auth;
+
+    void ClearPassword() {
+        mbedtls_platform_zeroize(password, sizeof(password));
+    }
 };
 
 constexpr EventBits_t kAddress = BIT0;
@@ -75,7 +79,9 @@ Connection Connect(const Command& cmd, EventGroupHandle_t events) {
     config.sta.sae_pwe_h2e = WPA3_SAE_PWE_BOTH;
 
     xEventGroupClearBits(events, kAddress | kDisconnected);
-    if (esp_wifi_set_config(WIFI_IF_STA, &config) != ESP_OK || esp_wifi_connect() != ESP_OK) {
+    const auto configured = esp_wifi_set_config(WIFI_IF_STA, &config);
+    mbedtls_platform_zeroize(config.sta.password, sizeof(config.sta.password));
+    if (configured != ESP_OK || esp_wifi_connect() != ESP_OK) {
         return Connection::Rejected;
     }
     const auto result = xEventGroupWaitBits(events, kAddress | kDisconnected, pdTRUE,
@@ -93,8 +99,8 @@ Connection Connect(const Command& cmd, EventGroupHandle_t events) {
 
 class SetupScreen {
 public:
-    SetupScreen(XiaobanDisplay* display, QueueHandle_t queue)
-        : display_(display), queue_(queue), saved_(XiaobanWifiSetup::HasSavedNetwork()) {}
+    SetupScreen(XiaobanDisplay* display, QueueHandle_t queue, Command& command)
+        : display_(display), queue_(queue), command_(command), saved_(XiaobanWifiSetup::HasSavedNetwork()) {}
 
     void Busy(const char* text) {
         auto* parent = display_->CreateModal();
@@ -110,8 +116,9 @@ public:
               networks_.empty() ? "没有找到可连接的网络" : "选择附近的 2.4 GHz 网络", 42, 79, 276);
         auto* list = lv_obj_create(parent);
         lv_obj_remove_style_all(list);
-        lv_obj_set_pos(list, 44, 104);
-        lv_obj_set_size(list, 272, 163);
+        // The touch sensor covers less than the visible circle, including at the bottom.
+        lv_obj_set_pos(list, 68, 104);
+        lv_obj_set_size(list, 224, 156);
         lv_obj_set_layout(list, LV_LAYOUT_FLEX);
         lv_obj_set_flex_flow(list, LV_FLEX_FLOW_COLUMN);
         lv_obj_set_style_pad_row(list, 5, 0);
@@ -120,7 +127,7 @@ public:
         for (auto& ap : networks_) {
             std::string name(reinterpret_cast<const char*>(ap.ssid));
             name += ap.authmode == WIFI_AUTH_OPEN ? "  (开放)" : "";
-            auto* button = Button(list, name.c_str(), 0, 0, 263, 38, [](lv_event_t* e) {
+            auto* button = Button(list, name.c_str(), 0, 0, 216, 38, [](lv_event_t* e) {
                 auto* self = Self(e);
                 const auto index = lv_obj_get_index(lv_event_get_current_target_obj(e));
                 self->selected_ = self->networks_.at(index);
@@ -133,15 +140,15 @@ public:
             }, this);
             auto* label = lv_obj_get_child(button, 0);
             lv_obj_set_style_text_font(label, &font_puhui_16_4, 0);
-            lv_obj_set_width(label, 246);
+            lv_obj_set_width(label, 202);
             lv_obj_set_style_text_align(label, LV_TEXT_ALIGN_CENTER, 0);
             lv_label_set_long_mode(label, LV_LABEL_LONG_DOT);
         }
-        Button(parent, "重新扫描", saved_ ? 90 : 125, 280, 110, 36, [](lv_event_t* e) {
+        Button(parent, "重新扫描", saved_ ? 104 : 125, 264, saved_ ? 88 : 110, 32, [](lv_event_t* e) {
             Self(e)->Send(Action::Scan);
         }, this, true);
         if (saved_) {
-            Button(parent, "返回", 207, 280, 64, 36, [](lv_event_t* e) {
+            Button(parent, "返回", 196, 264, 60, 32, [](lv_event_t* e) {
                 Self(e)->Send(Action::Back);
             }, this);
         }
@@ -149,12 +156,13 @@ public:
 
     void Retry(Connection result) {
         const char* error = result == Connection::Rejected
-            ? "连接失败，请检查密码" : "未取得地址，请重试";
+            ? "连接失败，请重试" : "连接超时，请重试";
         if (selected_.authmode == WIFI_AUTH_OPEN) {
             Networks(std::move(networks_), true, error);
             return;
         }
-        Password(error);
+        Password(error, command_.password);
+        command_.ClearPassword();
     }
 
 private:
@@ -163,14 +171,14 @@ private:
     }
 
     void Send(Action action) {
-        Command command{};
-        command.action = action;
+        // Only the action crosses the queue. Busy() removes the form before LVGL
+        // unlocks, so the worker owns the single command until it restores the UI.
         if (action == Action::Connect) {
-            memcpy(command.ssid, selected_.ssid, sizeof(command.ssid));
-            memcpy(command.bssid, selected_.bssid, sizeof(command.bssid));
-            command.channel = selected_.primary;
-            command.auth = selected_.authmode;
-            if (command.auth != WIFI_AUTH_OPEN) {
+            memcpy(command_.ssid, selected_.ssid, sizeof(command_.ssid));
+            memcpy(command_.bssid, selected_.bssid, sizeof(command_.bssid));
+            command_.channel = selected_.primary;
+            command_.auth = selected_.authmode;
+            if (command_.auth != WIFI_AUTH_OPEN) {
                 const char* value = lv_textarea_get_text(input_);
                 const size_t length = strlen(value);
                 if (length < 8 || length > 64 || (length == 64 &&
@@ -178,16 +186,20 @@ private:
                     lv_label_set_text(status_, "检查密码长度或格式");
                     return;
                 }
-                memcpy(command.password, value, length);
-                lv_textarea_set_text(input_, "");
+                memcpy(command_.password, value, length + 1);
             }
         }
-        if (xQueueSend(queue_, &command, 0) == pdTRUE) {
+        if (xQueueSend(queue_, &action, 0) == pdTRUE) {
+            if (action == Action::Connect && selected_.authmode != WIFI_AUTH_OPEN) {
+                lv_textarea_set_text(input_, "");
+            }
             Busy(action == Action::Connect ? "正在连接…" : action == Action::Scan ? "正在扫描…" : "正在返回…");
+        } else {
+            command_.ClearPassword();
         }
     }
 
-    void Password(const char* message = "") {
+    void Password(const char* message = "", const char* retry_password = nullptr) {
         auto* parent = display_->CreateModal();
         auto* title = Label(parent, reinterpret_cast<const char*>(selected_.ssid), 130, 70, 100, true);
         lv_label_set_long_mode(title, LV_LABEL_LONG_DOT);
@@ -213,6 +225,11 @@ private:
         lv_textarea_set_password_mode(input_, true);
         lv_textarea_set_password_show_time(input_, 0);
         lv_textarea_set_max_length(input_, 64);
+        if (retry_password) {
+            // Restore only for this AP, masked even if the old form was showing it.
+            lv_textarea_set_text(input_, retry_password);
+            lv_textarea_set_cursor_pos(input_, LV_TEXTAREA_CURSOR_LAST);
+        }
         Button(parent, "显示", 239, 97, 44, 28, [](lv_event_t* e) {
             auto* self = Self(e);
             const bool hide = !lv_textarea_get_password_mode(self->input_);
@@ -282,12 +299,15 @@ private:
         }, this);
         Key(' ', 181, 130, 42, 31);
         Button(keypad_, "删除", 226, 130, 42, 31, [](lv_event_t* e) {
-            lv_textarea_delete_char(Self(e)->input_);
+            auto* self = Self(e);
+            lv_textarea_delete_char(self->input_);
+            lv_label_set_text(self->status_, "");
         }, this);
     }
 
     XiaobanDisplay* display_;
     QueueHandle_t queue_;
+    Command& command_;
     bool saved_;
     std::vector<wifi_ap_record_t> networks_;
     wifi_ap_record_t selected_{};
@@ -336,10 +356,11 @@ bool XiaobanWifiSetup::HasSavedNetwork() {
 }
 
 void XiaobanWifiSetup::Run(XiaobanDisplay* display) {
-    auto queue = xQueueCreate(1, sizeof(Command));
+    auto queue = xQueueCreate(1, sizeof(Action));
     auto events = xEventGroupCreate();
     ESP_ERROR_CHECK(queue && events ? ESP_OK : ESP_ERR_NO_MEM);
-    SetupScreen screen(display, queue);
+    Command command{};
+    SetupScreen screen(display, queue, command);
     lvgl_port_lock(0);
     screen.Busy("正在扫描…");
     lvgl_port_unlock();
@@ -361,12 +382,12 @@ void XiaobanWifiSetup::Run(XiaobanDisplay* display) {
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_STA));
     ESP_ERROR_CHECK(esp_wifi_start());
 
-    Command command{Action::Scan};
+    Action action = Action::Scan;
     for (;;) {
-        if (command.action == Action::Back) {
+        if (action == Action::Back) {
             esp_restart();
         }
-        if (command.action == Action::Scan) {
+        if (action == Action::Scan) {
             bool success;
             auto networks = Scan(success);
             lvgl_port_lock(0);
@@ -377,6 +398,7 @@ void XiaobanWifiSetup::Run(XiaobanDisplay* display) {
             if (result == Connection::Connected) {
                 auto& manager = SsidManager::GetInstance();
                 manager.AddSsid(command.ssid, command.password);
+                command.ClearPassword();
                 const auto& saved = manager.GetSsidList();
                 const auto chosen = std::find_if(saved.begin(), saved.end(), [&command](const auto& entry) {
                     return entry.ssid == command.ssid;
@@ -394,6 +416,6 @@ void XiaobanWifiSetup::Run(XiaobanDisplay* display) {
             screen.Retry(result);
             lvgl_port_unlock();
         }
-        xQueueReceive(queue, &command, portMAX_DELAY);
+        xQueueReceive(queue, &action, portMAX_DELAY);
     }
 }

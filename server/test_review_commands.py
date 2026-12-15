@@ -5,6 +5,55 @@ import xiaoban_service as s
 import knowledge_store as store
 from review_commands import command
 
+
+class AnswerBoundaries(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        s.load_kb()
+
+    def test_bank_answers_are_not_voice_commands(self):
+        self.assertTrue(s._qindex)
+        for qid, q in s._qindex.items():
+            answer = q.get('answer')
+            if isinstance(answer, str) and answer.strip():
+                self.assertFalse(command(answer) or s.review_commands.is_repeat(answer), qid)
+
+    def test_reference_answers_reach_the_grader(self):
+        # Two answers contain “不会”; the third describes avoiding repeated errors.
+        for key in ('YW3S-V2-C064', 'YW3S-V2-C091', 'YW3S-V2-S025'):
+            q = s._qindex[key]
+            text = q['answer']
+            with self.subTest(key=key), patch.object(s.rubric_eval, 'evaluate', return_value='good') as grade:
+                self.assertEqual(s.evaluate_answer(q, text), 'good')
+                out = s.debug_answer(q, {'attempt': 0}, text)
+                self.assertEqual(out['verdict'], 'good')
+                self.assertEqual([args.args[1] for args in grade.call_args_list], [text, text])
+
+    def test_command_fragments_do_not_end_a_turn(self):
+        q = s._qindex['YW3S-V2-C091']
+        with patch.object(s, 'judge', return_value='good'):
+            for text in ('我不知道他为什么走了。', '可以换一个角度看山。', '下一题也是这个道理。',
+                         '他没听清老师的问题。', '我让他再说一遍。'):
+                self.assertEqual(s.evaluate_answer(q, text), 'good', text)
+                self.assertEqual(s.debug_answer(q, {'attempt': 0}, text)['verdict'], 'good', text)
+
+    def test_explicit_controls_never_grade(self):
+        q = s._qindex['YW3S-V2-C091']
+        with patch.object(s, 'judge', side_effect=AssertionError('unexpected grading')), \
+                patch.object(s, 'question_payload', return_value={}):
+            for text in ('再说一遍', '重复', '小伴，请重复一下题目。', '我没听清，请再说一遍吧。',
+                         '你能再说一遍吗？', '刚才我没听清。'):
+                self.assertEqual(s.evaluate_answer(q, text), 'repeat', text)
+                run = {'attempt': 0}
+                self.assertIn('再说一遍', s.debug_answer(q, run, text)['say'])
+                self.assertEqual(run, {'attempt': 0})
+            self.assertEqual(s.debug_answer(q, {'attempt': 0}, '下一题')['verdict'], 'skipped')
+            for text in ('我不会', '这题我不知道'):
+                run = {'attempt': 0}
+                self.assertFalse(s.debug_answer(q, run, text)['done'])
+                self.assertIn('help_prompt', run)
+
+
 class Commands(unittest.TestCase):
     def setUp(self):
         self.c=prog.Progress()

@@ -158,8 +158,8 @@ class Handler(BaseHTTPRequestHandler):
             if value:
                 req.add_header(key, value)
         try:
-            opener = LOCAL_OPENER.open if base else urllib.request.urlopen
-            with opener(req, timeout=5 if base else 30) as resp:
+            # Local grading and display traffic must not leave through a system proxy.
+            with LOCAL_OPENER.open(req, timeout=5 if base else 30) as resp:
                 data = resp.read()
                 ctype = resp.headers.get("Content-Type", "application/octet-stream")
                 if rest == "/api/display.json" and resp.status == 200:

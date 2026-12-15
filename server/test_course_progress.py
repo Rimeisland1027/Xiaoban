@@ -86,6 +86,26 @@ class Progress(TestCase):
         self.call('pause',session_id=q['session_id'])
         self.assertEqual(self.call('daily',action='start')['attempt_id'],q['attempt_id'])
 
+    def test_web_book_change_protects_active_and_paused_daily(self):
+        self.call('single-start',run_id='bad',qid='YW6X-L01-R1')
+        self.call('single-answer',run_id='bad',text='错',verdict='wrong')
+        self.time.return_value += 600001
+        first = self.call('daily', action='start')
+        offer = self.call('daily', action='preview')['offer']
+        six = self.pick.return_value
+        self.pick.return_value = (('YW-G3S-U1-L01',1),None)
+        self.assertIsNone(self.a.call('/device/session',self.a.device)[1]['session'])
+        self.assertNotIn('offer', self.call('daily', action='preview'))
+        self.assertNotIn('session_id', self.call('daily', action='start', offer=offer))
+        old = {k:first[k] for k in ('session_id','qid','attempt_id')}
+        self.assertEqual(self.a.call('/device/answer',self.a.device,dict(old,text='小贩 恰好'))[0],409)
+        self.assertEqual(self.a.call('/device/question',self.a.device,dict(session_id=first['session_id']))[0],409)
+        self.call('pause',session_id=first['session_id'])
+        self.assertNotIn('session_id', self.call('daily',action='start'))
+        self.assertNotIn('offer', self.call('daily',action='preview'))
+        self.pick.return_value = six
+        self.assertEqual(self.call('daily',action='start')['attempt_id'],first['attempt_id'])
+
     def test_consolidate(self):
         first=self.start()
         with patch.object(tutor,'debug_answer',return_value=dict(done=True,verdict='wrong',say='再练。')):
@@ -106,7 +126,7 @@ class Progress(TestCase):
         flow=SimpleNamespace(re=__import__('re'),TUTOR_WORDS=['开始复习'],WAKE_WORDS=['小伴'],_speak=AsyncMock())
         async def run():
             conn=SimpleNamespace()
-            for phrase in ('开始复习','跳过'):
+            for phrase in ('开始复习','跳过旧题，直接复习新课','跳过'):
                 self.assertTrue(await voice.handle(conn,phrase,flow))
             expected=conn.kg_turn
             self.assertTrue(await voice.handle(conn,'退出复习',flow))

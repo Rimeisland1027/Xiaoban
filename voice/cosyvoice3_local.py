@@ -18,6 +18,46 @@ from core.providers.tts.base import TTSProviderBase, MarkdownCleaner, SentenceTy
 
 _inference = threading.Lock()
 
+# CosyVoice sends mono 24 kHz signed 16-bit PCM. Only live HTTP streams
+# start with two 60 ms blocks of digital silence. Keep downloaded WAVs and
+# approved recordings unchanged, including any leading pause in those clips.
+_BYTES_MS = 48
+_HTTP_BLOCK = 60 * _BYTES_MS
+_ZERO_BLOCK = bytes(_HTTP_BLOCK)
+_LEAD_MARGIN = 75 * _BYTES_MS
+_LEAD_LIMIT = 420 * _BYTES_MS
+_WINDOW = 5 * _BYTES_MS
+
+
+def _shorten_lead(blocks):
+    """Remove only the quiet onset of a live utterance; never gate inside speech."""
+    blocks = iter(blocks)
+    first = next(blocks, None)
+    if first is None:
+        return
+    if first != _ZERO_BLOCK:
+        yield first
+        yield from blocks
+        return
+    second = next(blocks, None)
+    if second != _ZERO_BLOCK:
+        yield first
+        if second is not None:
+            yield second
+        yield from blocks
+        return
+    head = bytearray(first + second)
+    for block in blocks:
+        for pos in range(0, len(block), _WINDOW):
+            frame = block[pos:pos + _WINDOW]
+            # Stop at the first signal above -60 dBFS, even for a weak consonant.
+            if len(head) >= _LEAD_LIMIT or audioop.max(frame, 2) > 32:
+                yield bytes(head[-_LEAD_MARGIN:]) + block[pos:]
+                yield from blocks
+                return
+            head.extend(frame)
+    yield bytes(head)
+
 
 class TTSProvider(TTSProviderBase):
     def __init__(self, config, delete_audio_file):
@@ -75,12 +115,12 @@ class TTSProvider(TTSProviderBase):
         req = Request(self.endpoint, json.dumps(body, ensure_ascii=False).encode("utf-8"),
                       {"Content-Type": "application/json"})
         with build_opener(ProxyHandler({})).open(req, timeout=25) as response:
-            block = response.read(2880)
+            block = response.read(_HTTP_BLOCK)
             if not block or block.startswith(b"RIFF"):
                 raise ValueError("Expected raw PCM from CosyVoice3")
             while block:
                 yield block
-                block = response.read(2880)
+                block = response.read(_HTTP_BLOCK)
 
     def pcm(self, text, speaker=None):
         if reviewAudio is not None and (not speaker or speaker == "xiaoban_v1"):
@@ -112,6 +152,9 @@ class TTSProvider(TTSProviderBase):
         finally:
             _inference.release()
 
+    def stream_pcm(self, text, speaker=None):
+        return _shorten_lead(self.pcm(text, speaker))
+
     def wav(self, text, speaker=None):
         output = io.BytesIO()
         with wave.open(output, "wb") as dest:
@@ -120,7 +163,7 @@ class TTSProvider(TTSProviderBase):
                 dest.writeframesraw(block)
         return output.getvalue()
 
-    async def sixth_grade_audio(self, text, answer_mode):
+    def sixth_grade_params(self, text, answer_mode):
         names = {"Chen Jie": "陈洁", "Mike": "迈克", "Sarah": "萨拉", "John": "约翰"}
         sections = re.split(r'(“[^”]*”|‘[^’]*’|"[^"]*")', text)
         for index in range(0, len(sections), 2):
@@ -132,6 +175,10 @@ class TTSProvider(TTSProviderBase):
         text = re.sub(r"，{2,}", "，", text)
         bilingual = answer_mode == "english" or re.search(r"[A-Za-z]", text)
         speaker = "xiaoban_bilingual_v1" if bilingual else "xiaoban_v1"
+        return text, speaker
+
+    async def sixth_grade_audio(self, text, answer_mode):
+        text, speaker = self.sixth_grade_params(text, answer_mode)
         return await asyncio.to_thread(self.wav, text, speaker)
 
     async def text_to_speak(self, text, output_file):
@@ -146,7 +193,14 @@ class TTSProvider(TTSProviderBase):
         state = None
         first = True
         sid = getattr(self, "current_sentence_id", None)
-        for block in self.pcm(MarkdownCleaner.clean_markdown(text)):
+        spoken = MarkdownCleaner.clean_markdown(text)
+        # One mixed-voice inference retains the English words and the return
+        # to Chinese. Choose the speaker anew for each conversational segment.
+        mixed = re.search(r"[A-Za-z]", spoken) and re.search(r"[\u3400-\u9fff]", spoken)
+        speaker = None
+        if mixed and not (reviewAudio and reviewAudio.fixed_key(spoken)):
+            speaker = "xiaoban_bilingual_v1"
+        for block in self.stream_pcm(spoken, speaker):
             if self.conn.client_abort or self.conn.stop_event.is_set():
                 return
             if first:

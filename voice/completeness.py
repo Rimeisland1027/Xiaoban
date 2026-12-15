@@ -1,11 +1,8 @@
 # -*- coding: utf-8 -*-
 """判断孩子「是不是还没说完」。
 
-只服务英语整句口答：VAD 在句中停顿处触发一次探测，把已收到的半句话转成文本，
-由这里判断这句话够不够像一个答完的句子。拿不准一律算「没说完」，宁可多等，
-不要抢话——多等的代价由硬上限兜底。
-
-纯本地、零网络、零模型：判完只需微秒级，塞得进 1.2 秒的停顿窗口。
+在停顿时先试转写。这里只判断长度、要点和是否在续说，不参与判分。
+不完整时保留原等待上限，续说会由 VAD 取消提前结束。
 """
 
 import re
@@ -67,36 +64,75 @@ def strip_command(text, policy):
     return text, False
 
 
+_CONTROL = re.compile(
+    r'(?:小伴)?(?:请)?(?:这道题|这题|这一题|这首诗)?(?:我)?(?:也|还是|真的)?'
+    r'(?:先跳过|跳过|下一题|下一道题|换一个|已经会了|不会(?:做|背|被|读|答)?|不知道|'
+    r'暂停复习|退出复习|结束复习|再说一遍|没听清|重复|从头开始(?:复习)?|'
+    r'(?:先跳过)?(?:待会儿?|等会儿?|一会儿?|稍后|晚点|最后)再(?:做|答|背|练))吧?'
+)
+_RECITE_CONTROL = re.compile(
+    r'(?:小伴)?(?:这首诗?|这句)?(?:我)?(?:也|还是|完全|真的)?'
+    r'(?:忘记了|忘了|背不出来|背不下去|想不起来|给我一点提示|提示一下|提示|跟读|'
+    r'教我背|教教我|带我背|太难了|好难|不想背了|先不背了|会了|自己背|试试|再读一遍|换一首)吧?'
+)
+
+
 def turn_complete(text, p):
     raw, submit = strip_command(text, p)
     if submit:
         return True, "submit"
     clean = raw.strip().rstrip("。！？!?. ")
-    if re.fullmatch(r'(?:这道题|这题|这一题)?(?:我)?(?:先跳过|跳过|下一题|已经会了|不会|不会做|(?:待会儿?|等会儿?|稍后|晚点|最后)再(?:做|答|背|练))吧?', re.sub(r'[，,\s]', '', clean)):
-        return True, "submit"
-    # Return early without stripping the request from the transcript.
-    if p['kind']=='recite' and re.search(
-        r'不会|不知道|忘了|忘记了|背不|想不起|提示|跟读|教我|教教我|带我|太难|好难|不想背|先不背|'
-        r'^(?:我会了|我自己背|我试试|再读一遍|再说一遍|跳过|下一题|换一首|暂停复习|结束复习|退出复习)$',
-        clean
-    ):
-        return True, "submit"
-    if not clean or clean.endswith(tuple(p['more']) + ("，", ",", "：")):
+    if not clean or clean.endswith(("，", ",", "：", ":", "、", "…")):
         return False, "continuation"
+    compact = re.sub(r'[，,\s]', '', clean)
+    # “不会，是船在向前走……” starts with a negative answer, not a help request.
+    if compact == '不会' and p['reason']:
+        return False, 'reason'
+    # Keep the command itself in the transcript, never match a fragment of a reply.
+    if _CONTROL.fullmatch(compact) or p['kind']=='recite' and _RECITE_CONTROL.fullmatch(compact):
+        return True, "submit"
+    if p['kind'] in ('reading','single'):
+        # Readings can themselves be discourse markers, e.g. “还有”.
+        return len(re.findall('[一-龥]', clean)) >= (p['chars'] or 1), 'length'
+    if p['kind']=='choice' and not p['reason'] and not p['points'] and clean in ('对','不对','错','是','不是'):
+        return True,'choice'
+    if (clean.endswith(tuple(p['more']) + ('等一下','想一想','想想','没说完','说错了','还有一个','我的答案是',
+                  '我觉得','我认为','我选','依据是','理由是','就是说','比如','接着','和','或者','嗯','呃'))
+            or re.fullmatch(r'(?:[嗯啊呃额唔哦]+|这个|那个|就是|应该是|我想|让我想一想)',compact)):
+        return False, 'continuation'
     if p['kind']=='english':
         return answer_looks_complete(raw, 'english')
     if p['chars']:
-        return len(re.findall('[一-龥]', clean)) >= p['chars'], 'length'
-    if p['reason'] and not re.search('因为|所以|由于|说明|看出|表明|理由|[，。；,].{3}',clean):
-        return False, 'reason'
+        return len(re.findall('[一-龥]', re.sub('[嗯呃额唔]','',clean))) >= p['chars'], 'length'
+    if p['reason']:
+        # A quoted line can contain several clauses but still lack the reason
+        # explicitly requested after a choice.
+        explained = re.search('因为|所以|由于|说明|看出|表明|理由|依据|表达了|体现|写出了',clean)
+        if not explained and (p['kind']=='choice' or not re.search('[，。；,].{3}',clean)):
+            return False, 'reason'
     if p['points']:
         if p['kind']=='math':
             return len(re.findall(r'\d+(?:\.\d+)?|[一二三四五六七八九十百千万零两]+',clean))>=p['points'],'numbers'
         items=[]
-        for part in re.split('然后|接下来|最后|还有|[、，,；。;]',clean):
+        for part in re.split('然后|接下来|最后|还有|以及|和|[、，,；。;]',clean):
+            if not part or re.fullmatch('嗯+|呃+|首先|先是|接着|第二个|第三个',part):
+                continue
             if part.startswith(('不对','说错了','改成')):
                 if items: items.pop()
                 part=re.sub('^(不对|说错了|改成)','',part)
             if len(part)>1 and part not in items: items.append(part)
         return len(items)>=p['points'], 'points'
+    if p['kind']=='math' and re.search(r'(?:加|减|乘以?|除以?|等于|点|分之|负|[+=×÷-])$',clean):
+        return False,'continuation'
+    if p['kind']=='open' and len(compact)<3:
+        return False,'short'
     return True,'pause'
+
+
+def silence_deadline(policy, done, reason):
+    """Milliseconds since last voice, including time spent transcribing."""
+    if done:
+        return policy['check'] + (0 if reason=='submit' else policy['grace'])
+    if reason=='short':
+        return policy['quiet']
+    return policy['quiet'] + (2000 if reason=='reason' else policy['extra'])

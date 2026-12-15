@@ -188,7 +188,7 @@ async def _invite(conn, path, flow):
             return False
         await _badge(conn, "继续复习" if plan.get("resume") else
                      (f"待复习 {plan['due']} 项" if plan['due'] else "今日新课"))
-        if not await flow._speak(conn, "你好！"+plan["invite"], plan["invite"]):
+        if not await flow._speak(conn, "你好！"+plan["invite"], plan["invite"], review=plan):
             await _badge(conn, "")
             return False
         now = time.monotonic()
@@ -214,6 +214,8 @@ async def handle(conn, text, flow):
     explicit = again and ('复习' in command or '第一题' in command or '这课' in command or '这节课' in command)
     daily = command in ("开始今日复习","今日复习","开始今天的复习","今天复习什么","今天我要复习什么","今天要复习什么")
     mode = {"只学新课":"new","复习错题":"wrong","开始复习":"mixed","继续复习":"mixed"}.get(command)
+    if re.fullmatch(r'(?:我想|我要|我们|请|那就)?(?:先)?(?:跳过(?:这些|这些个)?旧题(?:复习)?(?:(?:直接|再|然后)?(?:进入|开始|复习|学|练)新课(?:复习)?)?|(?:直接|开始)(?:复习|学|练)?新课)', command):
+        mode = "new"
     yes = command in ("好","好的","好啊","好呀","可以","开始","是","是的","对","对的","确认","行","来","嗯","要")
     no = command in ("不了","不要","不","不用","不用了","不想","等会儿","等一下","等会","稍后","晚点","先不复习","不复习","下次","取消","结束复习","退出复习","暂停复习")
     resume = command in ("继续","接着练","接着来","继续练","继续复习","从上次开始","接着复习","开始复习")
@@ -265,6 +267,8 @@ async def handle(conn, text, flow):
                            else "好，想练的时候，跟我说开始今日复习。")
                 await flow._speak(conn,message)
                 return True
+            elif mode=="new" and pending[0].startswith("course:"):
+                offer=pending[0]
             elif not daily and not mode and command not in flow.TUTOR_WORDS and command!='结束上次复习':
                 if re.search('讲.*故事|听.*故事|聊聊天|聊天|天气|听歌|音乐|几点|笑话',command):
                     return False
@@ -301,7 +305,7 @@ async def handle(conn, text, flow):
                 if offer:
                     data['offer']=offer
                 result=await call('/course',data)
-                await flow._speak(conn,result.get('say') or '请先在网页上选择课时。')
+                await flow._speak(conn,result.get('say') or '请先在网页上选择课时。',review=result)
                 if result.get('offer'):
                     conn.restart_offer=(result['offer'],time.monotonic()+45)
                 return True
@@ -312,7 +316,7 @@ async def handle(conn, text, flow):
                     mode = None
             course_offer = offer and offer.startswith("course:")
             if (mode and not offer and stage != "confirm") or course_offer:
-                data = {"mode":"restart" if restart else "mixed","offer":offer} if course_offer else {"mode":mode}
+                data = {"mode":"restart" if restart else mode or "mixed","offer":offer} if course_offer else {"mode":mode}
                 out = await call("/course", data)
                 if out.get("unselected") and (restart or course_offer):
                     await flow._speak(conn,"选课已变化，请先在网页上选择课时。")
@@ -415,7 +419,7 @@ async def handle(conn, text, flow):
             elif conn.kg_sid.startswith("daily-"):
                 await _badge(conn, "本轮完成" if out.get("done") else f"今日复习 {out['index']}/{out['total']}")
             await flow._speak(conn, out["say"], shown,
-                              split_feedback=bool(previous and previous != conn.tutor_qid))
+                              split_feedback=bool(previous and previous != conn.tutor_qid),review=out)
             if out.get("done"):
                 await conn.close()
         except urllib.error.HTTPError as exc:

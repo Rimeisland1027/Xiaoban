@@ -25,6 +25,11 @@ except ImportError:
     # Older bundles can still use live synthesis.
     reviewAudio = None
 
+try:
+    from core.handle import reviewSpeed
+except ImportError:
+    reviewSpeed = None
+
 TAG = __name__
 BASE = "http://127.0.0.1:8092/api"
 
@@ -98,7 +103,7 @@ def _audio_file(folder, text):
     return data if data.startswith(b"RIFF") and data[8:12] == b"WAVE" and len(data)>44 else None
 
 
-async def _synthesize(conn, text, timeout):
+async def _lookup(conn, text):
     if reviewAudio is not None:
         started = time.perf_counter()
         audio = await asyncio.to_thread(reviewAudio.recording, text)
@@ -111,6 +116,20 @@ async def _synthesize(conn, text, timeout):
     cached = await asyncio.to_thread(_hint_audio,text) if text.startswith("正确的读音是：") else None
     if not cached and len(text)<150:
         cached = await asyncio.to_thread(_audio_file, _POEM_DIR, text)
+    if cached:
+        return cached
+    tts = getattr(conn, "tts", None)
+    row = getattr(tts, "index", {}).get(getattr(conn,"tutor_qid",None))
+    if row and text in (row.get("original_spoken_text"),row.get("raw_stem"),row.get("spoken_text")):
+        try:
+            return await asyncio.to_thread((tts.questions/row["file"]).read_bytes)
+        except (OSError, KeyError, AttributeError):
+            pass
+    return None
+
+
+async def _synthesize(conn, text, timeout):
+    cached = await _lookup(conn,text)
     if cached:
         return cached
     started = time.perf_counter()
@@ -172,8 +191,62 @@ def _review_caption(qid, display_text, text):
     return shown
 
 
-async def _speak(conn, text, display_text=None, *, synthesis_timeout=30, split_feedback=False):
-    """Play both parts in one TTS session, with the next prompt prepared in parallel."""
+async def _blocks(conn, text, timeout, stem):
+    """Serialize live requests. Never let the second sentence take the GPU first."""
+    if reviewSpeed is None or not hasattr(conn.tts, "stream_pcm"):
+        yield await _synthesize(conn,text,timeout)
+        return
+    data = await reviewSpeed.prepared(conn,text) if stem and text==stem else None
+    if not data:
+        data = await _lookup(conn,text)
+    if data:
+        for block in reviewSpeed.initial(data):
+            yield block
+        return
+    speaker=None
+    if _TTS_MARK.search(text):
+        text,speaker=_TTS_MARK.sub(r"\2",text),"xiaoban_v1"
+    elif getattr(conn,"tutor_book",None)=="六年级下册":
+        text,speaker=conn.tts.sixth_grade_params(text,getattr(conn,"tutor_answer_mode",None))
+    stream=reviewSpeed.stream(conn.tts,text,speaker)
+    try:
+        while True:
+            try:
+                async with asyncio.timeout(timeout):
+                    yield_data=await anext(stream)
+            except StopAsyncIteration:
+                break
+            yield yield_data
+    finally:
+        await stream.aclose()
+
+
+async def _encoded(conn, parts, stem, timeout, encoder):
+    for index,part in enumerate(parts,1):
+        packets = 0
+        blocks=_blocks(conn,part,timeout,stem)
+        try:
+            async for data in blocks:
+                if not data:
+                    raise ValueError("TTS returned empty")
+                opus=[]
+                encoder(data, file_type=getattr(conn.tts,"audio_file_type","wav"),
+                        is_opus=True,callback=opus.append,sample_rate=conn.sample_rate,
+                        opus_encoder=getattr(conn.tts,"opus_encoder",None))
+                if not opus:
+                    raise ValueError("No Opus frames")
+                packets+=len(opus)
+                yield opus
+            if not packets:
+                raise ValueError("No audio received")
+        except Exception as exc:
+            conn.logger.bind(tag=TAG).warning(f"tutor TTS part {index}/{len(parts)} failed: {exc}")
+        finally:
+            await blocks.aclose()
+
+
+async def _speak(conn, text, display_text=None, *, synthesis_timeout=30, split_feedback=False, review=None):
+    """Queue the first frames before the rest of the turn has finished synthesizing."""
     from core.utils.util import audio_bytes_to_data_stream
 
     text = (text or "").strip()
@@ -184,6 +257,10 @@ async def _speak(conn, text, display_text=None, *, synthesis_timeout=30, split_f
         return True
     conn.last_prompt = display_text
     shown = _review_caption(getattr(conn, "tutor_qid", None), _plain(display_text), _plain(text))
+    review=review or {}
+    stem=(review.get("spoken_stem") or "").strip()
+    if reviewSpeed:
+        text=reviewSpeed.spoken(text,stem,review.get("verdict"))
     parts = [text]
     if split_feedback:
         match = re.fullmatch(r"([^。！？]{1,18}[。！？])(.+)", text, flags=re.DOTALL)
@@ -192,11 +269,15 @@ async def _speak(conn, text, display_text=None, *, synthesis_timeout=30, split_f
 
     # Keep transitions and cached question audio in the same playback session.
     question = getattr(conn.tts, "index", {}).get(getattr(conn, "tutor_qid", None))
-    if question and question["original_spoken_text"] and not text.startswith("现在收起提示"):
-        stem = question["original_spoken_text"]
-        if text.endswith(stem):
-            prefix = text[:-len(stem)].strip()
-            parts = [part for part in (prefix, stem) if part]
+    if not stem and question:
+        stem=question.get("original_spoken_text") or ""
+    # Play intact recorded coaching prompts before considering any suffix split.
+    exact = (reviewAudio and reviewAudio.fixed_key(text)) or text.startswith(("很好。现在收起提示","现在收起提示"))
+    if exact:
+        parts=[text]
+    elif stem and text.endswith(stem):
+        prefix=text[:-len(stem)].strip()
+        parts=[part for part in (prefix,stem) if part]
 
     parts = list(_hint_parts(parts))
     conn.tutor_replies_pending = getattr(conn, "tutor_replies_pending", 0) + 1
@@ -205,35 +286,12 @@ async def _speak(conn, text, display_text=None, *, synthesis_timeout=30, split_f
     sentence_id = conn.sentence_id = uuid.uuid4().hex
     started = time.perf_counter()
     spoken = False
-    jobs = [asyncio.create_task(_synthesize(conn, part, synthesis_timeout)) for part in parts]
+    encoded=_encoded(conn,parts,stem,synthesis_timeout,audio_bytes_to_data_stream)
     try:
-        for index, job in enumerate(jobs, 1):
-            try:
-                data = await job
-                if (conn.stop_event.is_set() or conn.client_abort or conn.sentence_id != sentence_id
-                        or (conn.sleep_pending and not original_sleep)):
-                    return False
-                if not data:
-                    raise ValueError("TTS returned empty")
-                opus = []
-                encode_started = time.perf_counter()
-                audio_bytes_to_data_stream(
-                    data, file_type=getattr(conn.tts, "audio_file_type", "mp3"),
-                    is_opus=True, callback=opus.append, sample_rate=conn.sample_rate,
-                    opus_encoder=getattr(conn.tts, "opus_encoder", None),
-                )
-                conn.logger.bind(tag=TAG).info(
-                    f"tutor encode: part={index}/{len(parts)} packets={len(opus)} "
-                    f"ms={(time.perf_counter() - encode_started) * 1000:.0f}"
-                )
-                if not opus:
-                    raise ValueError("No Opus frames")
-            except Exception as exc:
-                conn.logger.bind(tag=TAG).warning(
-                    f"tutor TTS part {index}/{len(parts)} failed: {type(exc).__name__}: {exc}"
-                )
-                continue
-
+        async for opus in encoded:
+            if (conn.stop_event.is_set() or conn.client_abort or conn.sentence_id != sentence_id
+                    or (conn.sleep_pending and not original_sleep)):
+                return False
             if not spoken:
                 # The round display retains the last chat transcript across turns.
                 # Clear only that label before the prompt, without starting extra audio.
@@ -257,13 +315,12 @@ async def _speak(conn, text, display_text=None, *, synthesis_timeout=30, split_f
                 await sendAudioMessage(conn, SentenceType.MIDDLE, opus, None)
 
         if spoken and conn.sentence_id == sentence_id and not conn.client_abort:
+            if reviewSpeed and not conn.stop_event.is_set():
+                reviewSpeed.prepare(conn,review.get("prefetch"),_synthesize)
             await sendAudioMessage(conn, SentenceType.LAST, [], None)
         return spoken
     finally:
-        for job in jobs:
-            if not job.done():
-                job.cancel()
-        await asyncio.gather(*jobs, return_exceptions=True)
+        await encoded.aclose()
         conn.tutor_replies_pending -= 1
         conn.last_activity_time = time.time() * 1000
 
@@ -476,7 +533,7 @@ async def tutor_handle(conn, text):
             return True
         if getattr(conn, "single_reading", False):
             # Ignore unrelated sentences, but always pass explicit review commands.
-            commands = ("从头", "重头", "第一题", "重新开始", "待会", "等会", "一会", "稍后", "晚点", "最后", "已经会", "换一个", "跳过", "下一题", "不会", "不知道", "再说一遍", "重复", "没听清", "好难")
+            commands = ("从头", "重头", "第一题", "重新开始", "待会", "等会", "一会", "稍后", "晚点", "最后", "已经会", "换一个", "跳过", "下一题", "不会", "不知道", "再说一遍", "再读一遍", "重复", "没听清", "好难")
             if compact in ("对的", "是的", "好的", "没错"):
                 return True
             if (len(compact) > 7 and not compact.startswith(("我读", "这个字", "读音", "读作"))
@@ -526,12 +583,8 @@ async def tutor_handle(conn, text):
         await _speak(conn, out.get("say") or "开始复习啦。", out.get("display_text"))
         return True
     if stage == "review":
-        if getattr(conn, "tutor_book", None) == "六年级下册":
-            payload = {"text": t}
-        elif "再说一遍" in t or "没听清" in t or "重复" in t:
-            payload = {"text": "再说一遍"}
-        else:
-            payload = {"text": t}
+        # Keep the transcript intact. A correct answer can contain “重复”.
+        payload = {"text": t}
         if getattr(conn, "star_busy", False):
             return True
         previous_qid = conn.tutor_qid

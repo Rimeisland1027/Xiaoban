@@ -363,13 +363,14 @@ void XiaobanDisplay::TickScene(lv_timer_t* timer) {
     if (self.drawer_open_ && self.network_label_ && now >= self.network_refresh_) {
         self.network_refresh_ = now + 750;
         auto& wifi = WifiStation::GetInstance();
-        std::string ssid = wifi.IsConnected() ? wifi.GetSsid() : "未连接";
+        const bool connected = wifi.IsConnected();
+        std::string ssid = connected ? wifi.GetSsid() : "Wi-Fi 未连接";
         if (ssid.size()>23) {
             size_t end=21;
             while (end && (ssid[end]&0xc0)==0x80) --end;
             ssid.resize(end); ssid+="...";
         }
-        Text(self.network_label_, (ssid+"\n"+xiaoban_lan::Status()).c_str());
+        Text(self.network_label_, (ssid+"\n"+(connected ? xiaoban_lan::Status() : "请检查热点")).c_str());
     }
     if (!self.feedback_.empty() && self.feedback_until_ <= now) {
         self.feedback_.clear();
@@ -378,6 +379,13 @@ void XiaobanDisplay::TickScene(lv_timer_t* timer) {
     const char* status = state == kDeviceStateConnecting ? "正在连接" :
                          state == kDeviceStateSpeaking ? "小伴在说" :
                          state == kDeviceStateListening ? "我在听" : "呼叫小伴";
+    if (state == kDeviceStateIdle || state == kDeviceStateStarting) {
+        // Read cached state only. The feed task handles discovery, and its previous
+        // host can still be cached briefly after the Wi-Fi disconnect event.
+        if (!WifiStation::GetInstance().IsConnected()) status = "正在连接 Wi-Fi";
+        else if (xiaoban_lan::Host().empty()) status = "正在搜索服务器";
+        else if (state == kDeviceStateStarting) status = "正在启动";
+    }
     if (self.view_ == View::Choice && state == kDeviceStateListening) status = "说字母或点选答案";
     if (self.view_ == View::Reader && self.PageCount() > 1 && state != kDeviceStateSpeaking) status = "左右滑动翻页";
     if (!self.feedback_.empty()) status = self.feedback_.c_str();

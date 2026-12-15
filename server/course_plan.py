@@ -129,15 +129,17 @@ def begin(db, periods, device, student, key, legacy, active, mode, now):
             return dict(say='课时题库还没准备好。')
     if mode=='preview':
         title = review.tutor.find_lesson(lesson)['title']
+        if saved:
+            queue, pos = review.saved_queue(db, saved)
+        else:
+            queue = warm + base
         if saved or state:
-            if saved:
-                row = db.execute("SELECT position FROM kg_review_cursor WHERE session_id=?",(saved,)).fetchone()
-                pos = row[0] if row else 0
             message = f"《{title}》练到第{pos+1}题了，要接着练吗？"
         else:
             message = (f"先复习{len(warm)}道旧题，再练《{title}》，现在开始吗？" if warm
                        else f"今天练《{title}》，现在开始吗？")
-        return dict(invite=message,say=message,resume=bool(saved or state),due=len(warm))
+        out = dict(invite=message,say=message,resume=bool(saved or state),due=len(warm))
+        return review.prefetch(out, queue, pos)
     if active and active['session_id'] != saved:
         pause(db,active,now)
     if saved:
@@ -156,12 +158,15 @@ def begin(db, periods, device, student, key, legacy, active, mode, now):
     queue,pos,_,_ = review.cursor(db,session,periods)
     meta = db.execute("SELECT warm FROM kg_bookmark WHERE session_id=?",(sid,)).fetchone()
     count = meta[0] if meta else 0
-    if mode=='new' and pos<count:
+    skipped_warmup = mode=='new' and pos<count
+    if skipped_warmup:
         pos = count
         db.execute("UPDATE kg_review_cursor SET position=?,retried=0,turn_id=? WHERE session_id=?",
                    (pos,uuid4().hex,sid))
     out = review.current(db,session,periods)
-    if saved or state:
+    if skipped_warmup:
+        intro = '好，跳过旧题，开始复习新课。'
+    elif saved or state:
         intro = f"接着练第{pos+1}题。"
     elif warm:
         intro = f"先复习{len(warm)}道旧题，再练新课。"

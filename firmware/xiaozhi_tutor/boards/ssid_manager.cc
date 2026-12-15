@@ -31,7 +31,6 @@ void SsidManager::LoadFromNvs() {
     if (ret != ESP_OK) {
         // The namespace doesn't exist, just return
         ESP_LOGW(TAG, "NVS namespace %s doesn't exist", NVS_NAMESPACE);
-        ssid_list_.push_back({"你是", "123456789"});
         return;
     }
     for (int i = 0; i < MAX_WIFI_SSID_COUNT; i++) {
@@ -57,8 +56,7 @@ void SsidManager::LoadFromNvs() {
         ssid_list_.push_back({ssid, password});
     }
     if (ssid_list_.empty()) {
-        ESP_LOGW(TAG, "no saved wifi, fallback to default hotspot");
-        ssid_list_.push_back({"你是", "123456789"});
+        ESP_LOGW(TAG, "no saved wifi, waiting for touch setup");
     }
     nvs_close(nvs_handle);
 }

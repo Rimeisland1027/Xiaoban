@@ -50,6 +50,8 @@ class MemoryTest(TestCase):
         self.assertEqual(ans,a.call('/device/answer',a.device,payload)[1])
         plan=a.call(self.path,a.guardian)[1]
         self.assertEqual(plan['history'][0]['good'],1)
+        self.assertEqual(a.call(self.path+'?book=g6x',a.guardian)[1]['history'],plan['history'])
+        self.assertEqual(a.call(self.path+'?book=g3s',a.guardian)[1]['history'],[])
         self.assertFalse(plan['queue'])
         self.assertGreater(plan['items'][0]['due'],self.clock.return_value)
 
@@ -156,6 +158,46 @@ class MemoryTest(TestCase):
         self.assertNotIn('session_id',out)
         a.select(self.student,lesson_id='YW6X-FULL-L01')
         self.assertEqual(a.call('/device/daily',a.device,dict(action='start'))[1]['qid'],'YW6X-L01-R2')
+
+    def test_switch_student_blocks_old_daily_and_preserves_progress(self):
+        a = self.api
+        self.seed('wrong')
+        self.clock.return_value += 601000
+        other = a.student(a.guardian, '同学')
+        def choose(student):
+            self.assertEqual(a.select(student, lesson_id='YW6X-FULL-L01')[0], 201)
+        def daily(action, **kw):
+            code, data = a.call('/device/daily', a.device, dict(action=action, **kw))
+            self.assertEqual(code, 200)
+            return data
+        choose(self.student)
+        first = daily('start')
+        old_offer = daily('preview')['offer']
+        choose(other)
+        self.assertIsNone(a.call('/device/session', a.device)[1]['session'])
+        self.assertNotIn('offer', daily('preview'))
+        self.assertNotIn('session_id', daily('start', offer=old_offer))
+        self.assertNotIn('session_id', daily('start'))
+        self.assertEqual(a.call('/device/question', a.device, {'session_id': first['session_id']})[0], 409)
+        old = {key: first[key] for key in ('session_id','attempt_id','qid')}
+        self.assertEqual(a.call('/device/answer', a.device, dict(old, text='小贩 恰好'))[0], 409)
+        self.assertEqual(a.call('/students/'+other+'/memory', a.guardian)[1]['items'], [])
+        self.assertEqual(a.call(self.path, a.guardian)[1]['history'], [])
+        choose(self.student)
+        self.assertEqual(daily('start')['attempt_id'], first['attempt_id'])
+
+    def test_student_switch_rejects_delayed_single_answer(self):
+        a = self.api
+        other = a.student(a.guardian, '同学')
+        a.select(self.student, lesson_id='YW6X-FULL-L01')
+        start = dict(run_id='delayed', qid='YW6X-L01-R1')
+        result = dict(run_id='delayed', text='错', verdict='wrong')
+        self.assertEqual(a.call('/device/single-start', a.device, start)[0], 200)
+        a.select(other, lesson_id='YW6X-FULL-L01')
+        self.assertEqual(a.call('/device/single-start', a.device, start)[0], 409)
+        self.assertEqual(a.call('/device/single-answer', a.device, result)[0], 409)
+        self.assertEqual(a.call(self.path, a.guardian)[1]['items'], [])
+        self.assertEqual(a.call('/students/'+other+'/memory', a.guardian)[1]['items'], [])
 
     def test_independent_recall(self):
         self.seed('good')

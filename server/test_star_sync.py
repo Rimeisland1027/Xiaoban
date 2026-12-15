@@ -73,6 +73,14 @@ class StarSync(unittest.TestCase):
             self.assertEqual(data["point"]["attempt_count"],2)
             self.assertEqual(data["point"]["mastery_score"],51)
 
+    def test_voice_preserves_full_answer_containing_repeat(self):
+        key = "YW3S-V2-S025"
+        text = tutor._qindex[key]["answer"]
+        conn = SimpleNamespace(tutor_stage="review", tutor_qid=key, logger=MagicMock())
+        with patch.object(self.flow, "_post", return_value={"ok": True, "qid": key}) as post:
+            asyncio.run(self.flow.tutor_handle(conn, text))
+        post.assert_called_once_with("/answer_text", {"text": text})
+
     def test_retry_and_unassessed(self):
         api = self.api
         for verdict in ("assisted","partial","unclear","unscorable","skipped"):

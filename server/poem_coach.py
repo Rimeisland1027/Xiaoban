@@ -104,12 +104,12 @@ def practice(q, run, text, payload):
             line=spoken[i]
             say=f'跟我读，{line}。'
             shown=f"跟读 {i+1}/{len(verse)}　{line}"
-            policy.update(chars=len(verse[i]),check=1200,quiet=1800,extra=1500)
+            policy.update(chars=len(verse[i]),check=420,grace=380,quiet=1800,extra=1500)
         elif stage=='pair':
             pair=verse[i:i+2]
             say='看开头，把这两句连起来背。' if len(pair)==2 else '看开头，把这句背完整。'
             shown='；'.join(masked(x) for x in spoken[i:i+2])
-            policy.update(chars=sum(map(len,pair)),check=1500,quiet=3000,extra=2000)
+            policy.update(chars=sum(map(len,pair)),check=420,grace=580,quiet=3000,extra=2000)
         elif stage=='hint':
             opening=verse[i][:2]
             shown=f'第{i+1}句从“{opening}”开始'

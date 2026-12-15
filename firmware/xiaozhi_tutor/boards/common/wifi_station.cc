@@ -15,6 +15,7 @@
 #define TAG "wifi"
 #define WIFI_EVENT_CONNECTED BIT0
 #define MAX_RECONNECT_COUNT 5
+static constexpr uint64_t kScanRetryUs = 1000 * 1000;
 
 WifiStation& WifiStation::GetInstance() {
     static WifiStation instance;
@@ -96,7 +97,10 @@ void WifiStation::Start() {
     // Setup the timer to scan WiFi
     esp_timer_create_args_t timer_args = {
         .callback = [](void* arg) {
-            esp_wifi_scan_start(nullptr, false);
+            auto* station = static_cast<WifiStation*>(arg);
+            if (!station->IsConnected() && esp_wifi_scan_start(nullptr, false) != ESP_OK) {
+                esp_timer_start_once(station->timer_handle_, kScanRetryUs);
+            }
         },
         .arg = this,
         .dispatch_method = ESP_TIMER_TASK,
@@ -114,9 +118,16 @@ bool WifiStation::WaitForConnected(int timeout_ms) {
 
 void WifiStation::HandleScanResult() {
     uint16_t ap_num = 0;
-    esp_wifi_scan_get_ap_num(&ap_num);
-    wifi_ap_record_t *ap_records = (wifi_ap_record_t *)malloc(ap_num * sizeof(wifi_ap_record_t));
-    esp_wifi_scan_get_ap_records(&ap_num, ap_records);
+    wifi_ap_record_t* ap_records = nullptr;
+    if (esp_wifi_scan_get_ap_num(&ap_num) == ESP_OK && ap_num > 0) {
+        ap_records = static_cast<wifi_ap_record_t*>(malloc(ap_num * sizeof(wifi_ap_record_t)));
+    }
+    if (!ap_records || esp_wifi_scan_get_ap_records(&ap_num, ap_records) != ESP_OK || !ap_num) {
+        free(ap_records);
+        esp_wifi_clear_ap_list();
+        esp_timer_start_once(timer_handle_, kScanRetryUs);
+        return;
+    }
     // sort by rssi descending
     std::sort(ap_records, ap_records + ap_num, [](const wifi_ap_record_t& a, const wifi_ap_record_t& b) {
         return a.rssi > b.rssi;
@@ -156,7 +167,7 @@ void WifiStation::HandleScanResult() {
 
     if (connect_queue_.empty()) {
         ESP_LOGI(TAG, "Wait for next scan");
-        esp_timer_start_once(timer_handle_, 10 * 1000);
+        esp_timer_start_once(timer_handle_, kScanRetryUs);
         return;
     }
 
@@ -184,24 +195,24 @@ void WifiStation::StartConnect() {
     wifi_config.sta.channel = ap_record.channel;
     memcpy(wifi_config.sta.bssid, ap_record.bssid, 6);
     wifi_config.sta.bssid_set = true;
-    ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_STA, &wifi_config));
-
     reconnect_count_ = 0;
-    ESP_ERROR_CHECK(esp_wifi_connect());
+    if (esp_wifi_set_config(WIFI_IF_STA, &wifi_config) != ESP_OK || esp_wifi_connect() != ESP_OK) {
+        connect_queue_.clear();
+        esp_timer_start_once(timer_handle_, kScanRetryUs);
+    }
 }
 
 int8_t WifiStation::GetRssi() {
     // Get station info
     wifi_ap_record_t ap_info;
-    ESP_ERROR_CHECK(esp_wifi_sta_get_ap_info(&ap_info));
-    return ap_info.rssi;
+    // A disconnect can occur between the UI checking IsConnected() and this call.
+    return esp_wifi_sta_get_ap_info(&ap_info) == ESP_OK ? ap_info.rssi : -127;
 }
 
 uint8_t WifiStation::GetChannel() {
     // Get station info
     wifi_ap_record_t ap_info;
-    ESP_ERROR_CHECK(esp_wifi_sta_get_ap_info(&ap_info));
-    return ap_info.primary;
+    return esp_wifi_sta_get_ap_info(&ap_info) == ESP_OK ? ap_info.primary : 0;
 }
 
 bool WifiStation::IsConnected() {
@@ -216,7 +227,9 @@ void WifiStation::SetPowerSaveMode(bool enabled) {
 void WifiStation::WifiEventHandler(void* arg, esp_event_base_t event_base, int32_t event_id, void* event_data) {
     auto* this_ = static_cast<WifiStation*>(arg);
     if (event_id == WIFI_EVENT_STA_START) {
-        esp_wifi_scan_start(nullptr, false);
+        if (esp_wifi_scan_start(nullptr, false) != ESP_OK) {
+            esp_timer_start_once(this_->timer_handle_, kScanRetryUs);
+        }
         if (this_->on_scan_begin_) {
             this_->on_scan_begin_();
         }
@@ -224,8 +237,7 @@ void WifiStation::WifiEventHandler(void* arg, esp_event_base_t event_base, int32
         this_->HandleScanResult();
     } else if (event_id == WIFI_EVENT_STA_DISCONNECTED) {
         xEventGroupClearBits(this_->event_group_, WIFI_EVENT_CONNECTED);
-        if (this_->reconnect_count_ < MAX_RECONNECT_COUNT) {
-            esp_wifi_connect();
+        if (this_->reconnect_count_ < MAX_RECONNECT_COUNT && esp_wifi_connect() == ESP_OK) {
             this_->reconnect_count_++;
             ESP_LOGI(TAG, "Reconnecting %s (attempt %d / %d)", this_->ssid_.c_str(), this_->reconnect_count_, MAX_RECONNECT_COUNT);
             return;
@@ -237,7 +249,7 @@ void WifiStation::WifiEventHandler(void* arg, esp_event_base_t event_base, int32
         }
         
         ESP_LOGI(TAG, "No more AP to connect, wait for next scan");
-        esp_timer_start_once(this_->timer_handle_, 10 * 1000);
+        esp_timer_start_once(this_->timer_handle_, kScanRetryUs);
     } else if (event_id == WIFI_EVENT_STA_CONNECTED) {
     }
 }

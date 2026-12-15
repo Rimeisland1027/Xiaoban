@@ -14,6 +14,36 @@ class ReviewConflict(ValueError):
     pass
 
 
+def prefetch(reply, queue, position=0):
+    """Only the device gets this hint. Preparing a future card would update the screen."""
+    if not 0 <= position < len(queue):
+        return reply
+    q = tutor._qindex.get(queue[position])
+    if not q:
+        return reply
+    # Mirror question_payload's mode without generating a card, image or grading data.
+    mode = {'英语': 'english', '数学': 'math'}.get(q.get('_subject'))
+    if not mode:
+        mode = ('reading' if tutor.reading_items(q) else
+                'chinese_character_choice' if tutor.hanzi_choice_options(q) else 'text')
+    reply['prefetch'] = dict(qid=q['qid'], say=tutor.speech_stem(q),
+                             book=q.get('_book', ''), answer_mode=mode)
+    return reply
+
+
+def saved_queue(db, sid):
+    """Peek at a bookmark without creating a cursor or resuming the session."""
+    row = db.execute("SELECT queue_json,position FROM kg_review_cursor WHERE session_id=?",
+                     (sid,)).fetchone()
+    return (json.loads(row[0]), row[1]) if row else ([], 0)
+
+
+def _audio_fields(reply, queue, position):
+    if not reply.get('done') and position < len(queue):
+        reply['spoken_stem'] = tutor.speech_stem(tutor._qindex[queue[position]])
+        prefetch(reply, queue, position + 1)
+
+
 def prompt(qid, position, total, session_id, turn_id, prefix=""):
     q = tutor._qindex[qid]
     data = tutor.question_payload(q, say=prefix + tutor.speech_stem(q))
@@ -48,6 +78,7 @@ def current(db, session, periods):
     reply = prompt(queue[position], position, len(queue), session["session_id"], turn)
     state = retry_state(db,session["session_id"],position)
     restore(reply,state)
+    _audio_fields(reply, queue, position)
     # A board in standby consumes the revision without displaying its card.
     # A resumed question must therefore publish a fresh revision, even for the same URL.
     screen(db, session["session_id"], reply, resume=True)
@@ -150,6 +181,7 @@ def submit(db, session, data, periods, credential, now):
                           WHERE session_id=?""", (now, sid))
     reply.update(ok=True, session_id=sid, attempt_id=None if reply.get("done") else next_turn,
                  knowledge_status=mapping)
+    _audio_fields(reply, queue, pos)
     db.execute("UPDATE kg_review_cursor SET position=?,retried=?,turn_id=? WHERE session_id=?",
                (pos, retried, next_turn, sid))
     db.execute("INSERT INTO kg_review_receipt VALUES (?,?,?,?,?)",
@@ -269,6 +301,7 @@ def daily_submit(db, session, queue, pos, attempt, digest, text, now):
             db.execute("UPDATE kg_review_session SET status='completed',ended_at=max(started_at,?) WHERE session_id=?",(now,sid))
         reply['verdict'] = grade
     reply.update(ok=True,session_id=sid,attempt_id=None if reply.get('done') else turn,knowledge_status=mapping)
+    _audio_fields(reply, queue, pos)
     db.execute('UPDATE kg_review_cursor SET position=?,retried=?,turn_id=? WHERE session_id=?',
                (pos,int(bool(state)),turn,sid))
     db.execute('INSERT INTO kg_review_receipt VALUES (?,?,?,?,?)',

@@ -24,7 +24,17 @@ def _load():
     return {}
 
 
+FAST = ROOT.with_name("fast_audio")
 CLIPS = _load()
+try:
+    _extras = json.loads((FAST / "manifest.json").read_text("utf8"))
+    FAST_CLIPS = {"fixed:"+t: h for t,h in _extras.items()
+                  if isinstance(h, str) and re.fullmatch("[0-9a-f]{64}", h)}
+except (OSError, ValueError, AttributeError):
+    FAST_CLIPS = {}
+for _key in CLIPS.keys() & FAST_CLIPS.keys():
+    del FAST_CLIPS[_key]
+CLIPS.update(FAST_CLIPS)
 
 
 def fixed_key(text):
@@ -61,7 +71,8 @@ def keys(text):
 
 def _pcm(key):
     digest = CLIPS[key]
-    data = (ROOT / (digest + ".wav")).read_bytes()
+    folder = FAST if key in FAST_CLIPS else ROOT
+    data = (folder / (digest + ".wav")).read_bytes()
     if hashlib.sha256(data).hexdigest() != digest:
         raise ValueError("cache checksum mismatch")
     with wave.open(io.BytesIO(data), "rb") as source:

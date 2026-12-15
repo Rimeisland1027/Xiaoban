@@ -24,6 +24,10 @@ def utc(ms):
     return datetime.fromtimestamp(ms / 1000, timezone.utc)
 
 
+def question_book(bank, qid):
+    return curriculum_book.of(bank.get(qid, {}).get('_book')) or curriculum_book.of(qid)
+
+
 def plan(db, student, now, bank, book=None):
     """book（如 g6x）只排该年级学期的知识点；None 表示全部。"""
     cards, seen, last = {}, {}, {}
@@ -54,6 +58,8 @@ def plan(db, student, now, bank, book=None):
             SELECT m.kp_id,p.title,m.qid FROM kg_mapping m JOIN kg_point p USING(kp_id)
               JOIN kg_catalog_release r USING(version) JOIN current c ON c.qid=m.qid AND r.rowid=c.rev
             WHERE p.active=1 ORDER BY m.qid"""):
+            if book and question_book(bank, qid) != book:
+                continue
             if kp in cards and qid in bank and bank[qid].get('_evaluation_mode') not in ('manual_audio','manual_artifact'):
                 choices.setdefault(kp, (title,[]))[1].append(qid)
     rows,queue = [],[]
@@ -72,11 +78,16 @@ def plan(db, student, now, bank, book=None):
     history=[]
     for sid,ended in db.execute("""SELECT session_id,ended_at FROM kg_review_session
             WHERE student_id=? AND lesson_id='daily' AND status='completed'
-            ORDER BY ended_at DESC LIMIT 5""",(student,)):
-        grades=[json.loads(r[0]).get('verdict') for r in db.execute(
-            'SELECT response_json FROM kg_review_receipt WHERE session_id=?',(sid,))]
+            ORDER BY ended_at DESC,rowid DESC""",(student,)):
+        grades=[json.loads(raw).get('verdict') for qid,raw in db.execute(
+            'SELECT qid,response_json FROM kg_review_receipt WHERE session_id=?',(sid,))
+            if not book or question_book(bank, qid) == book]
+        if not grades:
+            continue
         history.append(dict(at=ended,good=grades.count('good'),assisted=grades.count('assisted'),
                             review=sum(g in ('wrong','partial','weak') for g in grades)))
+        if len(history) == 5:
+            break
     return dict(student_id=student,items=rows,queue=queue,history=history,
                 due_count=sum(r['ready'] for r in rows))
 

@@ -110,6 +110,32 @@ def create_student(db, guardian_id, payload):
     return require_student(db, guardian_id, student_id)
 
 
+def daily_matches(db, sid, book):
+    # Old daily bookmarks don't store a book. Check the entire saved queue
+    # before offering it, including questions that haven't been asked yet.
+    queue, pos = review.saved_queue(db, sid)
+    bank = review.tutor._qindex
+    return 0 <= pos < len(queue) and all(
+        qid in bank and (not book or memory_plan.question_book(bank, qid) == book)
+        for qid in queue)
+
+
+def matches_selection(db, session, student, key):
+    if student and student != session["student_id"]:
+        return False
+    book = curriculum_book.of(key[0]) if key else None
+    if session["lesson_id"] == "daily":
+        return daily_matches(db, session["session_id"], book)
+    if session["lesson_id"].startswith("wrong"):
+        return session["lesson_id"] == ("wrong-" + book if book else "wrong")
+    return not key or key == (session["lesson_id"], session["period_no"])
+
+
+def automatic(session):
+    # The explicit /device/start protocol queues a new selection until cancel.
+    return session["session_id"].startswith(("daily-", "course-"))
+
+
 def queue_selection(db, guardian_id, payload, periods):
     device_id = required_string(payload, "device_id")
     student_id = required_string(payload, "student_id")
@@ -121,6 +147,9 @@ def queue_selection(db, guardian_id, payload, periods):
         raise ApiError(404, "Device not found")
     if type(period_no) is not int or not periods.get((lesson_id, period_no)):
         raise ApiError(400, "Lesson or period not found")
+    active = device_session(db, device_id, guardian_id)
+    if active and automatic(active) and not matches_selection(db, active, student_id, (lesson_id, period_no)):
+        course_plan.pause(db, active, now_ms())
     selection_id = uuid4().hex
     db.execute("""INSERT INTO kg_device_selection VALUES (?,?,?,?,?)
                   ON CONFLICT(device_id) DO UPDATE SET selection_id=excluded.selection_id,
@@ -288,8 +317,13 @@ class IdentityHandler(BaseHTTPRequestHandler):
             lesson = review.tutor.find_lesson(pending["lesson_id"])
             return 200, dict(pending, lesson_title=lesson["title"] if lesson else pending["lesson_id"])
         if path == "/device/session":
-            active = device_session(db, *authenticate(db, auth, "device"))
-            return 200, {"session":active, "web_course":bool(course_plan.local_selection(self.server.database)[0])}
+            device, guardian = authenticate(db, auth, "device")
+            active = device_session(db, device, guardian)
+            web_key, _ = course_plan.local_selection(self.server.database)
+            student, key = self.device_selection(db, device, web_key)
+            if active and automatic(active) and not matches_selection(db, active, student, key):
+                active = None
+            return 200, {"session":active, "web_course":bool(web_key)}
         raise ApiError(404, "Route not found")
 
     @staticmethod
@@ -303,33 +337,37 @@ class IdentityHandler(BaseHTTPRequestHandler):
             raise ApiError(400, "Invalid book")
         return values[0] if values else None
 
-    def device_book(self, db, device):
-        """设备当前所学的年级学期：先看设备待开始的选课，再看网页选课。"""
-        row = db.execute("SELECT lesson_id FROM kg_device_selection WHERE device_id=?", (device,)).fetchone()
-        if row:
-            return curriculum_book.of(row[0])
-        key, _ = course_plan.local_selection(self.server.database)
-        return curriculum_book.of(key[0]) if key else None
+    @staticmethod
+    def device_selection(db, device, web_key):
+        row = db.execute("SELECT student_id,lesson_id,period_no FROM kg_device_selection WHERE device_id=?",
+                         (device,)).fetchone()
+        return (row[0], row[1:]) if row else (None, web_key)
+
+    @staticmethod
+    def recording_student(db, device_id, guardian_id):
+        pending = db.execute("SELECT student_id FROM kg_device_selection WHERE device_id=?", (device_id,)).fetchone()
+        if pending:
+            return pending[0]
+        active = device_session(db, device_id, guardian_id)
+        if active:
+            return active["student_id"]
+        students = guardian_students(db, guardian_id)
+        return students[0]["student_id"] if len(students) == 1 else None
 
     def begin_single(self, db, device_id, guardian_id, payload):
         run = required_string(payload, "run_id")
         qid = required_string(payload, "qid")
         if qid not in review.tutor._qindex:
             raise ApiError(404, "Question not found")
-        old = db.execute("SELECT device_id,qid,student_id FROM kg_single_review WHERE run_id=?", (run,)).fetchone()
-        if old:
-            if old[:2] != (device_id, qid):
-                raise ApiError(409, "Single review already bound")
-            require_student(db, guardian_id, old[2])
-            return {"recording": True}
-        active = device_session(db, device_id, guardian_id)
-        pending = db.execute("SELECT student_id FROM kg_device_selection WHERE device_id=?", (device_id,)).fetchone()
-        students = guardian_students(db, guardian_id)
-        student = pending[0] if pending else active["student_id"] if active else (
-            students[0]["student_id"] if len(students) == 1 else None)
+        student = self.recording_student(db, device_id, guardian_id)
         if not student:
             raise ApiError(409, "Select a student first")
         require_student(db, guardian_id, student)
+        old = db.execute("SELECT device_id,qid,student_id FROM kg_single_review WHERE run_id=?", (run,)).fetchone()
+        if old:
+            if old != (device_id, qid, student):
+                raise ApiError(409, "Single review already bound")
+            return {"recording": True}
         db.execute("INSERT INTO kg_single_review VALUES (?,?,?,?,?)", (run, student, device_id, qid, now_ms()))
         return {"recording": True}
 
@@ -356,6 +394,8 @@ class IdentityHandler(BaseHTTPRequestHandler):
             if old[1] and old[1] != digest:
                 raise ApiError(409, "Conflicting answer")
             return {"knowledge_status": "mapped" if old[0] else "unmapped"}
+        if student != self.recording_student(db, device_id, guardian_id):
+            raise ApiError(409, "Student changed")
         q = review.tutor._qindex[qid]
         verdict = payload.get("verdict")
         if verdict is None and text.strip():
@@ -399,13 +439,12 @@ class IdentityHandler(BaseHTTPRequestHandler):
             if mode not in ("mixed","new","wrong","preview","restart_check","restart"):
                 raise ApiError(400,"Unknown course mode")
             key, legacy = course_plan.local_selection(self.server.database)
-            pending = db.execute("SELECT student_id,lesson_id,period_no FROM kg_device_selection WHERE device_id=?",
-                                 (device,)).fetchone()
-            if pending:
-                key, legacy = pending[1:], None
+            selected, key = self.device_selection(db, device, key)
+            if selected:
+                legacy = None
             if not key and mode!="wrong":
                 return 200, dict(unselected=True)
-            students = guardian_students(db,guardian,pending[0] if pending else None)
+            students = guardian_students(db,guardian,selected)
             if len(students)!=1:
                 return 200, dict(say="请家长先为这台小伴选择一位同学。")
             if db.execute("SELECT count(*) FROM kg_device WHERE active=1").fetchone()[0]!=1:
@@ -428,7 +467,8 @@ class IdentityHandler(BaseHTTPRequestHandler):
                     title=review.tutor.find_lesson(key[0])
                     if not title:
                         return 200,dict(say="请先在网页上选择课时。")
-                    return 200,dict(offer=offer,say=f"要从《{title['title']}》第一题重新练吗？以前的成绩会保留。说确认重来，或者取消。")
+                    out = dict(offer=offer,say=f"要从《{title['title']}》第一题重新练吗？以前的成绩会保留。说确认重来，或者取消。")
+                    return 200,review.prefetch(out, self.server.periods.get(key, ()))
                 if mode=="preview":
                     out = course_plan.begin(db,self.server.periods,device,students[0]["student_id"],
                                             key,legacy,active,mode,now_ms())
@@ -445,7 +485,15 @@ class IdentityHandler(BaseHTTPRequestHandler):
             action = payload["action"]
             if action not in ("preview","start"):
                 raise ApiError(400, "Unknown daily action")
+            web_key, _ = course_plan.local_selection(self.server.database)
+            selected, key = self.device_selection(db, device, web_key)
+            book = curriculum_book.of(key[0]) if key else None
             active = device_session(db, device, guardian)
+            previous = None
+            if active and not matches_selection(db, active, selected, key):
+                if not automatic(active):
+                    return 200, dict(say="请先结束上次复习，再开始今日复习。")
+                previous, active = active, None
             if active:
                 resume_key = "resume-" + active["session_id"]
                 if action == "start" and payload.get("offer") == resume_key:
@@ -455,30 +503,31 @@ class IdentityHandler(BaseHTTPRequestHandler):
                 if active["lesson_id"]=="daily" and action=="start":
                     return 200, review.current(db, active, self.server.periods)
                 resume = "开始今日复习" if active["lesson_id"]=="daily" else "开始复习"
-                return 200, dict(say=f"还有一轮复习没有结束。说{resume}，可以继续。也可以说结束上次复习。",
-                                 offer=resume_key, invite="上次还有题没练完，要接着练吗？",
-                                 resume=True)
-            selected = db.execute("SELECT student_id FROM kg_device_selection WHERE device_id=?", (device,)).fetchone()
-            students = guardian_students(db, guardian, selected[0] if selected else None)
+                out = dict(say=f"还有一轮复习没有结束。说{resume}，可以继续。也可以说结束上次复习。",
+                           offer=resume_key, invite="上次还有题没练完，要接着练吗？", resume=True)
+                return 200, review.prefetch(out, *review.saved_queue(db, active["session_id"]))
+            students = guardian_students(db, guardian, selected)
             if len(students)!=1:
                 return 200, dict(say="请家长先为这台小伴选择一位同学。")
             student = students[0]["student_id"]
             course_plan.setup(db)
             paused = db.execute("""SELECT s.session_id FROM kg_review_session s
                 JOIN kg_bookmark b USING(session_id) WHERE device_id=? AND student_id=?
-                AND lesson_id='daily' AND paused=1 ORDER BY s.rowid DESC LIMIT 1""",
-                (device,student)).fetchone()
-            if paused:
-                sid = paused[0]
+                AND lesson_id='daily' AND paused=1 ORDER BY s.rowid DESC""", (device, student))
+            sid = next((sid for sid, in paused if daily_matches(db, sid, book)), None)
+            if sid:
                 if action=="preview":
-                    return 200, dict(offer="resume-"+sid,resume=True,
-                        invite="上次的今日复习还没做完，要继续吗？",say="说开始今日复习，接着练上次的题。")
+                    out = dict(offer="resume-"+sid,resume=True,
+                               invite="上次的今日复习还没做完，要继续吗？",say="说开始今日复习，接着练上次的题。")
+                    return 200, review.prefetch(out, *review.saved_queue(db, sid))
                 if payload.get("offer","resume-"+sid)!="resume-"+sid:
                     return 200, dict(say="复习进度变了，请重新说开始今日复习。")
+                if previous:
+                    course_plan.pause(db, previous, now_ms())
                 db.execute("UPDATE kg_review_session SET status='active',ended_at=NULL WHERE session_id=?",(sid,))
                 db.execute("UPDATE kg_bookmark SET paused=0 WHERE session_id=?",(sid,))
                 return 200, review.current(db,device_session(db,device,guardian,sid),self.server.periods)
-            plan = memory_plan.plan(db,student,now_ms(),review.tutor._qindex,self.device_book(db,device))
+            plan = memory_plan.plan(db,student,now_ms(),review.tutor._qindex,book)
             queue = plan["queue"]
             if not queue:
                 message = ("暂时没有到期的题，今天可以先学新内容。" if plan["items"]
@@ -489,11 +538,14 @@ class IdentityHandler(BaseHTTPRequestHandler):
             if action=="preview":
                 titles = "、".join(x["title"] for x in plan["items"] if x["qid"] in queue)
                 subjects = "、".join(dict.fromkeys(x["subject"] for x in plan["items"] if x["qid"] in queue))
-                return 200, dict(say=intro+"要复习"+titles+"。准备好了就说开始今日复习。",
-                                 offer=offer, count=len(queue), due=plan["due_count"],
-                                 invite=f"今天的{subjects}有{len(queue)}道题可以复习。现在开始吗？")
+                out = dict(say=intro+"要复习"+titles+"。准备好了就说开始今日复习。",
+                           offer=offer, count=len(queue), due=plan["due_count"],
+                           invite=f"今天的{subjects}有{len(queue)}道题可以复习。现在开始吗？")
+                return 200, review.prefetch(out, queue)
             if "offer" in payload and payload["offer"] != offer:
                 return 200, dict(say="复习计划变了，问我今天复习什么，就能听到新计划。")
+            if previous:
+                course_plan.pause(db, previous, now_ms())
             sid = memory_plan.start(db,student,device,now_ms(),queue)
             out = review.current(db,device_session(db,device,guardian,sid),self.server.periods)
             out["say"] = intro + out["say"]
@@ -508,6 +560,11 @@ class IdentityHandler(BaseHTTPRequestHandler):
             session = device_session(db, device_id, guardian_id, payload["session_id"])
             if session is None:
                 raise ApiError(404, "Session not found")
+            if automatic(session) and session["status"] == "active":
+                web_key, _ = course_plan.local_selection(self.server.database)
+                selected, key = self.device_selection(db, device_id, web_key)
+                if not matches_selection(db, session, selected, key):
+                    raise ApiError(409, "Student or course changed")
             if path.endswith("/question"):
                 return 200, review.current(db, session, self.server.periods)
             if not isinstance(payload["text"], str) or len(payload["text"]) > 1000:
