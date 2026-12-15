@@ -162,6 +162,11 @@ void XiaobanDisplay::IndevRead(lv_indev_t* indev, lv_indev_data_t* data) {
 
     // CST816 抬手时没有坐标，使用最后一次按下的采样计算滑动方向。
     bool pressed = self->touch_->Read(&self->last_x_, &self->last_y_);
+    if (pressed && DISPLAY_ROTATE_180) {
+        // 圆屏旋转 180 度后，触摸坐标也要同步翻转。
+        self->last_x_ = self->width_ - 1 - self->last_x_;
+        self->last_y_ = self->height_ - 1 - self->last_y_;
+    }
     data->point.x = self->last_x_;
     data->point.y = self->last_y_;
     data->state = pressed ? LV_INDEV_STATE_PRESSED : LV_INDEV_STATE_RELEASED;

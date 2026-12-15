@@ -21,8 +21,10 @@
 
 #define DISPLAY_WIDTH       360
 #define DISPLAY_HEIGHT      360
-#define DISPLAY_MIRROR_X    false
-#define DISPLAY_MIRROR_Y    false
+/* 屏幕倒装：显示与触摸同时旋转 180 度 */
+#define DISPLAY_ROTATE_180  1
+#define DISPLAY_MIRROR_X    (DISPLAY_ROTATE_180 != 0)
+#define DISPLAY_MIRROR_Y    (DISPLAY_ROTATE_180 != 0)
 #define DISPLAY_SWAP_XY     false
 #define DISPLAY_OFFSET_X    0
 #define DISPLAY_OFFSET_Y    0
