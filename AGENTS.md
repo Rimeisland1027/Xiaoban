@@ -1,6 +1,6 @@
 # AGENTS.md — 开工规则（所有 agent 必读）
 
-> **2026-12-18 目录已集中**：实体在 `E:\挑战杯`；本文件位于 `E:\挑战杯\workspace\AGENTS.md`，运行环境在 `E:\挑战杯\xiaoban-dev`，本地 TTS 在 `E:\挑战杯\CosyVoice3`。旧的 `C:\Users\Administrator\Desktop\挑战杯`、`E:\xiaoban-dev`、`E:\CosyVoice3` 等保留为目录联接，文中旧路径与命令仍可用。总览看 `E:\挑战杯\00-项目总结.md`；本次迁移见 `docs/devlog/2026-12-18-workspace-consolidation/README.md`。
+> **2026-12-18 目录已集中**：实体在 `E:\挑战杯`；本文件位于 `E:\挑战杯\workspace\AGENTS.md`，运行环境在 `E:\挑战杯\xiaoban-dev`，本地 TTS 在 `E:\挑战杯\CosyVoice3`，基础工具链（ESP-IDF `.espressif`、CPython 3.10/3.14、uv、pip/组件缓存）在 `E:\挑战杯\toolchains`。旧的 `C:\Users\Administrator\Desktop\挑战杯`、`E:\xiaoban-dev`、`E:\CosyVoice3`、`C:\Users\Administrator\.espressif`、`C:\Python314` 等保留为目录联接（不是快捷方式，不能删），文中旧路径与命令仍可用。总览看 `E:\挑战杯\00-项目总结.md`；本次迁移见 `docs/devlog/2026-12-18-workspace-consolidation/README.md`。
 
 本仓库属于「挑战杯 · 小伴伴学机器人」。接手前按顺序完成下面三步，再动代码或线上。
 

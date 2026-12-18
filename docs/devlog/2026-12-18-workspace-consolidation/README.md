@@ -31,14 +31,23 @@
 - 迁移后从新路径 `E:\挑战杯\workspace` 跑 `server` 回归：**184 项 OK**；`tools.test_wifi_layout tools.test_xiaoban_console`：**6 项 OK**；日志在 `E:\挑战杯\migration\logs\`。
 - 用 `E:\xiaoban-dev\scripts\xiaoban_services.ps1 -Action start` 真实启动成功：8092、8096、8088、8095、8000/8003 均监听；8092 `/api/health`、8095 `/health`、8088 家长页/星图/知识树、8000 `/`、8003 `/xiaozhi/ota/` 均 200。随后 `-Action stop`，全部停止，恢复迁移前状态；未刷机、未部署公网。
 - 迁移后 `workspace/server/xiaoban_service.py` 与运行副本 `xiaoban-dev/workspace/server/xiaoban_service.py` 哈希一致；`workspace/voice/asr_base.py` 与语音端运行副本一致。
-- Git 镜像原有未跟踪的 `docs/devlog/小伴开发日志合集.md` 未动；本轮仅将迁移交接的 4 个文档文件提交并推送到 `origin/main`，未导出/推送 12-17 业务源码。
+- Git 镜像原有未跟踪的 `docs/devlog/小伴开发日志合集.md` 未动；本轮分两次 docs-only 提交并推送到 `origin/main`（首批 4 个迁移文档 `05181b8`，工具链补充后更新交接），未导出/推送 12-17 业务源码。
 
 ## 数据现状（只读核对，供下一位接手）
 
 - 六下 43 课时、541 题（语 177、数 200、英有效 164；英语原始 169 含 5 道 excluded）；三上全册 619（语 407/英 108/数 104）+ 旧第一单元 225 = 844，旧单元文件仍在。
 - `knowledge-dev/knowledge.db`：337 点、717 映射、5 关系。12-16 交接说旧学生记录已清空，但 12-18 只读查看 `kg_user_knowledge=6`、`kg_review_event=15`、`kg_review_record=15`、`kg_review_session=12` 等已有少量非零值；可能来自之后的本地测试/使用。本次未改库，不能再说「当前全空」。
 - 12-17 两个改动边界仍成立：本机 184 项通过、运行副本同步；未部署公网、未刷机、未推 GitHub、未真人/真机复验；设备最近仍为 COM8 `ota_0` 的 12-16 `idle-face.bin`。
-- 本轮对跟踪文件只加了本交接（以及 `AGENTS.md` 顶部位置说明、`INDEX.md` 两行、`2026-12-18-log.md`）；未动业务源码/题库/语音。这 4 个文档文件已单独提交到 `Xiaoban-repo` 并推送；业务源码的同步仍按 12-17 交接保留待办。
+- 本轮对跟踪文件只加了本交接（以及 `AGENTS.md` 顶部位置说明、`INDEX.md` 两行、`2026-12-18-log.md`）；未动业务源码/题库/语音。首批 4 个文档及工具链补充后的交接已提交到 `Xiaoban-repo` 并推送；业务源码的同步仍按 12-17 交接保留待办。
+
+## 补充（同日晚）：工具链、基础解释器与依赖缓存也归集
+
+用户补充「`.espressif` 这一类都搬进去」。第二批再归集 **158,514 个文件、9.95 GiB**，放在 `E:\挑战杯\toolchains\`：`espressif`（原 `C:\Users\Administrator\.espressif`，23,356 文件，含完整 ESP-IDF GCC/CMake/Ninja/OpenOCD/Python env；内部 `dist` 重连到 `xiaoban-dev\espressif-dist`）、`python314`（21,087，IDF Python env 的 home）、`python310`（28,520，CosyVoice venv home）、`uv`（78,862，四个 py3.12 venv 的 home，内部 cpython-3.12 别名联接指向 3.12.15）、`uv-roaming`（2）、`espressif-component-cache`（5,067）、`pip-cache`（1,620）。跨盘 6 项逐文件 SHA-256 前后一致，Python310 为同卷原子改名；旧路径全部是 junction。总归集更新为 **44.30 GiB、399,820 文件**。
+
+- 核验时发现 `C:\Python314` 联接被用户误当快捷方式删除，已重建并验证；**junction 不是快捷方式，删了会让工具找不到基础解释器**。
+- 构建兼容：IDF 5.4 导出因原有 RISC-V GDB 17.1 版本不在支持集而在工具检查失败。备份原脚本至 `E:\挑战杯\migration\toolchain-backups\` 后，给运行时 `xiaoban-dev/firmware/build_xiaoban.bat` 与 `set_target.bat` 加 `set IDF_SKIP_TOOLS_CHECK=1`（仅跳过无关工具版本检查；ESP32-S3 实际使用已安装的 Xtensa 工具链）。`build_xiaoban.bat` 重新执行 → `BUILD_EXIT=0`；`xiaozhi.bin` 5,347,968 B、SHA-256 `DE078F47023E85B4532A37FD5EC8AB780B1FBEC73B734DF3FE2CB5859D195C32`，与 12-16 一致，未改固件源码、未刷机。`build.log` 为本次复验重写，备份脚本在 `toolchain-backups`。
+- 第二批后复验：184 项服务回归 + 6 项工具测试仍 OK（`E:\挑战杯\migration\logs\post-toolchains-*.log`）；重新启动后六端口约 9 秒全部监听，8092/8095 健康、8088 家长页、8000 与 8003 OTA 均 200，随后停止。`venvs\banxue`、`CosyVoice3\.venv310` 解释器可运行。
+- 本轮文档另追加一次提交；仍未导出/推送 12-17 业务源码，未部署公网。
 
 ## 依据
 
